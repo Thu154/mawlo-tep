@@ -18,6 +18,10 @@
 | 2026-12-23 | The browser never talks to Supabase directly | Every request goes through our server, so there is less to protect |
 | 2026-12-23 | New tables give students no access until a migration allows it | A forgotten rule then blocks data and does not leak it |
 | 2026-12-23 | `/` shows an introduction to visitors and a study home to students | One address to remember. The full dashboard comes in milestone 6 |
+| 2026-12-23 | Students collect fish treats, not points: 1 for each answer and 1 more if it is correct. Skipping gives none, and fish are never lost | It rewards effort, so a wrong answer still feels okay |
+| 2026-12-23 | Cat levels for each pattern: box (under 10 answers), kitten (below 70%), clever (70 to 89%), purr-fect (90% or more) | Same limits as PLAN.md section 11. The real percentage is always shown too |
+| 2026-12-23 | "Study buddy" in Burmese is "စာကြည့်ဖော်" | Correction from the owner. Use this word everywhere |
+| 2026-12-23 | The fish bowl shows today's answers and is full at 10 | One practice set is 10 questions, so it is a small daily goal |
 
 ## To do before the site goes live (milestone 9)
 
@@ -25,4 +29,3 @@
 - Copy the email templates and login settings from `supabase/` to the live project.
 - Supabase limits logins per IP address, and all our requests come from one server. Send the student's address with each request, or many students logging in together could be blocked.
 - Add a privacy page and account deletion.
-| 2026-12-23 | "Study buddy" in Burmese is "စာကြည့်ဖော်" | Correction from the owner. Use this word everywhere |

@@ -2,9 +2,9 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { SpeechBubble } from "./speech-bubble";
 
-export type CatMood = "idle" | "email" | "password" | "peek" | "error";
+export type CatMood = "idle" | "email" | "password" | "peek" | "error" | "sent";
 
-const SPEAKER = { idle: "milo", email: "max", password: "milo", peek: "milo", error: "max" } as const;
+const SPEAKER = { idle: "milo", email: "max", password: "milo", peek: "milo", error: "max", sent: "milo" } as const;
 
 function Paw({ side, up, cat }: { side: "left" | "right"; up: boolean; cat: "max" | "milo" }) {
   const marked = cat === "milo" && side === "left";

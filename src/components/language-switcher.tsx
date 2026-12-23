@@ -1,6 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { saveLocale } from "@/app/actions/profile";
 import { Link, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
@@ -20,6 +21,7 @@ export function LanguageSwitcher() {
           locale={locale}
           lang={locale}
           scroll={false}
+          onClick={() => void saveLocale(locale)}
           aria-current={locale === current ? "true" : undefined}
           className="flex h-9 items-center rounded-full px-3 text-soft hover:text-ink aria-[current]:bg-ink aria-[current]:text-white sm:px-4"
         >

@@ -3,22 +3,17 @@
     "name": "Mawlo TEP",
     "description": "Practise CU-TEP grammar with Max and Milo.",
     "disclaimer": "Mawlo TEP is an independent study tool. It is not affiliated with Chulalongkorn University.",
-    "language": "Language"
-  },
-  "login": {
-    "title": "Welcome back!",
-    "subtitle": "Log in to study with your friends.",
-    "email": "Email",
-    "password": "Password",
-    "showPassword": "Show password",
-    "hidePassword": "Hide password",
-    "forgot": "Forgot password?",
-    "submit": "Log in",
-    "noAccount": "New here?",
-    "signUp": "Create an account",
-    "emailInvalid": "Enter a full email address, like name@example.com.",
-    "passwordMissing": "Enter your password.",
-    "notConnected": "This page is a design preview. Login is not connected yet."
+    "language": "Language",
+    "home": "Home",
+    "settings": "Settings",
+    "logout": "Log out",
+    "menu": "Menu",
+    "notFoundTitle": "This page ran away",
+    "notFoundText": "Max and Milo looked everywhere, but it isn't here.",
+    "errorTitle": "Something went wrong",
+    "errorText": "It's not your fault. Please try again.",
+    "tryAgain": "Try again",
+    "backHome": "Go to home"
   },
   "buddy": {
     "max": "Max",
@@ -28,7 +23,8 @@
       "email": "Take your time. We're right here.",
       "password": "We're not looking! Promise!",
       "peek": "Oops... I saw a tiny bit. I'll forget it!",
-      "error": "That's okay. Let's check it once more."
+      "error": "That's okay. Let's check it once more.",
+      "sent": "I'll watch the letter box! Go look at your email!"
     },
     "intro": {
       "max": "Oh... hi. I'm Max. I'm a little shy with new people, but once I know you, I'll stay right beside you. No rush. We'll learn slowly, together.",
@@ -41,7 +37,20 @@
     "other": {
       "max": "Milo is fun. I'll be nearby if you need me.",
       "milo": "Okay! I'll come and visit you! A lot!"
-    }
+    },
+    "home": {
+      "max": "You're back. Good. Sit here with me, there's no rush.",
+      "milo": "You're here! You're here! I waited all day! Okay, five minutes!"
+    },
+    "soon": {
+      "max": "The lessons are nearly ready. We can wait together.",
+      "milo": "The lessons are almost here! I can't wait! I really can't!"
+    },
+    "settings": {
+      "max": "Change what you like. I'll be here.",
+      "milo": "Ooh, buttons! Can I press one?"
+    },
+    "lost": "Hmm. I'm not good with new places. Let's go home."
   },
   "choose": {
     "title": "Who do you want to study with?",
@@ -58,6 +67,115 @@
     "maxDone": "Max is your study buddy!",
     "miloDone": "Milo is your study buddy!",
     "change": "Choose again",
-    "preview": "This page is a design preview. Your choice is not saved yet."
+    "goHome": "Let's go!",
+    "failed": "We could not save your choice. Please try again."
+  },
+  "auth": {
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "password": "Password",
+      "newPassword": "New password",
+      "show": "Show password",
+      "hide": "Hide password",
+      "passwordHint": "Use at least 8 characters."
+    },
+    "errors": {
+      "nameMissing": "Enter your name.",
+      "emailInvalid": "Enter a full email address, like name@example.com.",
+      "passwordMissing": "Enter your password.",
+      "passwordShort": "Use at least 8 characters. Avoid common passwords.",
+      "passwordLong": "This password is too long. Use a shorter one.",
+      "samePassword": "This is your old password. Choose a new one.",
+      "wrongLogin": "The email or password is not correct.",
+      "notConfirmed": "Please confirm your email first. We sent you a link.",
+      "tooMany": "Too many tries. Wait a few minutes and try again.",
+      "sessionOld": "For your safety, ask for a new password link first.",
+      "unknown": "Something went wrong. Please try again."
+    },
+    "login": {
+      "title": "Welcome back!",
+      "subtitle": "Log in to study with your friends.",
+      "submit": "Log in",
+      "forgot": "Forgot password?",
+      "question": "New here?",
+      "link": "Create an account"
+    },
+    "signup": {
+      "title": "Let's be study friends!",
+      "subtitle": "Create your account.",
+      "submit": "Create account",
+      "question": "Already have an account?",
+      "link": "Log in",
+      "sentTitle": "Check your email",
+      "sentText": "Open the link in our email to finish. If you can't find it, look in your spam folder. If you already have an account, log in instead."
+    },
+    "forgot": {
+      "title": "Forgot your password?",
+      "subtitle": "Tell us your email and we'll send you a link.",
+      "submit": "Send link",
+      "question": "Remember it now?",
+      "link": "Log in",
+      "sentTitle": "Check your email",
+      "sentText": "If this email has an account, a link is on its way. If you can't find it, look in your spam folder or try again in a few minutes."
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "subtitle": "Then you can go back to studying.",
+      "submit": "Save password"
+    },
+    "confirm": {
+      "title": "Almost there!",
+      "text": "Press the button to continue.",
+      "button": "Continue",
+      "failedTitle": "This link doesn't work",
+      "failedText": "It may be old or already used. Log in, or ask for a new link.",
+      "login": "Log in",
+      "newLink": "Get a new password link"
+    }
+  },
+  "intro": {
+    "title": "Study for CU⁠-⁠TEP with two cats who believe in you",
+    "text": "Practise finding grammar mistakes, learn from every answer, and never study alone.",
+    "start": "Create an account",
+    "login": "Log in",
+    "howTitle": "How it works",
+    "step1Title": "Pick your study buddy",
+    "step1Text": "Calm Max or playful Milo. You can change at any time.",
+    "step2Title": "Find the mistake",
+    "step2Text": "Practise short grammar questions in English, like the writing section.",
+    "step3Title": "Learn why",
+    "step3Text": "Read each explanation in English, Thai or Burmese."
+  },
+  "home": {
+    "hello": "Hi, {name}!",
+    "countdown": "{days, plural, =0 {Your exam is today!} one {{count} day until your exam} other {{count} days until your exam}}",
+    "examPast": "Your exam day has passed. Is there a new one?",
+    "examNone": "When is your exam?",
+    "setDate": "Set exam date",
+    "changeDate": "Change date",
+    "planTitle": "Your study space",
+    "soon": "Coming soon",
+    "learnTitle": "Learn",
+    "learnText": "Short lessons for 13 grammar patterns.",
+    "practiceTitle": "Practise",
+    "practiceText": "Find the mistake in 10 questions.",
+    "progressTitle": "Progress",
+    "progressText": "See what you do well and what to practise next."
+  },
+  "settings": {
+    "title": "Settings",
+    "name": "Your name",
+    "buddy": "Study buddy",
+    "examDate": "Exam date",
+    "examDateHint": "You can leave this empty.",
+    "save": "Save",
+    "saved": "Saved!",
+    "failed": "We could not save this. Please try again.",
+    "nameMissing": "Enter your name.",
+    "dateInvalid": "Enter a real date.",
+    "language": "To change the language, use the buttons at the top of the page.",
+    "passwordTitle": "Password",
+    "passwordLink": "Get a link to change your password"
   }
 }

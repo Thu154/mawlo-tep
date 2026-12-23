@@ -10,3 +10,18 @@
 | 2026-12-23 | The repository must be private | `content/questions.json` holds the answer key |
 | 2026-12-23 | On the login page, the cats cover their eyes while a password is typed | It is friendly and shows both personalities |
 | 2026-12-23 | Students hear a cat introduce himself before they can choose him | The choice should feel like meeting a friend |
+| 2026-12-23 | Email and password login first; Google login can come later | One method is enough to test the core loop |
+| 2026-12-23 | New students must confirm their email with a link | Password reset needs a real address |
+| 2026-12-23 | Email links open a page with a button | Some email apps open links to scan them, which would use up a one-time link |
+| 2026-12-23 | Changing a password needs an email link | Someone using a borrowed or stolen device cannot change it |
+| 2026-12-23 | Each email is written in all three languages | One template works for everyone |
+| 2026-12-23 | The browser never talks to Supabase directly | Every request goes through our server, so there is less to protect |
+| 2026-12-23 | New tables give students no access until a migration allows it | A forgotten rule then blocks data and does not leak it |
+| 2026-12-23 | `/` shows an introduction to visitors and a study home to students | One address to remember. The full dashboard comes in milestone 6 |
+
+## To do before the site goes live (milestone 9)
+
+- Set up an email service (SMTP). Supabase's built-in email is only for testing.
+- Copy the email templates and login settings from `supabase/` to the live project.
+- Supabase limits logins per IP address, and all our requests come from one server. Send the student's address with each request, or many students logging in together could be blocked.
+- Add a privacy page and account deletion.

@@ -1,0 +1,28 @@
+# Mawlo TEP
+
+CU-TEP grammar practice in English, Thai and Burmese, with two study buddies: Max and Milo.
+An independent study tool, not affiliated with Chulalongkorn University.
+
+**Keep this repository private.** `content/questions.json` holds the answer key.
+
+## Run it on your computer
+
+You need Node.js 22 and Docker Desktop.
+
+1. `npm install`
+2. `npx supabase start`
+3. Copy `.env.example` to `.env.local`. Run `npx supabase status` and copy in the API URL and the publishable key.
+4. `npm run dev`, then open http://localhost:3000
+
+Test emails do not leave your computer. Read them at http://localhost:54324
+
+## Checks
+
+| Command | What it checks |
+|---|---|
+| `npm run typecheck` and `npm run lint` | Code mistakes |
+| `npm test` | Translations, dates, forms and database security |
+| `npm run build`, then `npm run test:e2e` | The whole account flow in a browser |
+| `node content/check-questions.mjs` | The question file |
+
+`npm test` and `npm run test:e2e` need the local database.

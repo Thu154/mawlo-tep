@@ -32,7 +32,7 @@ type Words = {
   week: string; weekText: (points: number) => string; weekOf: (date: string, c: number, t: number) => string; hint: string;
   daily: string; dailyText: (n: number) => string; none: string; dayHint: string;
   all: string; allText: string; learnt: string; started: string; left: string;
-  table: string; numbers: [string, string, string]; levels: [string, string, string]; answers: string; correct: string; date: string; lessons: string;
+  table: string; numbers: [string, string, string]; cats: string; catsText: string; levels: [string, string, string, string]; lastCorrect: (n: number, total: number) => string; answers: string; correct: string; date: string; lessons: string;
 };
 const WORDS: Record<Locale, Words> = {
   en: {
@@ -42,7 +42,7 @@ const WORDS: Record<Locale, Words> = {
     week: "Weekly progress", weekText: (n) => `You are ${n} points higher than 5 weeks ago.`, weekOf: (d, c, t) => `Week of ${d}: ${percent(c, t)}% correct (${c} of ${t})`, hint: "Tap a week to see its numbers.",
     daily: "Lessons each day", dailyText: (n) => `You learnt ${n} lessons in the last 7 days.`, none: "No lesson on this day", dayHint: "Tap a day to see its lessons.",
     all: "All lessons", allText: "9 of 18 learnt. You are halfway!", learnt: "Learnt", started: "Started", left: "Not started",
-    table: "See the numbers", numbers: ["questions answered", "correct", "usual time (exam pace: 60 s)"], levels: ["Curious kitten", "Clever cat", "Purr-fect"], answers: "Answers", correct: "Correct", date: "Date", lessons: "Lessons",
+    table: "See the numbers", numbers: ["questions answered", "correct", "usual time (exam pace: 60 s)"], cats: "Your cat levels", catsText: "Each grammar pattern has its own cat. Answer 10 questions to open the box.", levels: ["Still in the box", "Curious kitten", "Clever cat", "Purr-fect"], lastCorrect: (n, total) => `${n}% correct · last ${total}`, answers: "Answers", correct: "Correct", date: "Date", lessons: "Lessons",
   },
   th: {
     title: "ความก้าวหน้าของคุณ", fish: "ตัว", bowl: `วันนี้: ${TODAY} จาก 10 ข้อ`, note: "ปลาแสดงความพยายามของคุณ ไม่ใช่คะแนน CU-TEP",
@@ -51,7 +51,7 @@ const WORDS: Record<Locale, Words> = {
     week: "ความก้าวหน้ารายสัปดาห์", weekText: (n) => `สูงขึ้น ${n} จุดเมื่อเทียบกับ 5 สัปดาห์ก่อน`, weekOf: (d, c, t) => `สัปดาห์ ${d}: ถูก ${percent(c, t)}% (${c} จาก ${t})`, hint: "แตะสัปดาห์เพื่อดูตัวเลข",
     daily: "บทเรียนในแต่ละวัน", dailyText: (n) => `7 วันที่ผ่านมา เรียนไป ${n} บท`, none: "วันนี้ไม่มีบทเรียน", dayHint: "แตะวันเพื่อดูบทเรียน",
     all: "บทเรียนทั้งหมด", allText: "เรียนแล้ว 9 จาก 18 บท มาถึงครึ่งทางแล้ว!", learnt: "เรียนแล้ว", started: "เริ่มแล้ว", left: "ยังไม่เริ่ม",
-    table: "ดูตัวเลข", numbers: ["ข้อที่ตอบ", "ถูก", "เวลาปกติ (ในข้อสอบ: 60 วินาที)"], levels: ["ลูกแมวขี้สงสัย", "แมวฉลาด", "เพอร์เฟกต์"], answers: "จำนวนข้อ", correct: "ถูก", date: "วันที่", lessons: "บทเรียน",
+    table: "ดูตัวเลข", numbers: ["ข้อที่ตอบ", "ถูก", "เวลาปกติ (ในข้อสอบ: 60 วินาที)"], cats: "ระดับแมวของคุณ", catsText: "ไวยากรณ์แต่ละเรื่องมีแมวของตัวเอง ตอบครบ 10 ข้อเพื่อเปิดกล่อง", levels: ["ยังอยู่ในกล่อง", "ลูกแมวขี้สงสัย", "แมวฉลาด", "เพอร์เฟกต์"], lastCorrect: (n, total) => `ถูก ${n}% · ${total} ข้อล่าสุด`, answers: "จำนวนข้อ", correct: "ถูก", date: "วันที่", lessons: "บทเรียน",
   },
   my: {
     title: "သင့်ရဲ့ တိုးတက်မှု", fish: "ကောင်", bowl: `ဒီနေ့: 10 ခုမှာ ${TODAY} ခု ဖြေပြီး`, note: "ငါးတွေက သင့်ကြိုးစားမှုကို ပြတာပါ။ CU-TEP အမှတ် မဟုတ်ပါ။",
@@ -60,7 +60,7 @@ const WORDS: Record<Locale, Words> = {
     week: "အပတ်စဉ် တိုးတက်မှု", weekText: (n) => `လွန်ခဲ့တဲ့ 5 ပတ်ကထက် ${n} မှတ် ပိုမြင့်လာပါပြီ။`, weekOf: (d, c, t) => `${d} အပတ်: ${percent(c, t)}% မှန် (${t} ခုမှာ ${c} ခု)`, hint: "အပတ်တစ်ခုကို နှိပ်ပြီး ဂဏန်းတွေ ကြည့်ပါ။",
     daily: "နေ့စဉ် သင်ခန်းစာများ", dailyText: (n) => `ပြီးခဲ့တဲ့ 7 ရက်မှာ သင်ခန်းစာ ${n} ခု လေ့လာပြီးပါပြီ။`, none: "ဒီနေ့မှာ သင်ခန်းစာ မရှိပါ", dayHint: "နေ့တစ်နေ့ကို နှိပ်ပြီး သင်ခန်းစာတွေ ကြည့်ပါ။",
     all: "သင်ခန်းစာ အားလုံး", allText: "18 ခုမှာ 9 ခု ပြီးပါပြီ။ တစ်ဝက်ရောက်ပြီ!", learnt: "လေ့လာပြီး", started: "စထားပြီး", left: "မစရသေး",
-    table: "ဂဏန်းတွေ ကြည့်မယ်", numbers: ["ဖြေပြီးတဲ့ မေးခွန်း", "မှန်", "ပုံမှန်ကြာချိန် (စာမေးပွဲမှာ: 60 စက္ကန့်)"], levels: ["စပ်စုတဲ့ ကြောင်ပေါက်လေး", "ကြောင်ဉာဏ်ကောင်း", "ပြီးပြည့်စုံ"], answers: "အဖြေ", correct: "မှန်", date: "ရက်စွဲ", lessons: "သင်ခန်းစာ",
+    table: "ဂဏန်းတွေ ကြည့်မယ်", numbers: ["ဖြေပြီးတဲ့ မေးခွန်း", "မှန်", "ပုံမှန်ကြာချိန် (စာမေးပွဲမှာ: 60 စက္ကန့်)"], cats: "သင့်ရဲ့ ကြောင်အဆင့်များ", catsText: "သဒ္ဒါတစ်ခုစီမှာ ကိုယ်ပိုင်ကြောင်လေး ရှိပါတယ်။ သေတ္တာဖွင့်ဖို့ မေးခွန်း 10 ခု ဖြေပါ။", levels: ["သေတ္တာထဲမှာပဲ ရှိသေးတယ်", "စပ်စုတဲ့ ကြောင်ပေါက်လေး", "ကြောင်ဉာဏ်ကောင်း", "ပြီးပြည့်စုံ"], lastCorrect: (n, total) => `${n}% မှန် · နောက်ဆုံး ${total} ခု`, answers: "အဖြေ", correct: "မှန်", date: "ရက်စွဲ", lessons: "သင်ခန်းစာ",
   },
 };
 const dates = (locale: Locale, options: Intl.DateTimeFormatOptions) => {
@@ -74,6 +74,15 @@ const FISH = `<path d="M20 0Q34 -15 41 -13Q36 0 41 13Q34 15 20 0Z" fill="FILL" s
 const SPOTS = [[-52, 2, -14], [0, 4, 8], [50, 2, 170], [-30, -20, 12], [24, -20, -10], [-4, -40, 6], [-62, -16, -40], [60, -18, 215], [-32, -44, -20], [30, -44, 18]];
 const fish = (fill: string) => FISH.replaceAll("FILL", fill);
 const BOWL = `<ellipse cy="2" rx="94" ry="17" fill="#b8485a" stroke="${INK}" stroke-width="3.5"/>${SPOTS.slice(0, TODAY).map(([x, y, r], i) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(.86)">${fish(["#7cc4d8", "#f7b267", "#9ad0b4"][i % 3])}</g>`).reverse().join("")}<path d="M-94 2C-60 24 60 24 94 2L76 56Q74 64 64 64H-64Q-74 64 -76 56Z" fill="#ff7f8e" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/>`;
+
+const LINE = `stroke="${INK}" stroke-linecap="round" stroke-linejoin="round"`;
+/** What the cat wears at each level: box, magnifying glass, glasses, crown. */
+const LEVEL_ART = [
+  `<path d="M-108 34H108L98 104H-98Z" fill="#d9a066" ${LINE} stroke-width="6"/><path d="M-108 34L-136 58L-98 66M108 34L136 58L98 66" fill="#e8b57c" ${LINE} stroke-width="6"/><path d="M-16 34H16V58H-16Z" fill="#f3d9b1"/>`,
+  `<circle cx="43" cy="22" r="33" fill="#dff3fb" opacity=".35"/><circle cx="43" cy="22" r="33" fill="none" ${LINE} stroke-width="8"/><path d="M67 47L98 80" ${LINE} stroke-width="15"/>`,
+  `<g fill="none" ${LINE} stroke-width="7"><circle cx="-43" cy="22" r="32"/><circle cx="43" cy="22" r="32"/><path d="M-11 18Q0 10 11 18"/></g>`,
+  `<path d="M-46 -66L-54 -118L-24 -94L0 -128L24 -94L54 -118L46 -66Q0 -78 -46 -66Z" fill="#ffd166" ${LINE} stroke-width="6"/><circle cy="-88" r="8" fill="#ff7f8e"/>`,
+];
 
 const Heading = ({ title, text }: { title: string; text: string }) => (
   <>
@@ -109,7 +118,7 @@ function WeakPoints({ words, name, practise }: { words: Words; name: (p: string)
           const value = percent(correct, total);
           return (
             <li key={pattern} className="grid grid-cols-[1fr_auto] items-center gap-x-3 py-2 md:grid-cols-[16rem_1fr_3.5rem_8rem]">
-              <p><span className="block font-semibold">{name(pattern)}</span><span className="text-sm text-soft">{words.levels[value < 70 ? 0 : value < 90 ? 1 : 2]} · {correct}/{total}</span></p>
+              <p><span className="block font-semibold">{name(pattern)}</span><span className="text-sm text-soft">{correct}/{total}</span></p>
               <div className="relative h-4 max-md:order-last max-md:col-span-2" aria-hidden>
                 <div className="absolute inset-0 rounded-r bg-mint/60" />
                 <div className="absolute inset-y-0 left-0 rounded-r" style={{ width: `${value}%`, background: value < GOAL ? ORANGE : GREEN }} />
@@ -123,6 +132,36 @@ function WeakPoints({ words, name, practise }: { words: Words; name: (p: string)
       </ul>
       <button type="button" onClick={practise} className={`${button} mt-3 w-full md:hidden`}>{words.practise}: {name(ANSWERS[0][0])}</button>
       <p className="mt-3 text-sm text-soft"><strong>{words.more}:</strong> {NEED_MORE.map(([p, n]) => `${name(p)} (${words.moreText(n)})`).join(", ")}</p>
+    </section>
+  );
+}
+
+function CatLevels({ words, name, buddy }: { words: Words; name: (p: string) => string; buddy: "max" | "milo" }) {
+  const cats = [
+    ...ANSWERS.map(([pattern, correct, total]) => {
+      const value = percent(correct, total);
+      return { pattern, level: value < 70 ? 1 : value < 90 ? 2 : 3, text: words.lastCorrect(value, total) };
+    }).reverse(),
+    ...NEED_MORE.map(([pattern, n]) => ({ pattern, level: 0, text: words.moreText(n) })),
+  ];
+  return (
+    <section className="pt-3 lg:col-span-2">
+      <Heading title={words.cats} text={words.catsText} />
+      <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {cats.map(({ pattern, level, text }) => (
+          <li key={pattern} className="flex items-center gap-3 rounded-3xl bg-white/85 px-4 py-3">
+            <svg aria-hidden viewBox="-140 -132 280 242" className="w-22 shrink-0">
+              <image href={`./brand/${buddy}-head.svg`} x="-120" y="-102" width="240" height="190" />
+              <g dangerouslySetInnerHTML={{ __html: LEVEL_ART[level] }} />
+            </svg>
+            <div className="min-w-0">
+              <h3 className="font-cute text-lg leading-snug font-semibold">{name(pattern)}</h3>
+              <p className="my-1 w-max max-w-full rounded-2xl bg-mint px-2.5 text-sm">{words.levels[level]}</p>
+              <p className="text-sm text-soft">{text}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
@@ -234,6 +273,7 @@ export function Dashboard({ practise }: { practise: () => void }) {
         <WeeklyTrend words={words} locale={locale} />
         <DailyLessons words={words} locale={locale} name={name} />
         <AllLessons words={words} />
+        <CatLevels words={words} name={name} buddy={buddy} />
         <dl className={`${card} flex flex-wrap gap-x-10 gap-y-3 p-6 lg:col-span-2`}>
           {[String(TOTAL), `${percent(CORRECT, TOTAL)}%`, "48 s"].map((value, i) => (
             <div key={value} className="flex flex-col-reverse"><dt className="text-soft">{words.numbers[i]}</dt><dd className="font-cute text-2xl font-semibold">{value}</dd></div>

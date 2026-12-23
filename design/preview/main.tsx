@@ -16,6 +16,7 @@ import { card, link } from "../../src/components/ui";
 import Image from "./fake/image";
 import { Link } from "./fake/navigation";
 import { LABELS as LESSON_LABELS, LessonExercises, LessonSections, type Detail } from "./lesson";
+import { Dashboard } from "./dashboard";
 import { Practice } from "./practice";
 import { get, go, newProfile, set, useStore } from "./fake/store";
 
@@ -42,7 +43,7 @@ function PreviewBar() {
     <aside lang="en" className="bg-ink px-4 py-2 text-white">
       <p className="text-center text-sm">Preview: accounts are pretend and nothing is saved or sent. Please don&apos;t type a real password.</p>
       <nav aria-label="Preview pages" className="flex justify-start gap-1 overflow-x-auto sm:justify-center">
-        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/practise", "Practise"], ["/learn", "Lessons (draft)"], ["/dashboard", "Dashboard (picture)"]].map(([to, text]) => (
+        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/practise", "Practise"], ["/learn", "Lessons (draft)"], ["/dashboard", "Dashboard (sample)"]].map(([to, text]) => (
           <button key={to} type="button" aria-current={path === to ? "page" : undefined} onClick={() => open(to)} className={item}>{text}</button>
         ))}
       </nav>
@@ -128,15 +129,7 @@ function Page() {
     case "/reset-password": return <PageShell width="form" loggedIn><AuthForm key="reset" mode="reset" /></PageShell>;
     case "/practise": return <PageShell loggedIn={!!profile}><Practice /></PageShell>;
     case "/learn": return <PageShell loggedIn={!!profile}><Lessons /></PageShell>;
-    case "/dashboard": return (
-      <PageShell width="wide" loggedIn={!!profile}>
-        <picture>
-          <source media="(max-width: 700px)" srcSet="./dash-phone.png" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="./dash-desktop.png" className="mx-auto w-full" alt="Dashboard design with sample numbers: fish treats, a fish bowl, paw prints for each day, suggestions and cat levels" />
-        </picture>
-      </PageShell>
-    );
+    case "/dashboard": return <PageShell width="wide" loggedIn={!!profile}><Dashboard practise={() => go("/practise")} /></PageShell>;
     case "/choose-buddy": return profile ? <PageShell loggedIn><BuddyChooser /></PageShell> : <Visitor />;
     case "/settings": return profile ? <PageShell width="form" loggedIn><Settings /></PageShell> : <Visitor />;
   }

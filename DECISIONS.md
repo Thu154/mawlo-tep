@@ -37,6 +37,8 @@
 | 2026-12-23 | Every choice gets its own reason, right or wrong, in `content/choice-notes.json` | The owner likes how their book explains answers. A separate file leaves the original questions unchanged |
 | 2026-12-23 | Lessons follow this order: meaning, rules with examples, common words, common mistakes, tip, exercises with full reasons | This is the book's teaching order. All words and examples are our own, because the book is copyrighted |
 | 2026-12-23 | Lesson exercises show their answer in the page. They are teaching examples, never scored and never the same as a practice question | The rule about hidden answers protects practice and test questions |
+| 2026-12-23 | The dashboard has four charts: weak points (bars with a 70% goal line), weekly progress (line), lessons each day (stacked blocks) and all lessons (ring) | The owner asked for charts. Every chart also has its numbers in words, so colour is never the only sign. 70% is our own goal, not an official pass mark |
+| 2026-12-23 | A pattern needs 10 answers before it appears in the weak-points chart | A percentage from 2 or 3 answers would mislead students |
 
 ## To do before the site goes live (milestone 9)
 

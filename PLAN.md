@@ -190,6 +190,10 @@ Launch target: **10 questions per pattern, 180 in total.** The first set is in `
 | Component | Calculation |
 |---|---|
 | Streak | Consecutive days with at least 1 attempt |
+| Weak points chart | Correct answers for each pattern in its last 20 attempts, weakest first, with a 70% goal line. Needs 10 attempts |
+| Weekly progress chart | Percentage correct for each week, Monday to Sunday, Bangkok time |
+| Lessons each day chart | Lessons marked as learnt on each of the last 7 days |
+| All lessons chart | Lessons learnt, started and not started |
 | Questions done | Count of answered attempts |
 | Overall accuracy | Correct ÷ answered |
 | Daily activity | Answered attempts per day, last 30 days |

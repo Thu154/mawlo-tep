@@ -42,6 +42,7 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Lessons for each grammar pattern
 - Error identification practice with explanations
 - Reading practice: cloze and passages (moved from Version 2 on 23 December 2026)
+- Listening practice with written scripts and no audio (moved from Version 3 on 23 December 2026)
 - Every attempt saved
 - Student dashboard
 - Rule-based suggestions, grammar only

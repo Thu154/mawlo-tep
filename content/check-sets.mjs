@@ -1,7 +1,13 @@
-// Checks reading.json with plain code. Run: node content/check-reading.mjs
+// Checks reading.json and listening.json with plain code. Run: node content/check-sets.mjs
 import { readFileSync } from "node:fs";
 
-const sets = JSON.parse(readFileSync(new URL("./reading.json", import.meta.url), "utf8"));
+const read = (name) => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
+const sets = [...read("./reading.json"), ...read("./listening.json")];
+// How many questions of each type an exam set must have.
+const SIZES = {
+  READING: { cloze: 15, short: 5, long: 40 },
+  LISTENING: { short: 15, long: 9, talk: 6 },
+};
 const errors = [];
 const ids = new Set();
 const positions = [0, 0, 0, 0];
@@ -12,16 +18,15 @@ let textQuestions = 0;
 for (const set of sets) {
   const questions = set.parts.flatMap((part) => part.questions);
   total += questions.length;
-  // An exam set must have 15 cloze, 5 short-text and 40 long-text questions.
   if (!["exam", "extra"].includes(set.kind)) errors.push(`${set.id}: kind must be exam or extra`);
   if (set.kind === "exam") {
-    for (const [type, expected] of Object.entries({ cloze: 15, short: 5, long: 40 })) {
+    for (const [type, expected] of Object.entries(SIZES[set.section])) {
       const found = set.parts.filter((part) => part.type === type).flatMap((part) => part.questions).length;
       if (found !== expected) errors.push(`${set.id}: expected ${expected} ${type} questions, found ${found}`);
     }
   }
   for (const part of set.parts) {
-    const text = part.paragraphs.join(" ");
+    const text = (part.paragraphs ?? part.script.map((line) => line.text)).join(" ");
     if (part.type === "cloze") {
       const blanks = [...text.matchAll(/\((\d+)\)/g)].map((m) => Number(m[1]));
       if (blanks.join() !== part.questions.map((_, i) => i + 1).join()) errors.push(`${part.id}: blanks and questions do not match`);
@@ -49,7 +54,7 @@ for (const set of sets) {
   }
 }
 
-console.log(`Reading sets: ${sets.length}, questions: ${total}`);
+console.log(`Reading and Listening sets: ${sets.length}, questions: ${total}`);
 console.log(`Correct answers at positions 1-4: ${positions.join(", ")}`);
 console.log(`The right answer is the longest choice in ${longest} of ${textQuestions}`);
 // By chance this is about 1 in 4. More than 1 in 3 would let students guess.

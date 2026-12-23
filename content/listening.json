@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "LISTENING-SET-01",
+    "section": "LISTENING",
+    "kind": "exam",
+    "minutes": 30,
+    "audio": null,
+    "parts": [
+      {
+        "id": "LISTEN-SHORT-01",
+        "type": "short",
+        "title": "The last bus",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Do we still have time for coffee before the last bus?"
+          },
+          {
+            "speaker": "Man",
+            "text": "It leaves in four minutes, and the stop is across the park."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-01-Q01",
+            "kind": "inference",
+            "prompt": "What does the man imply?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The bus stop has been moved"
+              },
+              {
+                "position": 2,
+                "text": "They should not stop for coffee"
+              },
+              {
+                "position": 3,
+                "text": "The coffee shop is closed"
+              },
+              {
+                "position": 4,
+                "text": "They should wait inside the park"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "It leaves in four minutes",
+            "explanation": {
+              "en": "Four minutes is not enough for coffee and the walk to the stop.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-02",
+        "type": "short",
+        "title": "The broken printer",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "The printer on this floor isn't working again."
+          },
+          {
+            "speaker": "Woman",
+            "text": "Why don't you try the one next to the reception desk?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-02-Q01",
+            "kind": "suggestion",
+            "prompt": "What does the woman suggest?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Calling someone to repair it"
+              },
+              {
+                "position": 2,
+                "text": "Buying a new printer for the floor"
+              },
+              {
+                "position": 3,
+                "text": "Asking the receptionist to print it"
+              },
+              {
+                "position": 4,
+                "text": "Using a different printer"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "Why don't you try the one next to the reception desk?",
+            "explanation": {
+              "en": "\"Why don't you...?\" is a suggestion. She means another printer.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-03",
+        "type": "short",
+        "title": "A heavy box",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "This box is much heavier than it looks."
+          },
+          {
+            "speaker": "Man",
+            "text": "Let me get the door, and then I'll take the other end."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-03-Q01",
+            "kind": "next action",
+            "prompt": "What will the man probably do next?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Leave the room alone"
+              },
+              {
+                "position": 2,
+                "text": "Open the door"
+              },
+              {
+                "position": 3,
+                "text": "Empty the box"
+              },
+              {
+                "position": 4,
+                "text": "Look for a smaller box"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "Let me get the door",
+            "explanation": {
+              "en": "\"Get the door\" means open it. He will do that first.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-04",
+        "type": "short",
+        "title": "The concert",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "How was the concert last night?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I've never been so glad to see the end of anything."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-04-Q01",
+            "kind": "meaning",
+            "prompt": "What does the woman mean?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "She has never been to a concert before"
+              },
+              {
+                "position": 2,
+                "text": "She did not enjoy the concert"
+              },
+              {
+                "position": 3,
+                "text": "She wanted the concert to be longer"
+              },
+              {
+                "position": 4,
+                "text": "She arrived when it was ending"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "I've never been so glad to see the end of anything",
+            "explanation": {
+              "en": "She was happy when it finished, so she did not like it.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-05",
+        "type": "short",
+        "title": "Changing a class",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "I'd like to change to the Tuesday writing class."
+          },
+          {
+            "speaker": "Man",
+            "text": "You'll need your teacher's signature on this form first."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-05-Q01",
+            "kind": "detail",
+            "prompt": "What does the woman have to do first?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Come back on Tuesday"
+              },
+              {
+                "position": 2,
+                "text": "Pay an extra fee"
+              },
+              {
+                "position": 3,
+                "text": "Get a signature"
+              },
+              {
+                "position": 4,
+                "text": "Write a short letter"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "You'll need your teacher's signature on this form first",
+            "explanation": {
+              "en": "The man says the form must be signed before the change.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-06",
+        "type": "short",
+        "title": "The new phone",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "You got the new phone! Weren't you going to wait for the sale?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I was, until my old one fell in the sink."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-06-Q01",
+            "kind": "inference",
+            "prompt": "What can be inferred about the woman?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "She bought a phone earlier than planned"
+              },
+              {
+                "position": 2,
+                "text": "She lost her old phone in a shop"
+              },
+              {
+                "position": 3,
+                "text": "She does not like her new phone"
+              },
+              {
+                "position": 4,
+                "text": "She bought her phone at a lower price"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "I was, until my old one fell in the sink",
+            "explanation": {
+              "en": "She planned to wait, but her old phone was damaged.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-07",
+        "type": "short",
+        "title": "Paying for lunch",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Oh no, I've left my wallet at the office."
+          },
+          {
+            "speaker": "Man",
+            "text": "Don't worry about it. You paid last time."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-07-Q01",
+            "kind": "meaning",
+            "prompt": "What does the man mean?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "He forgot his money as well"
+              },
+              {
+                "position": 2,
+                "text": "He will drive to the office"
+              },
+              {
+                "position": 3,
+                "text": "He has found the wallet"
+              },
+              {
+                "position": 4,
+                "text": "He will pay for lunch"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "You paid last time",
+            "explanation": {
+              "en": "She paid before, so he is offering to pay now.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-08",
+        "type": "short",
+        "title": "Professor Chan",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "Is Professor Chan free this afternoon?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "She's in meetings until five, but she usually answers emails the same day."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-08-Q01",
+            "kind": "suggestion",
+            "prompt": "What does the woman imply that the man should do?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Wait outside until five"
+              },
+              {
+                "position": 2,
+                "text": "Join the meeting"
+              },
+              {
+                "position": 3,
+                "text": "Send an email"
+              },
+              {
+                "position": 4,
+                "text": "Speak to another professor"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "she usually answers emails the same day",
+            "explanation": {
+              "en": "She is busy, so email is the way to reach her today.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-09",
+        "type": "short",
+        "title": "Weekend plans",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Are you still going hiking on Saturday?"
+          },
+          {
+            "speaker": "Man",
+            "text": "Have you seen the forecast?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-09-Q01",
+            "kind": "inference",
+            "prompt": "What does the man imply?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The weather may be bad"
+              },
+              {
+                "position": 2,
+                "text": "The path is difficult to find"
+              },
+              {
+                "position": 3,
+                "text": "He has already gone hiking"
+              },
+              {
+                "position": 4,
+                "text": "He wants her to come along"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "Have you seen the forecast?",
+            "explanation": {
+              "en": "The question suggests that bad weather may change the plan.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-10",
+        "type": "short",
+        "title": "The report",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "I thought you'd finished the sales report."
+          },
+          {
+            "speaker": "Woman",
+            "text": "So did I, until the manager asked for last year's figures too."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-10-Q01",
+            "kind": "inference",
+            "prompt": "What does the woman mean?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "She gave the report to the wrong person"
+              },
+              {
+                "position": 2,
+                "text": "She has never seen the sales figures"
+              },
+              {
+                "position": 3,
+                "text": "She has more work to do on the report"
+              },
+              {
+                "position": 4,
+                "text": "She finished the report a year ago"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "until the manager asked for last year's figures too",
+            "explanation": {
+              "en": "The manager wants more numbers, so the report is not finished.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-11",
+        "type": "short",
+        "title": "At the pharmacy",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Should I take this medicine before or after meals?"
+          },
+          {
+            "speaker": "Man",
+            "text": "After. On an empty stomach it may make you feel sick."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-11-Q01",
+            "kind": "detail",
+            "prompt": "When should the woman take the medicine?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "When she has eaten"
+              },
+              {
+                "position": 2,
+                "text": "When she wakes up"
+              },
+              {
+                "position": 3,
+                "text": "When she is hungry"
+              },
+              {
+                "position": 4,
+                "text": "When she feels sick"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "After. On an empty stomach it may make you feel sick",
+            "explanation": {
+              "en": "The man says after meals.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-12",
+        "type": "short",
+        "title": "The film",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "Everyone says that film is wonderful."
+          },
+          {
+            "speaker": "Woman",
+            "text": "The first half, maybe."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-12-Q01",
+            "kind": "opinion",
+            "prompt": "What does the woman think of the film?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The second half was not good"
+              },
+              {
+                "position": 2,
+                "text": "It was wonderful all the way"
+              },
+              {
+                "position": 3,
+                "text": "It was shorter than she expected"
+              },
+              {
+                "position": 4,
+                "text": "The first half was too long"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "The first half, maybe",
+            "explanation": {
+              "en": "She agrees only about the first half.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-13",
+        "type": "short",
+        "title": "The spare key",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "I'm locked out, and my roommate is away until tomorrow."
+          },
+          {
+            "speaker": "Man",
+            "text": "Doesn't the building manager keep a spare key?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-13-Q01",
+            "kind": "suggestion",
+            "prompt": "What does the man suggest?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Staying at a hotel tonight"
+              },
+              {
+                "position": 2,
+                "text": "Asking the building manager for help"
+              },
+              {
+                "position": 3,
+                "text": "Waiting until the roommate returns"
+              },
+              {
+                "position": 4,
+                "text": "Breaking the lock on the door"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "Doesn't the building manager keep a spare key?",
+            "explanation": {
+              "en": "His question suggests that the manager can open the door.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-14",
+        "type": "short",
+        "title": "Swimming lessons",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "I could never learn to swim at my age."
+          },
+          {
+            "speaker": "Woman",
+            "text": "My aunt started at sixty, and now she swims every morning."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-14-Q01",
+            "kind": "purpose",
+            "prompt": "Why does the woman mention her aunt?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "To correct the man about her age"
+              },
+              {
+                "position": 2,
+                "text": "To warn the man about the water"
+              },
+              {
+                "position": 3,
+                "text": "To invite the man to a party"
+              },
+              {
+                "position": 4,
+                "text": "To encourage the man"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "My aunt started at sixty",
+            "explanation": {
+              "en": "Her aunt started late and succeeded, so the man can too.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-SHORT-15",
+        "type": "short",
+        "title": "The apartment",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "The apartment is lovely, and it's so close to work."
+          },
+          {
+            "speaker": "Man",
+            "text": "If only the rent were as attractive."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-SHORT-15-Q01",
+            "kind": "meaning",
+            "prompt": "What does the man say about the apartment?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "It costs too much"
+              },
+              {
+                "position": 2,
+                "text": "It is far from work"
+              },
+              {
+                "position": 3,
+                "text": "It needs new furniture"
+              },
+              {
+                "position": 4,
+                "text": "It looks old and ugly"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "If only the rent were as attractive",
+            "explanation": {
+              "en": "\"If only\" shows a wish. The rent is not attractive, so it is too high.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-LONG-01",
+        "type": "long",
+        "title": "A lost suitcase",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Good evening. How can I help?"
+          },
+          {
+            "speaker": "Man",
+            "text": "My flight from Singapore landed an hour ago, but my suitcase never arrived."
+          },
+          {
+            "speaker": "Woman",
+            "text": "I'm sorry to hear that. Could I see your baggage receipt? Thank you. It seems your case missed the connection in Kuala Lumpur. It's on the first flight tomorrow, arriving at nine."
+          },
+          {
+            "speaker": "Man",
+            "text": "That's a problem. I have a job interview at ten, and my suit is in that case."
+          },
+          {
+            "speaker": "Woman",
+            "text": "I see. We can deliver it to your hotel, but it probably wouldn't get there before noon. If you came to this desk at half past nine, you could collect it yourself."
+          },
+          {
+            "speaker": "Man",
+            "text": "The interview is only ten minutes from the airport, so that might just work. Is there somewhere here to change?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Yes, there are changing rooms beside the arrivals hall. I'll put a note on your file so that you won't have to wait."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-LONG-01-Q01",
+            "kind": "detail",
+            "prompt": "Why is the man at the desk?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "He needs directions to his hotel"
+              },
+              {
+                "position": 2,
+                "text": "His flight was cancelled"
+              },
+              {
+                "position": 3,
+                "text": "He lost his baggage receipt"
+              },
+              {
+                "position": 4,
+                "text": "His suitcase did not arrive"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "my suitcase never arrived",
+            "explanation": {
+              "en": "He says that his suitcase never arrived.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-01-Q02",
+            "kind": "inference",
+            "prompt": "Why does the man not choose delivery to his hotel?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "He does not have a hotel room yet"
+              },
+              {
+                "position": 2,
+                "text": "The service is too expensive for him"
+              },
+              {
+                "position": 3,
+                "text": "The hotel is a long way from the airport"
+              },
+              {
+                "position": 4,
+                "text": "The suitcase would arrive too late"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "it probably wouldn't get there before noon",
+            "explanation": {
+              "en": "His interview is at ten, but delivery would be about noon.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-01-Q03",
+            "kind": "next action",
+            "prompt": "What will the man probably do the next morning?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Ask to change the interview time"
+              },
+              {
+                "position": 2,
+                "text": "Take the first flight to Singapore"
+              },
+              {
+                "position": 3,
+                "text": "Collect his case at the airport"
+              },
+              {
+                "position": 4,
+                "text": "Buy a new suit near his hotel"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "so that might just work",
+            "explanation": {
+              "en": "He agrees with the plan to come to the desk at half past nine.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-LONG-02",
+        "type": "long",
+        "title": "Choosing a project topic",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "Have you decided on a topic for the geography project?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "I wanted to write about rivers, but Dr. Patel said it was too broad."
+          },
+          {
+            "speaker": "Man",
+            "text": "She told me the same thing about cities. I ended up choosing just one street market."
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's clever. How will you get your information?"
+          },
+          {
+            "speaker": "Man",
+            "text": "I'm going to interview the sellers. Some of their families have worked there for fifty years."
+          },
+          {
+            "speaker": "Woman",
+            "text": "Maybe I could do something similar. There's a canal behind my grandmother's house that people used to travel on."
+          },
+          {
+            "speaker": "Man",
+            "text": "Used to? What happened to it?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "They built a road beside it in the eighties, and the boats slowly disappeared. My grandmother has a box full of old photographs."
+          },
+          {
+            "speaker": "Man",
+            "text": "Then you already have half your project. Show the photographs to Dr. Patel before Friday, because that's when she approves the topics."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-LONG-02-Q01",
+            "kind": "detail",
+            "prompt": "What was wrong with the woman's first idea?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "There was no information about it"
+              },
+              {
+                "position": 2,
+                "text": "It was not connected to geography"
+              },
+              {
+                "position": 3,
+                "text": "It covered too much"
+              },
+              {
+                "position": 4,
+                "text": "Another student had chosen it"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "Dr. Patel said it was too broad",
+            "explanation": {
+              "en": "\"Too broad\" means that the topic covered too many things.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-02-Q02",
+            "kind": "detail",
+            "prompt": "Why did boats stop using the canal?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The sellers moved to a market"
+              },
+              {
+                "position": 2,
+                "text": "The water became too dirty"
+              },
+              {
+                "position": 3,
+                "text": "A road was built next to it"
+              },
+              {
+                "position": 4,
+                "text": "The boats were too old to repair"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "They built a road beside it in the eighties, and the boats slowly disappeared",
+            "explanation": {
+              "en": "The boats disappeared after the road was built.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-02-Q03",
+            "kind": "suggestion",
+            "prompt": "What does the man advise the woman to do?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Finish her whole project by Friday"
+              },
+              {
+                "position": 2,
+                "text": "Take new photographs of the canal"
+              },
+              {
+                "position": 3,
+                "text": "Interview the sellers at his market"
+              },
+              {
+                "position": 4,
+                "text": "Show the photographs to Dr. Patel"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "Show the photographs to Dr. Patel before Friday",
+            "explanation": {
+              "en": "He says to show them before the topics are approved.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-LONG-03",
+        "type": "long",
+        "title": "The office garden",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Have you seen the email about the roof? They want to turn it into a garden."
+          },
+          {
+            "speaker": "Man",
+            "text": "I have, and I'm in two minds about it. It would be a lovely place for lunch, but who's going to water it in the hot season?"
+          },
+          {
+            "speaker": "Woman",
+            "text": "Volunteers, apparently. Each team would look after it for one week."
+          },
+          {
+            "speaker": "Man",
+            "text": "Our team can't even keep the plant by the window alive."
+          },
+          {
+            "speaker": "Woman",
+            "text": "That's true! But they're planning to use local plants that need very little water. And the building company says the soil will keep the top floor cooler."
+          },
+          {
+            "speaker": "Man",
+            "text": "Now that I do like. My desk is on the top floor, and by three o'clock it feels like an oven."
+          },
+          {
+            "speaker": "Woman",
+            "text": "Then you should come to the meeting on Wednesday. They're asking for opinions before they decide."
+          },
+          {
+            "speaker": "Man",
+            "text": "All right, but I'm not promising to dig."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-LONG-03-Q01",
+            "kind": "opinion",
+            "prompt": "How does the man feel about the plan at first?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "He is excited to start digging"
+              },
+              {
+                "position": 2,
+                "text": "He is not sure about it"
+              },
+              {
+                "position": 3,
+                "text": "He is completely against it"
+              },
+              {
+                "position": 4,
+                "text": "He is angry about the email"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "I'm in two minds about it",
+            "explanation": {
+              "en": "\"In two minds\" means that he has not decided.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-03-Q02",
+            "kind": "purpose",
+            "prompt": "Why does the man mention the plant by the window?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "To explain why his desk is always so hot"
+              },
+              {
+                "position": 2,
+                "text": "To ask the woman to water it for him"
+              },
+              {
+                "position": 3,
+                "text": "To show that his team is bad at caring for plants"
+              },
+              {
+                "position": 4,
+                "text": "To suggest a good plant for the roof garden"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "Our team can't even keep the plant by the window alive",
+            "explanation": {
+              "en": "He doubts that his team could look after a garden.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-LONG-03-Q03",
+            "kind": "detail",
+            "prompt": "Which benefit of the garden interests the man most?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "A cooler workplace"
+              },
+              {
+                "position": 2,
+                "text": "A chance to meet other teams"
+              },
+              {
+                "position": 3,
+                "text": "Free vegetables for lunch"
+              },
+              {
+                "position": 4,
+                "text": "More time away from his desk"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "Now that I do like",
+            "explanation": {
+              "en": "He says this about the soil keeping the top floor cooler.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-TALK-01",
+        "type": "talk",
+        "title": "Welcome to the night walk",
+        "script": [
+          {
+            "speaker": "Woman",
+            "text": "Good evening, everyone, and welcome to the forest night walk. Before we set off, a few points. Our walk is about two kilometres long and will take ninety minutes. That may sound slow, but we'll be stopping often to listen. Most of the animals here are easier to hear than to see. Please put your phones away. It isn't because of the noise. It's the light. Your eyes need about twenty minutes to get used to the dark, and one bright screen means that everybody has to start again. I have a red torch, which disturbs animals far less than a white one. If we're lucky, we'll hear owls near the lake. Last week's group did, although I can't promise anything. Finally, stay behind me on the path, because the ground is wet after this morning's rain. Any questions? No? Then let's begin."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-TALK-01-Q01",
+            "kind": "detail",
+            "prompt": "Why will the walk take ninety minutes?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The group will stop to listen"
+              },
+              {
+                "position": 2,
+                "text": "The path is long and steep"
+              },
+              {
+                "position": 3,
+                "text": "The group will rest at the lake"
+              },
+              {
+                "position": 4,
+                "text": "The guide has to walk slowly"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "we'll be stopping often to listen",
+            "explanation": {
+              "en": "The walk is short, but the group will stop many times.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-TALK-01-Q02",
+            "kind": "detail",
+            "prompt": "Why should people put away their phones?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The signal is weak in the forest"
+              },
+              {
+                "position": 2,
+                "text": "The light affects everyone's eyes"
+              },
+              {
+                "position": 3,
+                "text": "The noise frightens the animals"
+              },
+              {
+                "position": 4,
+                "text": "The rain could damage them"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "one bright screen means that everybody has to start again",
+            "explanation": {
+              "en": "She says the reason is the light, not the noise.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-TALK-01-Q03",
+            "kind": "inference",
+            "prompt": "What does the speaker say about owls?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The group may or may not hear them"
+              },
+              {
+                "position": 2,
+                "text": "The group will certainly see some"
+              },
+              {
+                "position": 3,
+                "text": "They have not been heard this month"
+              },
+              {
+                "position": 4,
+                "text": "They are found only in dry weather"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "I can't promise anything",
+            "explanation": {
+              "en": "Last week's group heard them, but she cannot promise it.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LISTEN-TALK-02",
+        "type": "talk",
+        "title": "Why we yawn",
+        "script": [
+          {
+            "speaker": "Man",
+            "text": "Today I'd like to look at something you may do during this lecture, although I hope not: yawning. For a long time, people believed that we yawn because we need more oxygen. It's a reasonable idea, but when researchers tested it by giving people air with extra oxygen, they yawned just as often as before. So that explanation is no longer widely accepted. Another idea is that yawning helps to cool the brain. Some experiments support this, but not every scientist is convinced. What we can say with more confidence is that yawning spreads. Seeing someone yawn, or even reading about it, can make you do the same. Interestingly, very young children do not seem to catch yawns easily. This ability usually appears at around the age of four or five, when children also become better at understanding other people's feelings. Whether the two are connected is still being studied, and that is the question for your reading this week."
+          }
+        ],
+        "questions": [
+          {
+            "id": "LISTEN-TALK-02-Q01",
+            "kind": "main idea",
+            "prompt": "What is the talk mainly about?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Why children need more sleep than adults"
+              },
+              {
+                "position": 2,
+                "text": "Possible reasons for yawning and how it spreads"
+              },
+              {
+                "position": 3,
+                "text": "How extra oxygen helps the human brain"
+              },
+              {
+                "position": 4,
+                "text": "How to stay awake during a long lecture"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "What we can say with more confidence is that yawning spreads",
+            "explanation": {
+              "en": "He discusses explanations for yawning and then how it spreads.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-TALK-02-Q02",
+            "kind": "detail",
+            "prompt": "What happened when people were given extra oxygen?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "They fell asleep more quickly"
+              },
+              {
+                "position": 2,
+                "text": "They yawned as much as before"
+              },
+              {
+                "position": 3,
+                "text": "They began to feel much warmer"
+              },
+              {
+                "position": 4,
+                "text": "They stopped yawning completely"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "they yawned just as often as before",
+            "explanation": {
+              "en": "The extra oxygen made no difference to the yawning.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LISTEN-TALK-02-Q03",
+            "kind": "detail",
+            "prompt": "What does the speaker say about very young children?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "They understand feelings better than adults"
+              },
+              {
+                "position": 2,
+                "text": "They yawn only when they are very tired"
+              },
+              {
+                "position": 3,
+                "text": "They yawn more often than adults do"
+              },
+              {
+                "position": 4,
+                "text": "They do not often catch yawns from others"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "very young children do not seem to catch yawns easily",
+            "explanation": {
+              "en": "This ability usually appears at about four or five years old.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      }
+    ]
+  }
+]

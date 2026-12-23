@@ -31,6 +31,7 @@
 | 2026-12-23 | Mock exams found by the owner are used only to compare structure and topics. No question or text is copied, and the files stay out of the repository | They belong to other authors. One (cuprep, not official) splits Reading into 15 cloze, 5 short-text and 40 long-text questions; our set is 15, 15 and 30 |
 | 2026-12-23 | 18 patterns, not 16. Added subjunctive and modifiers | A mock exam tests both and our questions did not cover them |
 | 2026-12-23 | The Reading set is now 15 cloze, 5 short-text and 40 long-text questions. Two spare short texts are extra practice | This replaces our own 15, 15 and 30 estimate. It matches the cuprep mock exam, which is not official |
+| 2026-12-23 | Listening practice joins Version 1 as written scripts, with no audio: 15 short dialogues, 9 questions on long dialogues and 6 on talks | The owner asked for it. Reading a script trains the question types but not the ear, so pages must say that it is not the same as the real test |
 
 ## To do before the site goes live (milestone 9)
 

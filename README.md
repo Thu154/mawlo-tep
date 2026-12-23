@@ -3,7 +3,7 @@
 CU-TEP grammar practice in English, Thai and Burmese, with two study buddies: Max and Milo.
 An independent study tool, not affiliated with Chulalongkorn University.
 
-**Keep this repository private.** `content/questions.json` and `content/reading.json` hold the answer keys.
+**Keep this repository private.** `content/questions.json`, `content/reading.json` and `content/listening.json` hold the answer keys.
 
 ## Run it on your computer
 
@@ -25,7 +25,7 @@ Test emails do not leave your computer. Read them at http://localhost:54324
 | `npm run build`, then `npm run test:e2e` | The whole account flow in a browser |
 | `node content/check-questions.mjs` | The question file |
 | `node content/check-lessons.mjs` | The lesson file |
-| `node content/check-reading.mjs` | The reading file |
+| `node content/check-sets.mjs` | The reading and listening files |
 
 To build the clickable preview, run `npx vite build --config design/preview/vite.config.mts`.
 

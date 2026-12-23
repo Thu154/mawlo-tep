@@ -28,6 +28,7 @@
 | 2026-12-23 | Reading practice moves from Version 2 to Version 1 | The owner asked for it. Reading is 60 of the 120 exam questions |
 | 2026-12-23 | A Reading set has 60 questions: 15 cloze, 15 on short texts and 30 on long texts | The total is from PLAN.md. The split inside it is our estimate, because no official numbers were found |
 | 2026-12-23 | Each reading answer stores the words in the text that prove it | Code can check that the proof is really there, and students can see it after answering |
+| 2026-12-23 | Mock exams found by the owner are used only to compare structure and topics. No question or text is copied, and the files stay out of the repository | They belong to other authors. One (cuprep, not official) splits Reading into 15 cloze, 5 short-text and 40 long-text questions; our set is 15, 15 and 30 |
 
 ## To do before the site goes live (milestone 9)
 

@@ -161,8 +161,10 @@ Each attempt belongs to exactly one practice session or one mock attempt. Add a 
 | VERB_TYPE | Types of verbs |
 | WORD_ORDER | Word order and inversion |
 | WORD_CHOICE | Word choice and repeated words |
+| SUBJUNCTIVE | Base verb after "suggest that" and similar words |
+| MODIFIER | Opening phrases that do not match the subject |
 
-Launch target: **10 questions per pattern, 160 in total.** The first set is in `questions.json`.
+Launch target: **10 questions per pattern, 180 in total.** The first set is in `questions.json`.
 
 ### Question file and answer checking
 - `questions.json` holds the sentence, 4 choices, correct position, correction and explanation. Square brackets mark the 4 underlined parts. An empty correction means the part must be removed.
@@ -232,7 +234,7 @@ Every path starts with the language: `/en`, `/th` or `/my`. Example: `/my/dashbo
 |---|---|---|
 | 1 | Project setup, login, three languages | A user can sign up, log in, log out and switch language on every page |
 | 2 | Schema, security rules, seed data | Student A cannot read student B's data or any answer key |
-| 3 | Exam page and lessons | All 16 patterns have a page in three languages, and missing translations fall back to English |
+| 3 | Exam page and lessons | All 18 patterns have a page in three languages, and missing translations fall back to English |
 | 4 | Practice flow | A 10-question session saves every attempt with result and time |
 | 5 | SQL views | Results match hand-calculated sample data |
 | 6 | Dashboard | Works with no data, little data and 30 days of data, on phone and desktop |
@@ -258,7 +260,7 @@ Get consent, collect as little personal data as possible, and let participants d
 |---|---|
 | Writing questions takes longer than coding | Launch with grammar only |
 | Wrong answer keys | Human review before publishing |
-| Three languages multiply the writing: 160 explanations become 480 | Write and check English first, then translate one pattern at a time |
+| Three languages multiply the writing: 180 explanations become 540 | Write and check English first, then translate one pattern at a time |
 | Unnatural or wrong translations | Fluent reviewer for Thai and for Burmese |
 | Building takes time from exam study | Limit work until the 9 January test |
 | Too few users for the study | Start inviting testers during Version 2 |

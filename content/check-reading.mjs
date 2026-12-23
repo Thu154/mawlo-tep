@@ -12,7 +12,14 @@ let textQuestions = 0;
 for (const set of sets) {
   const questions = set.parts.flatMap((part) => part.questions);
   total += questions.length;
-  if (questions.length !== 60) errors.push(`${set.id}: expected 60 questions, found ${questions.length}`);
+  // An exam set must have 15 cloze, 5 short-text and 40 long-text questions.
+  if (!["exam", "extra"].includes(set.kind)) errors.push(`${set.id}: kind must be exam or extra`);
+  if (set.kind === "exam") {
+    for (const [type, expected] of Object.entries({ cloze: 15, short: 5, long: 40 })) {
+      const found = set.parts.filter((part) => part.type === type).flatMap((part) => part.questions).length;
+      if (found !== expected) errors.push(`${set.id}: expected ${expected} ${type} questions, found ${found}`);
+    }
+  }
   for (const part of set.parts) {
     const text = part.paragraphs.join(" ");
     if (part.type === "cloze") {

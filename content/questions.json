@@ -5438,5 +5438,685 @@
       "my": null
     },
     "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-001",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 1,
+    "prompt": "The doctor [recommended] that [Anna] [takes] a short walk [every] morning.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "recommended"
+      },
+      {
+        "position": 2,
+        "text": "Anna"
+      },
+      {
+        "position": 3,
+        "text": "takes"
+      },
+      {
+        "position": 4,
+        "text": "every"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "take",
+    "corrected_sentence": "The doctor recommended that Anna take a short walk every morning.",
+    "explanation": {
+      "en": "After \"recommend that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-002",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 1,
+    "prompt": "The university [requires] that every applicant [submits] two [letters] of [recommendation].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "requires"
+      },
+      {
+        "position": 2,
+        "text": "submits"
+      },
+      {
+        "position": 3,
+        "text": "letters"
+      },
+      {
+        "position": 4,
+        "text": "recommendation"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "submit",
+    "corrected_sentence": "The university requires that every applicant submit two letters of recommendation.",
+    "explanation": {
+      "en": "After \"require that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-003",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 2,
+    "prompt": "It is essential that the medicine [is] kept [in] a cool place [away] from [direct] sunlight.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is"
+      },
+      {
+        "position": 2,
+        "text": "in"
+      },
+      {
+        "position": 3,
+        "text": "away"
+      },
+      {
+        "position": 4,
+        "text": "direct"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "be",
+    "corrected_sentence": "It is essential that the medicine be kept in a cool place away from direct sunlight.",
+    "explanation": {
+      "en": "After \"it is essential that\", use the base verb. The base form of \"is\" is \"be\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-004",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 2,
+    "prompt": "The committee [proposed] that the meeting [was] moved [to] a [larger] room.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "proposed"
+      },
+      {
+        "position": 2,
+        "text": "was"
+      },
+      {
+        "position": 3,
+        "text": "to"
+      },
+      {
+        "position": 4,
+        "text": "larger"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "be",
+    "corrected_sentence": "The committee proposed that the meeting be moved to a larger room.",
+    "explanation": {
+      "en": "After \"propose that\", use the base verb, even when the sentence is about the past: be moved.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-005",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 2,
+    "prompt": "[During] the interview, the editor [suggested] that the young writer [to use] [shorter] sentences.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "During"
+      },
+      {
+        "position": 2,
+        "text": "suggested"
+      },
+      {
+        "position": 3,
+        "text": "to use"
+      },
+      {
+        "position": 4,
+        "text": "shorter"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "use",
+    "corrected_sentence": "During the interview, the editor suggested that the young writer use shorter sentences.",
+    "explanation": {
+      "en": "After \"suggest that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-006",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 3,
+    "prompt": "The [new] rules demand that each driver [rest] for [at least] ten hours and [keeps] a written record.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "new"
+      },
+      {
+        "position": 2,
+        "text": "rest"
+      },
+      {
+        "position": 3,
+        "text": "at least"
+      },
+      {
+        "position": 4,
+        "text": "keeps"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "keep",
+    "corrected_sentence": "The new rules demand that each driver rest for at least ten hours and keep a written record.",
+    "explanation": {
+      "en": "\"Demand that\" controls both verbs, so both are base verbs: rest and keep.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-007",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 3,
+    "prompt": "The museum [politely] asks [that] visitors [stay] behind the line and [not to touch] the paintings.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "politely"
+      },
+      {
+        "position": 2,
+        "text": "that"
+      },
+      {
+        "position": 3,
+        "text": "stay"
+      },
+      {
+        "position": 4,
+        "text": "not to touch"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "not touch",
+    "corrected_sentence": "The museum politely asks that visitors stay behind the line and not touch the paintings.",
+    "explanation": {
+      "en": "After \"ask that\", use the base verb. The negative is \"not\" + base verb: not touch.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-008",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 2,
+    "prompt": "[Because of] the storm, the airline [requested] that every passenger [traveling] to the island [arrives] two hours early.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Because of"
+      },
+      {
+        "position": 2,
+        "text": "requested"
+      },
+      {
+        "position": 3,
+        "text": "traveling"
+      },
+      {
+        "position": 4,
+        "text": "arrives"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "arrive",
+    "corrected_sentence": "Because of the storm, the airline requested that every passenger traveling to the island arrive two hours early.",
+    "explanation": {
+      "en": "After \"request that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-009",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 2,
+    "prompt": "It is necessary that the final report [includes] a summary [written] in [plain] language for [readers] outside the field.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "includes"
+      },
+      {
+        "position": 2,
+        "text": "written"
+      },
+      {
+        "position": 3,
+        "text": "plain"
+      },
+      {
+        "position": 4,
+        "text": "readers"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "include",
+    "corrected_sentence": "It is necessary that the final report include a summary written in plain language for readers outside the field.",
+    "explanation": {
+      "en": "After \"it is necessary that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SUBJUNCTIVE-010",
+    "section": "WRITING",
+    "pattern": "SUBJUNCTIVE",
+    "difficulty": 1,
+    "prompt": "[Several] parents have [asked] that the school [provides] healthier [meals].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Several"
+      },
+      {
+        "position": 2,
+        "text": "asked"
+      },
+      {
+        "position": 3,
+        "text": "provides"
+      },
+      {
+        "position": 4,
+        "text": "meals"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "provide",
+    "corrected_sentence": "Several parents have asked that the school provide healthier meals.",
+    "explanation": {
+      "en": "After \"ask that\", use the base verb with every subject: no -s, no \"to\" and no past form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-001",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 1,
+    "prompt": "[Waiting for the bus], my phone [suddenly] [ran out] [of] power.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Waiting for the bus"
+      },
+      {
+        "position": 2,
+        "text": "suddenly"
+      },
+      {
+        "position": 3,
+        "text": "ran out"
+      },
+      {
+        "position": 4,
+        "text": "of"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "While I was waiting for the bus",
+    "corrected_sentence": "While I was waiting for the bus, my phone suddenly ran out of power.",
+    "explanation": {
+      "en": "The phone was not waiting for the bus. Say who was waiting.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-002",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "[Having finished] the experiment, [the equipment was cleaned by the students] [before] they [went] home.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Having finished"
+      },
+      {
+        "position": 2,
+        "text": "the equipment was cleaned by the students"
+      },
+      {
+        "position": 3,
+        "text": "before"
+      },
+      {
+        "position": 4,
+        "text": "went"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "the students cleaned the equipment",
+    "corrected_sentence": "Having finished the experiment, the students cleaned the equipment before they went home.",
+    "explanation": {
+      "en": "The students finished the experiment, so \"the students\" must come right after the comma.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-003",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "[Built] in 1890, [tourists admire the old station] [for] its [beautiful] glass roof.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Built"
+      },
+      {
+        "position": 2,
+        "text": "tourists admire the old station"
+      },
+      {
+        "position": 3,
+        "text": "for"
+      },
+      {
+        "position": 4,
+        "text": "beautiful"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "the old station is admired by tourists",
+    "corrected_sentence": "Built in 1890, the old station is admired by tourists for its beautiful glass roof.",
+    "explanation": {
+      "en": "The station was built in 1890, not the tourists, so the station must be the subject.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-004",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "To improve [your] [writing], [a diary should be kept] [every day].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "your"
+      },
+      {
+        "position": 2,
+        "text": "writing"
+      },
+      {
+        "position": 3,
+        "text": "a diary should be kept"
+      },
+      {
+        "position": 4,
+        "text": "every day"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "you should keep a diary",
+    "corrected_sentence": "To improve your writing, you should keep a diary every day.",
+    "explanation": {
+      "en": "A diary cannot want to improve your writing. The person must be the subject: you.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-005",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 3,
+    "prompt": "[Although] tired [after] the long flight, [the meeting was attended by Dr. Lee] [that afternoon].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Although"
+      },
+      {
+        "position": 2,
+        "text": "after"
+      },
+      {
+        "position": 3,
+        "text": "the meeting was attended by Dr. Lee"
+      },
+      {
+        "position": 4,
+        "text": "that afternoon"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "Dr. Lee attended the meeting",
+    "corrected_sentence": "Although tired after the long flight, Dr. Lee attended the meeting that afternoon.",
+    "explanation": {
+      "en": "Dr. Lee was tired, not the meeting, so Dr. Lee must be the subject.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-006",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "[Being very cold outside], the children [stayed] [indoors] and [played] board games.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Being very cold outside"
+      },
+      {
+        "position": 2,
+        "text": "stayed"
+      },
+      {
+        "position": 3,
+        "text": "indoors"
+      },
+      {
+        "position": 4,
+        "text": "played"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Because it was very cold outside",
+    "corrected_sentence": "Because it was very cold outside, the children stayed indoors and played board games.",
+    "explanation": {
+      "en": "The weather was cold outside, not the children. Give the first part its own subject: it.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-007",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 3,
+    "prompt": "The bridge looked much [smaller] [than] I [had expected] [flying over the city].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "smaller"
+      },
+      {
+        "position": 2,
+        "text": "than"
+      },
+      {
+        "position": 3,
+        "text": "had expected"
+      },
+      {
+        "position": 4,
+        "text": "flying over the city"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "when I flew over the city",
+    "corrected_sentence": "The bridge looked much smaller than I had expected when I flew over the city.",
+    "explanation": {
+      "en": "The bridge was not flying. Say who flew over the city.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-008",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "The [old] photographs [were found] [in] a box [while cleaning the attic].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "old"
+      },
+      {
+        "position": 2,
+        "text": "were found"
+      },
+      {
+        "position": 3,
+        "text": "in"
+      },
+      {
+        "position": 4,
+        "text": "while cleaning the attic"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "while we were cleaning the attic",
+    "corrected_sentence": "The old photographs were found in a box while we were cleaning the attic.",
+    "explanation": {
+      "en": "The photographs did not clean the attic. Say who was cleaning.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-009",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 2,
+    "prompt": "The [tall] towers could be [seen] [clearly] [driving across the bridge].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "tall"
+      },
+      {
+        "position": 2,
+        "text": "seen"
+      },
+      {
+        "position": 3,
+        "text": "clearly"
+      },
+      {
+        "position": 4,
+        "text": "driving across the bridge"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "as we drove across the bridge",
+    "corrected_sentence": "The tall towers could be seen clearly as we drove across the bridge.",
+    "explanation": {
+      "en": "The towers were not driving. Say who was driving.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "MODIFIER-010",
+    "section": "WRITING",
+    "pattern": "MODIFIER",
+    "difficulty": 3,
+    "prompt": "[When only six years old], Maria's family [moved] to [another] city [because of] her father's job.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "When only six years old"
+      },
+      {
+        "position": 2,
+        "text": "moved"
+      },
+      {
+        "position": 3,
+        "text": "another"
+      },
+      {
+        "position": 4,
+        "text": "because of"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "When she was only six years old",
+    "corrected_sentence": "When she was only six years old, Maria's family moved to another city because of her father's job.",
+    "explanation": {
+      "en": "Maria was six years old, not her family. Give the first part its own subject: she.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
   }
 ]

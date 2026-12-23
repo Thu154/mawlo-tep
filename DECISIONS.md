@@ -29,6 +29,8 @@
 | 2026-12-23 | A Reading set has 60 questions: 15 cloze, 15 on short texts and 30 on long texts | The total is from PLAN.md. The split inside it is our estimate, because no official numbers were found |
 | 2026-12-23 | Each reading answer stores the words in the text that prove it | Code can check that the proof is really there, and students can see it after answering |
 | 2026-12-23 | Mock exams found by the owner are used only to compare structure and topics. No question or text is copied, and the files stay out of the repository | They belong to other authors. One (cuprep, not official) splits Reading into 15 cloze, 5 short-text and 40 long-text questions; our set is 15, 15 and 30 |
+| 2026-12-23 | 18 patterns, not 16. Added subjunctive and modifiers | A mock exam tests both and our questions did not cover them |
+| 2026-12-23 | The Reading set is now 15 cloze, 5 short-text and 40 long-text questions. Two spare short texts are extra practice | This replaces our own 15, 15 and 30 estimate. It matches the cuprep mock exam, which is not official |
 
 ## To do before the site goes live (milestone 9)
 

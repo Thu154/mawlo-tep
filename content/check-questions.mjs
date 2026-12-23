@@ -3,7 +3,8 @@
 import { readFileSync } from "node:fs";
 
 const PATTERNS = ["WORD_FORM", "SV_AGREE", "TENSE", "PASSIVE", "GER_INF", "PARTICIPLE", "PRONOUN",
-  "REL_CLAUSE", "DETERMINER", "PREPOSITION", "CONJUNCTION", "COMPARISON", "CONDITIONAL", "VERB_TYPE", "WORD_ORDER", "WORD_CHOICE"];
+  "REL_CLAUSE", "DETERMINER", "PREPOSITION", "CONJUNCTION", "COMPARISON", "CONDITIONAL", "VERB_TYPE", "WORD_ORDER", "WORD_CHOICE",
+  "SUBJUNCTIVE", "MODIFIER"];
 const PER_PATTERN = 10;
 
 const questions = JSON.parse(readFileSync(new URL("./questions.json", import.meta.url), "utf8"));

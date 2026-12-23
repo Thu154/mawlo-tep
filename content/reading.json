@@ -22,22 +22,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "spend"
-              },
-              {
-                "position": 2,
                 "text": "spends"
               },
               {
+                "position": 2,
+                "text": "spent"
+              },
+              {
                 "position": 3,
-                "text": "spending"
+                "text": "spend"
               },
               {
                 "position": 4,
-                "text": "spent"
+                "text": "spending"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 3,
             "evidence": null,
             "explanation": {
               "en": "After \"may\", use the base verb.",
@@ -84,22 +84,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "many"
-              },
-              {
-                "position": 2,
-                "text": "number"
-              },
-              {
-                "position": 3,
                 "text": "deal"
               },
               {
-                "position": 4,
+                "position": 2,
                 "text": "amount"
+              },
+              {
+                "position": 3,
+                "text": "many"
+              },
+              {
+                "position": 4,
+                "text": "number"
               }
             ],
-            "correct_position": 2,
+            "correct_position": 4,
             "evidence": null,
             "explanation": {
               "en": "\"A number of\" goes with plural countable nouns such as \"towns\".",
@@ -115,22 +115,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "who"
-              },
-              {
-                "position": 2,
                 "text": "where"
               },
               {
-                "position": 3,
+                "position": 2,
                 "text": "which"
               },
               {
-                "position": 4,
+                "position": 3,
                 "text": "what"
+              },
+              {
+                "position": 4,
+                "text": "who"
               }
             ],
-            "correct_position": 2,
+            "correct_position": 1,
             "evidence": null,
             "explanation": {
               "en": "\"Where\" refers to \"places\" and a full clause follows it.",
@@ -146,7 +146,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "what"
+                "text": "which"
               },
               {
                 "position": 2,
@@ -154,14 +154,14 @@
               },
               {
                 "position": 3,
-                "text": "which"
+                "text": "that"
               },
               {
                 "position": 4,
-                "text": "that"
+                "text": "what"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 1,
             "evidence": null,
             "explanation": {
               "en": "After a comma, \"which\" adds information about the fee.",
@@ -177,22 +177,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "at"
-              },
-              {
-                "position": 2,
                 "text": "in"
               },
               {
+                "position": 2,
+                "text": "at"
+              },
+              {
                 "position": 3,
-                "text": "on"
+                "text": "by"
               },
               {
                 "position": 4,
-                "text": "by"
+                "text": "on"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 2,
             "evidence": null,
             "explanation": {
               "en": "The fixed phrase is \"at a time\".",
@@ -208,22 +208,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "shown"
-              },
-              {
-                "position": 2,
-                "text": "showed"
-              },
-              {
-                "position": 3,
                 "text": "showing"
               },
               {
-                "position": 4,
+                "position": 2,
                 "text": "show"
+              },
+              {
+                "position": 3,
+                "text": "showed"
+              },
+              {
+                "position": 4,
+                "text": "shown"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 4,
             "evidence": null,
             "explanation": {
               "en": "The members receive the action, so use the passive: are shown.",
@@ -239,22 +239,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "they"
-              },
-              {
-                "position": 2,
                 "text": "it"
               },
               {
-                "position": 3,
+                "position": 2,
                 "text": "them"
+              },
+              {
+                "position": 3,
+                "text": "they"
               },
               {
                 "position": 4,
                 "text": "their"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 2,
             "evidence": null,
             "explanation": {
               "en": "The object pronoun must match the plural noun \"machines\".",
@@ -274,18 +274,18 @@
               },
               {
                 "position": 2,
-                "text": "In addition"
+                "text": "For instance"
               },
               {
                 "position": 3,
-                "text": "Otherwise"
+                "text": "In addition"
               },
               {
                 "position": 4,
-                "text": "For instance"
+                "text": "Otherwise"
               }
             ],
-            "correct_position": 2,
+            "correct_position": 3,
             "evidence": null,
             "explanation": {
               "en": "The sentence adds one more benefit.",
@@ -301,11 +301,11 @@
             "choices": [
               {
                 "position": 1,
-                "text": "asks"
+                "text": "ask"
               },
               {
                 "position": 2,
-                "text": "ask"
+                "text": "asks"
               },
               {
                 "position": 3,
@@ -332,22 +332,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "However"
-              },
-              {
-                "position": 2,
                 "text": "Therefore"
               },
               {
+                "position": 2,
+                "text": "As a result"
+              },
+              {
                 "position": 3,
-                "text": "Similarly"
+                "text": "However"
               },
               {
                 "position": 4,
-                "text": "As a result"
+                "text": "Similarly"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 3,
             "evidence": null,
             "explanation": {
               "en": "The text changes from benefits to difficulties.",
@@ -402,14 +402,14 @@
               },
               {
                 "position": 3,
-                "text": "on"
+                "text": "with"
               },
               {
                 "position": 4,
-                "text": "with"
+                "text": "on"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 4,
             "evidence": null,
             "explanation": {
               "en": "The verb \"depend\" goes with \"on\".",
@@ -425,7 +425,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "If"
+                "text": "Because"
               },
               {
                 "position": 2,
@@ -433,14 +433,14 @@
               },
               {
                 "position": 3,
-                "text": "Unless"
+                "text": "If"
               },
               {
                 "position": 4,
-                "text": "Because"
+                "text": "Unless"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 4,
             "evidence": null,
             "explanation": {
               "en": "The libraries will close if money is not found, so \"unless\" is needed.",
@@ -456,22 +456,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "hope"
-              },
-              {
-                "position": 2,
                 "text": "hopefully"
               },
               {
+                "position": 2,
+                "text": "hope"
+              },
+              {
                 "position": 3,
-                "text": "hopes"
+                "text": "hopeful"
               },
               {
                 "position": 4,
-                "text": "hopeful"
+                "text": "hopes"
               }
             ],
-            "correct_position": 4,
+            "correct_position": 3,
             "evidence": null,
             "explanation": {
               "en": "After \"remain\", use an adjective.",
@@ -531,7 +531,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "Leave them for the IT team"
+                "text": "Carry them to the first floor"
               },
               {
                 "position": 2,
@@ -539,14 +539,14 @@
               },
               {
                 "position": 3,
-                "text": "Carry them to the first floor"
+                "text": "Take them home for the weekend"
               },
               {
                 "position": 4,
-                "text": "Take them home for the weekend"
+                "text": "Leave them for the IT team"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 4,
             "evidence": "Do not pack computers; the IT team will move them over the weekend",
             "explanation": {
               "en": "The IT team will move the computers, so staff should not pack them.",
@@ -562,22 +562,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "It will be left beside the desk"
+                "text": "It will stay in storage until the work is done"
               },
               {
                 "position": 2,
-                "text": "It will be thrown away when the repairs are finished"
-              },
-              {
-                "position": 3,
                 "text": "It will be sent to the IT team"
               },
               {
+                "position": 3,
+                "text": "It will be left beside the desk"
+              },
+              {
                 "position": 4,
-                "text": "It will stay in storage until the work is done"
+                "text": "It will be thrown away when the repairs are finished"
               }
             ],
-            "correct_position": 4,
+            "correct_position": 1,
             "evidence": "boxes without names will be kept in storage until the repairs are finished",
             "explanation": {
               "en": "Boxes without names stay in storage until the repairs end.",
@@ -593,22 +593,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "Staff who normally use the rear entrance"
+                "text": "Staff who need a special desk for health reasons"
               },
               {
                 "position": 2,
-                "text": "Staff who cannot finish packing in time"
-              },
-              {
-                "position": 3,
                 "text": "Staff who park their cars behind the office building"
               },
               {
+                "position": 3,
+                "text": "Staff who normally use the rear entrance"
+              },
+              {
                 "position": 4,
-                "text": "Staff who need a special desk for health reasons"
+                "text": "Staff who cannot finish packing in time"
               }
             ],
-            "correct_position": 4,
+            "correct_position": 1,
             "evidence": "If you have a medical reason for needing a particular type of desk, contact Facilities before 1 March",
             "explanation": {
               "en": "Only people with a medical need for a particular desk are asked to do this.",
@@ -624,7 +624,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "It will be locked after the repairs end"
+                "text": "It is used only by the repair team"
               },
               {
                 "position": 2,
@@ -632,11 +632,11 @@
               },
               {
                 "position": 3,
-                "text": "It leads only to the third floor"
+                "text": "It will be locked after the repairs end"
               },
               {
                 "position": 4,
-                "text": "It is used only by the repair team"
+                "text": "It leads only to the third floor"
               }
             ],
             "correct_position": 2,
@@ -650,6 +650,1325 @@
           }
         ]
       },
+      {
+        "id": "LONG-01",
+        "type": "long",
+        "title": "The journey of the potato",
+        "paragraphs": [
+          "The potato is so common today that it is easy to forget how far it has travelled. People in the Andes mountains of South America were growing potatoes thousands of years before Europeans arrived. They developed many varieties, each suited to a different height or type of soil. They also learned to preserve them. By leaving potatoes outside on freezing nights and pressing out the water during the day, they made a light, dry food that could be stored for years.",
+          "Spanish ships brought the potato to Europe in the sixteenth century, but it was not an immediate success. Many Europeans were suspicious of a plant that grew underground and was not mentioned in the Bible. Some believed that it caused disease. For a long time it was grown mainly as a curiosity in gardens or as food for animals.",
+          "Attitudes changed slowly, and often because of hunger. Potatoes produced more food from a small field than wheat did, and they were harder for passing armies to destroy, since the crop stayed hidden in the soil. In the eighteenth century, several rulers encouraged farmers to plant them. As harvests became more reliable, populations in many parts of northern Europe grew.",
+          "Dependence on a single crop, however, carried a serious risk. In Ireland, millions of poor families ate little except potatoes, and most of them grew the same variety. When a plant disease reached the country in 1845, it spread quickly from field to field because the plants were so alike. Harvests failed for several years. About a million people died, and at least a million more left the country.",
+          "Today scientists see the older varieties of the Andes as a kind of insurance. Thousands of them are kept in special collections. If a new disease appears, or if the climate becomes hotter and drier, some of these forgotten potatoes may contain exactly the qualities that farmers need. The people who first grew them understood something that later generations had to learn painfully: variety is a form of safety."
+        ],
+        "questions": [
+          {
+            "id": "LONG-01-Q01",
+            "kind": "main idea",
+            "prompt": "What is the main idea of the passage?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Potatoes are healthier than wheat and should be eaten more often"
+              },
+              {
+                "position": 2,
+                "text": "The history of the potato shows both its value and the danger of relying on one variety"
+              },
+              {
+                "position": 3,
+                "text": "Europeans improved the potato so much that it became more important than wheat in South America"
+              },
+              {
+                "position": 4,
+                "text": "The potato was the main cause of war between European countries"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "variety is a form of safety",
+            "explanation": {
+              "en": "The passage follows the potato's success and ends with the lesson that variety keeps people safe.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q02",
+            "kind": "detail",
+            "prompt": "How did people in the Andes make potatoes last for years?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "They froze them and removed the water"
+              },
+              {
+                "position": 2,
+                "text": "They kept them in holes deep under the ground"
+              },
+              {
+                "position": 3,
+                "text": "They planted them at different heights"
+              },
+              {
+                "position": 4,
+                "text": "They cooked them with salt"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "By leaving potatoes outside on freezing nights and pressing out the water during the day",
+            "explanation": {
+              "en": "Freezing the potatoes and pressing out the water made a dry food that could be stored.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q03",
+            "kind": "vocabulary",
+            "prompt": "The word \"suspicious\" in paragraph 2 is closest in meaning to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "excited"
+              },
+              {
+                "position": 2,
+                "text": "not aware"
+              },
+              {
+                "position": 3,
+                "text": "jealous"
+              },
+              {
+                "position": 4,
+                "text": "not trusting"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "Many Europeans were suspicious of a plant that grew underground",
+            "explanation": {
+              "en": "The reasons that follow show that people did not trust the plant.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q04",
+            "kind": "detail",
+            "prompt": "Why was a potato crop safer than wheat in times of war?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "It grew much faster than the armies could move"
+              },
+              {
+                "position": 2,
+                "text": "It could not easily be seen or destroyed"
+              },
+              {
+                "position": 3,
+                "text": "Soldiers did not like its taste"
+              },
+              {
+                "position": 4,
+                "text": "Rulers sent guards to protect it"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "harder for passing armies to destroy, since the crop stayed hidden in the soil",
+            "explanation": {
+              "en": "The crop was under the soil, so armies could not destroy it easily.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q05",
+            "kind": "detail",
+            "prompt": "Why did the disease of 1845 spread so quickly in Ireland?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Farmers moved their crops to new fields"
+              },
+              {
+                "position": 2,
+                "text": "The potatoes had been stored too long"
+              },
+              {
+                "position": 3,
+                "text": "Most of the plants were the same type"
+              },
+              {
+                "position": 4,
+                "text": "The weather was hotter than usual"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "it spread quickly from field to field because the plants were so alike",
+            "explanation": {
+              "en": "The plants were very similar, so the disease could attack all of them.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q06",
+            "kind": "vocabulary",
+            "prompt": "Why does the writer call the older varieties \"a kind of insurance\"?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "They belong to large companies, not to local farmers"
+              },
+              {
+                "position": 2,
+                "text": "They may protect farmers from future problems"
+              },
+              {
+                "position": 3,
+                "text": "They can be sold for a high price"
+              },
+              {
+                "position": 4,
+                "text": "They are cheaper to grow than new ones"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "some of these forgotten potatoes may contain exactly the qualities that farmers need",
+            "explanation": {
+              "en": "Insurance protects you from a future problem, as these varieties may do.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q07",
+            "kind": "inference",
+            "prompt": "What can be inferred about the Andean farmers?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Their way of growing many varieties was wise"
+              },
+              {
+                "position": 2,
+                "text": "They were the first people to sell potatoes to Spain"
+              },
+              {
+                "position": 3,
+                "text": "They depended on a single variety"
+              },
+              {
+                "position": 4,
+                "text": "They stopped growing potatoes after 1845"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "The people who first grew them understood something that later generations had to learn painfully",
+            "explanation": {
+              "en": "The writer says they already understood the value of variety.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-01-Q08",
+            "kind": "organisation",
+            "prompt": "How is the passage mainly organised?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "As an argument for and against eating potatoes"
+              },
+              {
+                "position": 2,
+                "text": "In order of time, ending with a lesson for today"
+              },
+              {
+                "position": 3,
+                "text": "As a comparison of two countries and the food that they grew"
+              },
+              {
+                "position": 4,
+                "text": "As a list of problems, each with a solution"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "Today scientists see the older varieties of the Andes as a kind of insurance",
+            "explanation": {
+              "en": "It moves from the early Andes to today and ends with a lesson.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LONG-02",
+        "type": "long",
+        "title": "The mystery of the purr",
+        "paragraphs": [
+          "Few sounds are as familiar to cat owners as the purr, yet for many years scientists did not agree about how it is made. The sound is unusual because it continues while the animal breathes both in and out. Most animal calls, by contrast, are produced only when air leaves the lungs.",
+          "The traditional explanation is that the brain sends a rapid, repeated signal to small muscles in the throat. These muscles tighten and relax many times each second, opening and closing the space between the vocal folds. As air passes through, it is broken into quick pulses, which we hear as a low, steady sound.",
+          "A study published in 2023 suggested that this may not be the whole story. Researchers examined the voice boxes of cats that had died of natural illnesses. When warm, damp air was blown through them, they made sounds in the same low range as a purr, although no brain signals or moving muscles were involved. The team also described small pads inside the vocal folds that may help such light animals to produce such deep notes. The researchers did not claim that muscles play no part. They argued instead that muscles might shape a sound that the voice box can already make by itself.",
+          "If the question of how is difficult, the question of why is harder still. Cats often purr when they are resting beside someone they trust, so many owners assume that the sound simply means happiness. However, cats have also been heard purring when they are injured, frightened or giving birth. Some scientists therefore think that purring may help a cat to calm itself, much as a person might hum in a stressful moment.",
+          "Cats also seem to have learned to use the sound on us. In one experiment, people listened to recordings of cats that were purring for food and cats that were purring for other reasons. Listeners judged the food purrs to be more urgent and less pleasant, even if they had never owned a cat. Hidden inside those purrs was a higher sound, similar in some ways to a baby's cry. Whatever its origin, the purr is clearly more than a sign of a contented pet."
+        ],
+        "questions": [
+          {
+            "id": "LONG-02-Q01",
+            "kind": "main idea",
+            "prompt": "What is the passage mainly about?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Why cats make better pets than other animals"
+              },
+              {
+                "position": 2,
+                "text": "How cats first came to live with humans thousands of years ago"
+              },
+              {
+                "position": 3,
+                "text": "How to understand if a cat is ill"
+              },
+              {
+                "position": 4,
+                "text": "What scientists have learned about how and why cats purr"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "If the question of how is difficult, the question of why is harder still",
+            "explanation": {
+              "en": "The first half is about how cats purr and the second half is about why.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q02",
+            "kind": "detail",
+            "prompt": "How is purring different from most animal calls?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "It is made while breathing in as well as out"
+              },
+              {
+                "position": 2,
+                "text": "It is made without using any air"
+              },
+              {
+                "position": 3,
+                "text": "It is always louder than the calls of other animals"
+              },
+              {
+                "position": 4,
+                "text": "It can be heard only by other cats"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "it continues while the animal breathes both in and out",
+            "explanation": {
+              "en": "Most calls happen only when air leaves the lungs, but purring does not stop.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q03",
+            "kind": "detail",
+            "prompt": "What did the 2023 study show?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Muscles play no part in purring"
+              },
+              {
+                "position": 2,
+                "text": "Only sick cats are able to purr"
+              },
+              {
+                "position": 3,
+                "text": "Cats purr more often and more deeply when the weather is warm and damp"
+              },
+              {
+                "position": 4,
+                "text": "A purr-like sound can be made without moving muscles"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "although no brain signals or moving muscles were involved",
+            "explanation": {
+              "en": "The voice boxes made the sound without muscles, but the team did not say muscles play no part.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q04",
+            "kind": "reference",
+            "prompt": "The word \"they\" in \"they made sounds in the same low range\" refers to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "the voice boxes"
+              },
+              {
+                "position": 2,
+                "text": "the researchers"
+              },
+              {
+                "position": 3,
+                "text": "brain signals"
+              },
+              {
+                "position": 4,
+                "text": "natural illnesses"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "When warm, damp air was blown through them, they made sounds in the same low range as a purr",
+            "explanation": {
+              "en": "Air was blown through the voice boxes, and these made the sounds.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q05",
+            "kind": "purpose",
+            "prompt": "Why does the writer mention a person who hums?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "To explain how vocal folds work"
+              },
+              {
+                "position": 2,
+                "text": "To prove that cats enjoy music"
+              },
+              {
+                "position": 3,
+                "text": "To compare purring with a way of calming oneself"
+              },
+              {
+                "position": 4,
+                "text": "To show that people are able to copy the sound of a cat"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "purring may help a cat to calm itself, much as a person might hum in a stressful moment",
+            "explanation": {
+              "en": "The comparison shows how purring might help a cat in a difficult moment.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q06",
+            "kind": "detail",
+            "prompt": "What did listeners notice about the purrs for food?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "They were much lower"
+              },
+              {
+                "position": 2,
+                "text": "They sounded more urgent"
+              },
+              {
+                "position": 3,
+                "text": "They were easier to enjoy"
+              },
+              {
+                "position": 4,
+                "text": "They could be heard only by cat owners"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "Listeners judged the food purrs to be more urgent and less pleasant",
+            "explanation": {
+              "en": "People heard the food purrs as more urgent, even without owning a cat.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q07",
+            "kind": "vocabulary",
+            "prompt": "The word \"contented\" in the last sentence is closest in meaning to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "trained"
+              },
+              {
+                "position": 2,
+                "text": "hungry"
+              },
+              {
+                "position": 3,
+                "text": "happy"
+              },
+              {
+                "position": 4,
+                "text": "noisy"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "the purr is clearly more than a sign of a contented pet",
+            "explanation": {
+              "en": "The passage says many people think a purr simply means happiness.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-02-Q08",
+            "kind": "inference",
+            "prompt": "With which statement would the writer most likely agree?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Scientists now fully understand purring"
+              },
+              {
+                "position": 2,
+                "text": "A purring cat is not always a happy cat"
+              },
+              {
+                "position": 3,
+                "text": "Cats purr only when people are near"
+              },
+              {
+                "position": 4,
+                "text": "Owners should not respond to purring"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "cats have also been heard purring when they are injured, frightened or giving birth",
+            "explanation": {
+              "en": "Cats also purr when they are hurt or afraid, so purring does not always mean happiness.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LONG-03",
+        "type": "long",
+        "title": "Is a shorter week a better week?",
+        "paragraphs": [
+          "Imagine finishing work every Thursday afternoon and receiving the same salary as before. A few years ago this would have sounded like a dream. Now companies in several countries have tested a four-day week, and many of them report that they do not want to go back.",
+          "Supporters of the idea make a simple argument. Office workers, they say, lose hours each day to long meetings, unnecessary emails and constant interruptions. When a day is taken away, teams are forced to decide what really matters. Meetings become shorter, and tasks that nobody needed quietly disappear. Employees return on Monday better rested, and fewer of them leave for other jobs.",
+          "I find much of this convincing, but I am not ready to celebrate yet. To begin with, the companies that join such trials usually choose to do so. They tend to be well organised already, and their managers want the experiment to succeed. We should be careful about assuming that the results would be the same everywhere.",
+          "More importantly, not all work can be squeezed. A designer may be able to finish five days of work in four, but a nurse cannot care for patients more quickly, and a bus cannot be driven through the city at double speed. In jobs like these, a shorter week means hiring more people, and someone has to pay for them. If only office staff gain an extra day of rest, the gap between comfortable jobs and hard ones will grow wider.",
+          "None of this means that the idea should be abandoned. It means that we should ask a better question. Instead of asking whether everyone should work four days, we could ask what each kind of worker needs in order to rest properly. For some, the answer will be a free Friday. For others, it may be a timetable that is known a month in advance, or simply enough colleagues to make a real lunch break possible. A shorter week is one good tool. It is not the whole toolbox."
+        ],
+        "questions": [
+          {
+            "id": "LONG-03-Q01",
+            "kind": "main idea",
+            "prompt": "What is the writer's main point?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Office workers should be paid less than nurses"
+              },
+              {
+                "position": 2,
+                "text": "Every company should change to a four-day week as soon as possible to keep its workers"
+              },
+              {
+                "position": 3,
+                "text": "A four-day week always makes workers less productive"
+              },
+              {
+                "position": 4,
+                "text": "A four-day week can help, but it does not suit every kind of job"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "A shorter week is one good tool. It is not the whole toolbox",
+            "explanation": {
+              "en": "The writer accepts the benefits but says different workers need different solutions.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q02",
+            "kind": "tone",
+            "prompt": "Which word best describes the writer's attitude to the four-day week?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Cautious"
+              },
+              {
+                "position": 2,
+                "text": "Bored"
+              },
+              {
+                "position": 3,
+                "text": "Angry"
+              },
+              {
+                "position": 4,
+                "text": "Delighted"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "I find much of this convincing, but I am not ready to celebrate yet",
+            "explanation": {
+              "en": "The writer sees good points but wants to be careful.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q03",
+            "kind": "inference",
+            "prompt": "Why does the writer doubt the results of the trials?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The workers did not tell the truth"
+              },
+              {
+                "position": 2,
+                "text": "The companies that took part were not typical"
+              },
+              {
+                "position": 3,
+                "text": "The managers wanted the trials to fail"
+              },
+              {
+                "position": 4,
+                "text": "The trials lasted for only a few weeks in each country"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "They tend to be well organised already, and their managers want the experiment to succeed",
+            "explanation": {
+              "en": "Companies that choose to join are already well organised, so others may get different results.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q04",
+            "kind": "vocabulary",
+            "prompt": "The word \"squeezed\" in paragraph 4 is closest in meaning to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "fitted into less time"
+              },
+              {
+                "position": 2,
+                "text": "done by machines"
+              },
+              {
+                "position": 3,
+                "text": "paid for in advance"
+              },
+              {
+                "position": 4,
+                "text": "shared with customers"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "A designer may be able to finish five days of work in four",
+            "explanation": {
+              "en": "The example is about doing the same work in fewer days.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q05",
+            "kind": "purpose",
+            "prompt": "Why does the writer mention a bus?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "To show that some work cannot be done faster"
+              },
+              {
+                "position": 2,
+                "text": "To explain why workers arrive late"
+              },
+              {
+                "position": 3,
+                "text": "To compare the cost of travel in two cities"
+              },
+              {
+                "position": 4,
+                "text": "To suggest that workers should use public transport"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "a bus cannot be driven through the city at double speed",
+            "explanation": {
+              "en": "The bus is an example of a job that always takes the same time.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q06",
+            "kind": "detail",
+            "prompt": "What would hospitals need in order to offer nurses a shorter week?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Faster nurses"
+              },
+              {
+                "position": 2,
+                "text": "Fewer patients"
+              },
+              {
+                "position": 3,
+                "text": "Shorter meetings"
+              },
+              {
+                "position": 4,
+                "text": "More staff"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "In jobs like these, a shorter week means hiring more people",
+            "explanation": {
+              "en": "The writer says jobs such as nursing would need more people.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q07",
+            "kind": "inference",
+            "prompt": "What does the writer fear if only office staff get a four-day week?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Differences between workers will become greater"
+              },
+              {
+                "position": 2,
+                "text": "Companies will hold more trials"
+              },
+              {
+                "position": 3,
+                "text": "Offices will close on Mondays"
+              },
+              {
+                "position": 4,
+                "text": "Nurses will become designers"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "the gap between comfortable jobs and hard ones will grow wider",
+            "explanation": {
+              "en": "The gap between comfortable and hard jobs would become wider.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-03-Q08",
+            "kind": "reference",
+            "prompt": "In paragraph 5, \"For others\" refers to other",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Fridays"
+              },
+              {
+                "position": 2,
+                "text": "workers"
+              },
+              {
+                "position": 3,
+                "text": "questions"
+              },
+              {
+                "position": 4,
+                "text": "companies"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "ask what each kind of worker needs in order to rest properly. For some, the answer will be a free Friday. For others",
+            "explanation": {
+              "en": "The sentence before is about what each kind of worker needs.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LONG-04",
+        "type": "long",
+        "title": "The hidden importance of sand",
+        "paragraphs": [
+          "Ask someone to name the world's most valuable natural materials, and they will probably mention oil, gold or fresh water. Few people would think of sand. Yet modern life is built on it, often in the most literal way. Sand is mixed with cement, water and small stones to make concrete, and it is melted to produce glass for windows, bottles and screens.",
+          "Since deserts are full of sand, it may seem strange that anyone could worry about running out. The difficulty lies in its shape. Desert sand has been rolled by the wind for thousands of years, so its grains are smooth and round. Builders generally prefer grains with rough edges, because these hold together better in concrete. Such sand is usually found in rivers, on lake beds and along coasts.",
+          "Taking too much sand from these places can cause serious harm. When a river bed is dug out, the banks may collapse, and bridges can be weakened. Fish lose the shallow areas where they lay their eggs. On some coasts, beaches that once protected villages from storms have become narrower. Because the damage happens slowly and often far from big cities, it receives little public attention.",
+          "Controlling the trade is not simple. Sand is heavy and cheap, and it can be collected with basic equipment, so illegal digging is hard to stop. In some regions it also provides work for people who have few other choices. A sudden ban, therefore, might protect a river but leave many families without an income.",
+          "There are more promising answers. Old concrete can be crushed and used again, and waste glass can be ground into a material similar to sand. Engineers are also testing ways to make desert sand more useful. Perhaps the simplest step is to look after existing buildings rather than knocking them down. None of these ideas will solve the problem alone, but each begins with the same change in thinking: we must stop treating sand as if it had no end."
+        ],
+        "questions": [
+          {
+            "id": "LONG-04-Q01",
+            "kind": "main idea",
+            "prompt": "What is the passage mainly about?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Why deserts are growing larger in many parts of the world"
+              },
+              {
+                "position": 2,
+                "text": "How builders choose the best materials for modern bridges"
+              },
+              {
+                "position": 3,
+                "text": "How sand is turned into windows and other glass goods"
+              },
+              {
+                "position": 4,
+                "text": "Why sand matters and why its use must be managed"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "we must stop treating sand as if it had no end",
+            "explanation": {
+              "en": "The passage explains why sand matters, the harm caused by taking it, and possible answers.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q02",
+            "kind": "detail",
+            "prompt": "Why is desert sand less suitable for concrete?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Its grains are too smooth"
+              },
+              {
+                "position": 2,
+                "text": "It is too far from most large cities"
+              },
+              {
+                "position": 3,
+                "text": "It contains too much salt from the wind"
+              },
+              {
+                "position": 4,
+                "text": "Its colour is wrong for modern buildings"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "so its grains are smooth and round",
+            "explanation": {
+              "en": "Builders prefer rough grains because they hold together better.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q03",
+            "kind": "reference",
+            "prompt": "The word \"these\" in \"because these hold together better\" refers to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "deserts"
+              },
+              {
+                "position": 2,
+                "text": "grains with rough edges"
+              },
+              {
+                "position": 3,
+                "text": "builders"
+              },
+              {
+                "position": 4,
+                "text": "rivers and lake beds"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "Builders generally prefer grains with rough edges, because these hold together better in concrete",
+            "explanation": {
+              "en": "The nearest plural idea is the rough grains, and they are what holds together.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q04",
+            "kind": "detail",
+            "prompt": "Which effect of taking sand is mentioned in the passage?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Fish lose places to lay eggs"
+              },
+              {
+                "position": 2,
+                "text": "Villages lose their supply of drinking water"
+              },
+              {
+                "position": 3,
+                "text": "Storms become stronger in the open sea"
+              },
+              {
+                "position": 4,
+                "text": "River water becomes too salty for farming"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "Fish lose the shallow areas where they lay their eggs",
+            "explanation": {
+              "en": "Paragraph 3 says fish lose the shallow areas they need for their eggs.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q05",
+            "kind": "inference",
+            "prompt": "Why does the problem get little public attention?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "City people think that beaches are unimportant"
+              },
+              {
+                "position": 2,
+                "text": "Most people do not see it happening"
+              },
+              {
+                "position": 3,
+                "text": "Scientists disagree about whether it is real"
+              },
+              {
+                "position": 4,
+                "text": "Newspapers are not allowed to report it"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "the damage happens slowly and often far from big cities",
+            "explanation": {
+              "en": "Slow damage in distant places is not noticed by most people.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q06",
+            "kind": "purpose",
+            "prompt": "Why does the writer mention families in paragraph 4?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "To explain why so many people move to the cities"
+              },
+              {
+                "position": 2,
+                "text": "To show that a sudden ban could hurt people"
+              },
+              {
+                "position": 3,
+                "text": "To prove that digging for sand is a safe job"
+              },
+              {
+                "position": 4,
+                "text": "To suggest that families should buy less concrete"
+              }
+            ],
+            "correct_position": 2,
+            "evidence": "might protect a river but leave many families without an income",
+            "explanation": {
+              "en": "The writer shows that a ban has a human cost as well as a benefit.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q07",
+            "kind": "vocabulary",
+            "prompt": "The word \"promising\" in paragraph 5 is closest in meaning to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "surprising"
+              },
+              {
+                "position": 2,
+                "text": "expensive"
+              },
+              {
+                "position": 3,
+                "text": "hopeful"
+              },
+              {
+                "position": 4,
+                "text": "traditional"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "There are more promising answers",
+            "explanation": {
+              "en": "A promising answer is one that may work well in the future.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-04-Q08",
+            "kind": "detail",
+            "prompt": "According to the writer, what may be the simplest way to use less sand?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Building new houses only in desert areas"
+              },
+              {
+                "position": 2,
+                "text": "Digging deeper into the beds of large rivers"
+              },
+              {
+                "position": 3,
+                "text": "Taking care of old buildings"
+              },
+              {
+                "position": 4,
+                "text": "Making all new bottles from plastic"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "look after existing buildings rather than knocking them down",
+            "explanation": {
+              "en": "The writer calls looking after existing buildings perhaps the simplest step.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      },
+      {
+        "id": "LONG-05",
+        "type": "long",
+        "title": "Remembering more by studying less at once",
+        "paragraphs": [
+          "The night before an important test, many students sit down with coffee and try to learn everything in one long session. The method is tiring, but it can seem to work: facts read at midnight may still be there at nine the next morning. A week later, however, most of them have usually gone.",
+          "In the 1880s a German psychologist, Hermann Ebbinghaus, studied this problem by using himself as the subject. He memorised long lists of meaningless syllables and then tested himself after different periods of time. He found that forgetting was fast at first and then became slower. He also noticed something more encouraging. When he spread his practice over several days, he needed fewer repetitions than when he did it all at once.",
+          "Many later studies have supported this result, which is now called the spacing effect. One common explanation is that a little forgetting is useful. If you return to a word after two days, your brain has to work to bring it back, and this effort seems to make the memory stronger. If you repeat the same word ten times in a minute, there is almost no effort, and so little is gained.",
+          "A related discovery is that testing yourself is usually more effective than reading your notes again. Reading a page for the third time feels comfortable because the words are familiar, and we easily mistake this feeling for knowledge. A blank sheet of paper is less kind but more honest. It shows at once what you can and cannot remember.",
+          "Why, then, do so few students study in this way? Part of the reason is that good methods often feel worse. Progress in spaced practice seems slow, and mistakes in a self-test are unpleasant. Teachers can help by returning to old topics regularly instead of finishing each one for ever. Students can help themselves with nothing more than a calendar: twenty minutes on Monday, Wednesday and Friday will generally do more good than a single hour on Sunday night."
+        ],
+        "questions": [
+          {
+            "id": "LONG-05-Q01",
+            "kind": "main idea",
+            "prompt": "What is the main idea of the passage?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "Students should stop drinking coffee before an important test"
+              },
+              {
+                "position": 2,
+                "text": "Teachers should give their classes fewer tests during the school year"
+              },
+              {
+                "position": 3,
+                "text": "Ebbinghaus discovered why some people never forget what they read"
+              },
+              {
+                "position": 4,
+                "text": "Short, repeated practice and self-testing help memory"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "twenty minutes on Monday, Wednesday and Friday will generally do more good than a single hour on Sunday night",
+            "explanation": {
+              "en": "The passage supports spaced practice and self-testing over one long session.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q02",
+            "kind": "detail",
+            "prompt": "What did Ebbinghaus discover about forgetting?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "It happens only when people are tired"
+              },
+              {
+                "position": 2,
+                "text": "It affects lists of words but not stories"
+              },
+              {
+                "position": 3,
+                "text": "It becomes faster after several days"
+              },
+              {
+                "position": 4,
+                "text": "It happens quickly at first"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "forgetting was fast at first and then became slower",
+            "explanation": {
+              "en": "He found that most forgetting happens early and then slows down.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q03",
+            "kind": "vocabulary",
+            "prompt": "The word \"subject\" in paragraph 2 is closest in meaning to",
+            "choices": [
+              {
+                "position": 1,
+                "text": "part of a sentence"
+              },
+              {
+                "position": 2,
+                "text": "topic of a lesson"
+              },
+              {
+                "position": 3,
+                "text": "person being tested"
+              },
+              {
+                "position": 4,
+                "text": "reason for an action"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "by using himself as the subject",
+            "explanation": {
+              "en": "He tested his own memory, so he was the person in the experiment.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q04",
+            "kind": "inference",
+            "prompt": "Why is it useful to wait before repeating a word?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "The brain must work harder to remember it"
+              },
+              {
+                "position": 2,
+                "text": "The student will have more time to write notes about it"
+              },
+              {
+                "position": 3,
+                "text": "The brain can rest and forget the difficult words"
+              },
+              {
+                "position": 4,
+                "text": "The word will have a clearer meaning after two days"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "your brain has to work to bring it back, and this effort seems to make the memory stronger",
+            "explanation": {
+              "en": "The effort of remembering seems to make the memory stronger.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q05",
+            "kind": "detail",
+            "prompt": "What is the danger of reading the same page many times?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "We may remember the page but forget the book"
+              },
+              {
+                "position": 2,
+                "text": "We may become too tired to finish the test"
+              },
+              {
+                "position": 3,
+                "text": "We may think that we know it well"
+              },
+              {
+                "position": 4,
+                "text": "We may learn mistakes that are printed in the text"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "we easily mistake this feeling for knowledge",
+            "explanation": {
+              "en": "Familiar words feel easy, so we may believe we know more than we do.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q06",
+            "kind": "purpose",
+            "prompt": "Why does the writer call a blank sheet of paper \"more honest\"?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "It shows what a student really knows"
+              },
+              {
+                "position": 2,
+                "text": "It costs less than a printed textbook"
+              },
+              {
+                "position": 3,
+                "text": "It lets students write their true opinions"
+              },
+              {
+                "position": 4,
+                "text": "It cannot be changed after the test is over"
+              }
+            ],
+            "correct_position": 1,
+            "evidence": "It shows at once what you can and cannot remember",
+            "explanation": {
+              "en": "With no notes to help, you can see exactly what you remember.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q07",
+            "kind": "reference",
+            "prompt": "The phrase \"each one\" in the last paragraph refers to each",
+            "choices": [
+              {
+                "position": 1,
+                "text": "student"
+              },
+              {
+                "position": 2,
+                "text": "teacher"
+              },
+              {
+                "position": 3,
+                "text": "mistake"
+              },
+              {
+                "position": 4,
+                "text": "topic"
+              }
+            ],
+            "correct_position": 4,
+            "evidence": "returning to old topics regularly instead of finishing each one for ever",
+            "explanation": {
+              "en": "The sentence is about returning to old topics.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          },
+          {
+            "id": "LONG-05-Q08",
+            "kind": "inference",
+            "prompt": "Which student is following the writer's advice?",
+            "choices": [
+              {
+                "position": 1,
+                "text": "One who finishes a topic and never needs to look at it again"
+              },
+              {
+                "position": 2,
+                "text": "One who studies for five hours the night before a test"
+              },
+              {
+                "position": 3,
+                "text": "One who studies a little on three different days"
+              },
+              {
+                "position": 4,
+                "text": "One who reads each chapter three times on the same evening"
+              }
+            ],
+            "correct_position": 3,
+            "evidence": "Students can help themselves with nothing more than a calendar",
+            "explanation": {
+              "en": "The writer recommends short sessions on several days.",
+              "th": null,
+              "my": null
+            },
+            "status": "draft"
+          }
+        ]
+      }
+    ],
+    "kind": "exam"
+  },
+  {
+    "id": "READING-EXTRA-01",
+    "section": "READING",
+    "kind": "extra",
+    "minutes": null,
+    "parts": [
       {
         "id": "SHORT-02",
         "type": "short",
@@ -671,11 +1990,11 @@
               },
               {
                 "position": 2,
-                "text": "Someone who already knows a lot about boats"
+                "text": "Someone who wants a paid job"
               },
               {
                 "position": 3,
-                "text": "Someone who wants a paid job"
+                "text": "Someone who already knows a lot about boats"
               },
               {
                 "position": 4,
@@ -729,22 +2048,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "Free entry to exhibitions"
-              },
-              {
-                "position": 2,
                 "text": "Money for travel"
               },
               {
+                "position": 2,
+                "text": "Lower prices in the shop"
+              },
+              {
                 "position": 3,
-                "text": "A small salary"
+                "text": "Free entry to exhibitions"
               },
               {
                 "position": 4,
-                "text": "Lower prices in the shop"
+                "text": "A small salary"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 4,
             "evidence": "Volunteers are not paid",
             "explanation": {
               "en": "The notice says volunteers are not paid. The other three benefits are listed.",
@@ -764,18 +2083,18 @@
               },
               {
                 "position": 2,
-                "text": "forget about"
+                "text": "promise to give"
               },
               {
                 "position": 3,
-                "text": "wait for"
+                "text": "forget about"
               },
               {
                 "position": 4,
-                "text": "promise to give"
+                "text": "wait for"
               }
             ],
-            "correct_position": 4,
+            "correct_position": 2,
             "evidence": "can commit to at least four months",
             "explanation": {
               "en": "To commit to four months means to promise that amount of time.",
@@ -842,11 +2161,11 @@
               },
               {
                 "position": 3,
-                "text": "How to paint a flat roof safely"
+                "text": "Why modern cities are getting hotter"
               },
               {
                 "position": 4,
-                "text": "Why modern cities are getting hotter"
+                "text": "How to paint a flat roof safely"
               }
             ],
             "correct_position": 2,
@@ -865,7 +2184,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "the air"
+                "text": "the afternoon"
               },
               {
                 "position": 2,
@@ -873,14 +2192,14 @@
               },
               {
                 "position": 3,
-                "text": "sunlight"
+                "text": "the air"
               },
               {
                 "position": 4,
-                "text": "the afternoon"
+                "text": "sunlight"
               }
             ],
-            "correct_position": 3,
+            "correct_position": 4,
             "evidence": "dark surfaces absorb most of the sunlight that reaches them. Light-coloured roofs reflect much more of it",
             "explanation": {
               "en": "Roofs absorb or reflect sunlight, so \"it\" means sunlight.",
@@ -896,7 +2215,7 @@
             "choices": [
               {
                 "position": 1,
-                "text": "People living on the ground floor"
+                "text": "People walking in the street"
               },
               {
                 "position": 2,
@@ -904,11 +2223,11 @@
               },
               {
                 "position": 3,
-                "text": "People in nearby buildings"
+                "text": "People living on the ground floor"
               },
               {
                 "position": 4,
-                "text": "People walking in the street"
+                "text": "People in nearby buildings"
               }
             ],
             "correct_position": 2,
@@ -927,22 +2246,22 @@
             "choices": [
               {
                 "position": 1,
-                "text": "In a place with long, cold winters"
+                "text": "On a roof that is cleaned often"
               },
               {
                 "position": 2,
-                "text": "In a place that is hot all year"
+                "text": "In a place with long, cold winters"
               },
               {
                 "position": 3,
-                "text": "On a roof that is cleaned often"
+                "text": "In a place that is hot all year"
               },
               {
                 "position": 4,
                 "text": "On a building with one floor"
               }
             ],
-            "correct_position": 1,
+            "correct_position": 2,
             "evidence": "heating costs may rise slightly",
             "explanation": {
               "en": "In cold places the roof still reflects sunlight in winter, so heating may cost more.",
@@ -962,993 +2281,21 @@
               },
               {
                 "position": 2,
-                "text": "Wait until the roof is dusty"
-              },
-              {
-                "position": 3,
                 "text": "Install a new cooling system"
               },
               {
-                "position": 4,
+                "position": 3,
                 "text": "Think about the weather where they live"
+              },
+              {
+                "position": 4,
+                "text": "Wait until the roof is dusty"
               }
             ],
-            "correct_position": 4,
+            "correct_position": 3,
             "evidence": "experts advise owners to consider the local climate first",
             "explanation": {
               "en": "The experts say the local climate should be considered first.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          }
-        ]
-      },
-      {
-        "id": "LONG-01",
-        "type": "long",
-        "title": "The journey of the potato",
-        "paragraphs": [
-          "The potato is so common today that it is easy to forget how far it has travelled. People in the Andes mountains of South America were growing potatoes thousands of years before Europeans arrived. They developed many varieties, each suited to a different height or type of soil. They also learned to preserve them. By leaving potatoes outside on freezing nights and pressing out the water during the day, they made a light, dry food that could be stored for years.",
-          "Spanish ships brought the potato to Europe in the sixteenth century, but it was not an immediate success. Many Europeans were suspicious of a plant that grew underground and was not mentioned in the Bible. Some believed that it caused disease. For a long time it was grown mainly as a curiosity in gardens or as food for animals.",
-          "Attitudes changed slowly, and often because of hunger. Potatoes produced more food from a small field than wheat did, and they were harder for passing armies to destroy, since the crop stayed hidden in the soil. In the eighteenth century, several rulers encouraged farmers to plant them. As harvests became more reliable, populations in many parts of northern Europe grew.",
-          "Dependence on a single crop, however, carried a serious risk. In Ireland, millions of poor families ate little except potatoes, and most of them grew the same variety. When a plant disease reached the country in 1845, it spread quickly from field to field because the plants were so alike. Harvests failed for several years. About a million people died, and at least a million more left the country.",
-          "Today scientists see the older varieties of the Andes as a kind of insurance. Thousands of them are kept in special collections. If a new disease appears, or if the climate becomes hotter and drier, some of these forgotten potatoes may contain exactly the qualities that farmers need. The people who first grew them understood something that later generations had to learn painfully: variety is a form of safety."
-        ],
-        "questions": [
-          {
-            "id": "LONG-01-Q01",
-            "kind": "main idea",
-            "prompt": "What is the main idea of the passage?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Potatoes are healthier than wheat and should be eaten more often"
-              },
-              {
-                "position": 2,
-                "text": "The history of the potato shows both its value and the danger of relying on one variety"
-              },
-              {
-                "position": 3,
-                "text": "Europeans improved the potato so much that it became more important than wheat in South America"
-              },
-              {
-                "position": 4,
-                "text": "The potato was the main cause of war between European countries"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "variety is a form of safety",
-            "explanation": {
-              "en": "The passage follows the potato's success and ends with the lesson that variety keeps people safe.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q02",
-            "kind": "detail",
-            "prompt": "How did people in the Andes make potatoes last for years?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "They planted them at different heights"
-              },
-              {
-                "position": 2,
-                "text": "They kept them in holes deep under the ground"
-              },
-              {
-                "position": 3,
-                "text": "They froze them and removed the water"
-              },
-              {
-                "position": 4,
-                "text": "They cooked them with salt"
-              }
-            ],
-            "correct_position": 3,
-            "evidence": "By leaving potatoes outside on freezing nights and pressing out the water during the day",
-            "explanation": {
-              "en": "Freezing the potatoes and pressing out the water made a dry food that could be stored.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q03",
-            "kind": "vocabulary",
-            "prompt": "The word \"suspicious\" in paragraph 2 is closest in meaning to",
-            "choices": [
-              {
-                "position": 1,
-                "text": "not trusting"
-              },
-              {
-                "position": 2,
-                "text": "jealous"
-              },
-              {
-                "position": 3,
-                "text": "not aware"
-              },
-              {
-                "position": 4,
-                "text": "excited"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "Many Europeans were suspicious of a plant that grew underground",
-            "explanation": {
-              "en": "The reasons that follow show that people did not trust the plant.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q04",
-            "kind": "detail",
-            "prompt": "How was the potato mainly used when it first came to Europe?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "As the main food of poor families"
-              },
-              {
-                "position": 2,
-                "text": "As food for soldiers"
-              },
-              {
-                "position": 3,
-                "text": "As a medicine for disease"
-              },
-              {
-                "position": 4,
-                "text": "As a garden plant or animal food"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "grown mainly as a curiosity in gardens or as food for animals",
-            "explanation": {
-              "en": "Paragraph 2 says it was mainly a garden curiosity or food for animals.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q05",
-            "kind": "detail",
-            "prompt": "Why was a potato crop safer than wheat in times of war?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "It could not easily be seen or destroyed"
-              },
-              {
-                "position": 2,
-                "text": "Rulers sent guards to protect it"
-              },
-              {
-                "position": 3,
-                "text": "It grew much faster than the armies could move"
-              },
-              {
-                "position": 4,
-                "text": "Soldiers did not like its taste"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "harder for passing armies to destroy, since the crop stayed hidden in the soil",
-            "explanation": {
-              "en": "The crop was under the soil, so armies could not destroy it easily.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q06",
-            "kind": "reference",
-            "prompt": "The word \"them\" in \"encouraged farmers to plant them\" refers to",
-            "choices": [
-              {
-                "position": 1,
-                "text": "potatoes"
-              },
-              {
-                "position": 2,
-                "text": "wheat fields"
-              },
-              {
-                "position": 3,
-                "text": "armies"
-              },
-              {
-                "position": 4,
-                "text": "rulers"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "several rulers encouraged farmers to plant them",
-            "explanation": {
-              "en": "The paragraph is about potatoes, and potatoes are what farmers plant.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q07",
-            "kind": "detail",
-            "prompt": "Why did the disease of 1845 spread so quickly in Ireland?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Farmers moved their crops to new fields"
-              },
-              {
-                "position": 2,
-                "text": "Most of the plants were the same type"
-              },
-              {
-                "position": 3,
-                "text": "The potatoes had been stored too long"
-              },
-              {
-                "position": 4,
-                "text": "The weather was hotter than usual"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "it spread quickly from field to field because the plants were so alike",
-            "explanation": {
-              "en": "The plants were very similar, so the disease could attack all of them.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q08",
-            "kind": "vocabulary",
-            "prompt": "Why does the writer call the older varieties \"a kind of insurance\"?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "They belong to large companies, not to local farmers"
-              },
-              {
-                "position": 2,
-                "text": "They can be sold for a high price"
-              },
-              {
-                "position": 3,
-                "text": "They may protect farmers from future problems"
-              },
-              {
-                "position": 4,
-                "text": "They are cheaper to grow than new ones"
-              }
-            ],
-            "correct_position": 3,
-            "evidence": "some of these forgotten potatoes may contain exactly the qualities that farmers need",
-            "explanation": {
-              "en": "Insurance protects you from a future problem, as these varieties may do.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q09",
-            "kind": "inference",
-            "prompt": "What can be inferred about the Andean farmers?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Their way of growing many varieties was wise"
-              },
-              {
-                "position": 2,
-                "text": "They were the first people to sell potatoes to Spain"
-              },
-              {
-                "position": 3,
-                "text": "They stopped growing potatoes after 1845"
-              },
-              {
-                "position": 4,
-                "text": "They depended on a single variety"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "The people who first grew them understood something that later generations had to learn painfully",
-            "explanation": {
-              "en": "The writer says they already understood the value of variety.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-01-Q10",
-            "kind": "organisation",
-            "prompt": "How is the passage mainly organised?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "As a list of problems, each with a solution"
-              },
-              {
-                "position": 2,
-                "text": "As an argument for and against eating potatoes"
-              },
-              {
-                "position": 3,
-                "text": "In order of time, ending with a lesson for today"
-              },
-              {
-                "position": 4,
-                "text": "As a comparison of two countries and the food that they grew"
-              }
-            ],
-            "correct_position": 3,
-            "evidence": "Today scientists see the older varieties of the Andes as a kind of insurance",
-            "explanation": {
-              "en": "It moves from the early Andes to today and ends with a lesson.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          }
-        ]
-      },
-      {
-        "id": "LONG-02",
-        "type": "long",
-        "title": "The mystery of the purr",
-        "paragraphs": [
-          "Few sounds are as familiar to cat owners as the purr, yet for many years scientists did not agree about how it is made. The sound is unusual because it continues while the animal breathes both in and out. Most animal calls, by contrast, are produced only when air leaves the lungs.",
-          "The traditional explanation is that the brain sends a rapid, repeated signal to small muscles in the throat. These muscles tighten and relax many times each second, opening and closing the space between the vocal folds. As air passes through, it is broken into quick pulses, which we hear as a low, steady sound.",
-          "A study published in 2023 suggested that this may not be the whole story. Researchers examined the voice boxes of cats that had died of natural illnesses. When warm, damp air was blown through them, they made sounds in the same low range as a purr, although no brain signals or moving muscles were involved. The team also described small pads inside the vocal folds that may help such light animals to produce such deep notes. The researchers did not claim that muscles play no part. They argued instead that muscles might shape a sound that the voice box can already make by itself.",
-          "If the question of how is difficult, the question of why is harder still. Cats often purr when they are resting beside someone they trust, so many owners assume that the sound simply means happiness. However, cats have also been heard purring when they are injured, frightened or giving birth. Some scientists therefore think that purring may help a cat to calm itself, much as a person might hum in a stressful moment.",
-          "Cats also seem to have learned to use the sound on us. In one experiment, people listened to recordings of cats that were purring for food and cats that were purring for other reasons. Listeners judged the food purrs to be more urgent and less pleasant, even if they had never owned a cat. Hidden inside those purrs was a higher sound, similar in some ways to a baby's cry. Whatever its origin, the purr is clearly more than a sign of a contented pet."
-        ],
-        "questions": [
-          {
-            "id": "LONG-02-Q01",
-            "kind": "main idea",
-            "prompt": "What is the passage mainly about?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "What scientists have learned about how and why cats purr"
-              },
-              {
-                "position": 2,
-                "text": "Why cats make better pets than other animals"
-              },
-              {
-                "position": 3,
-                "text": "How to understand if a cat is ill"
-              },
-              {
-                "position": 4,
-                "text": "How cats first came to live with humans thousands of years ago"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "If the question of how is difficult, the question of why is harder still",
-            "explanation": {
-              "en": "The first half is about how cats purr and the second half is about why.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q02",
-            "kind": "detail",
-            "prompt": "How is purring different from most animal calls?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "It is made without using any air"
-              },
-              {
-                "position": 2,
-                "text": "It is made while breathing in as well as out"
-              },
-              {
-                "position": 3,
-                "text": "It is always louder than the calls of other animals"
-              },
-              {
-                "position": 4,
-                "text": "It can be heard only by other cats"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "it continues while the animal breathes both in and out",
-            "explanation": {
-              "en": "Most calls happen only when air leaves the lungs, but purring does not stop.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q03",
-            "kind": "detail",
-            "prompt": "According to the traditional explanation, what starts the purr?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "The cat hearing a human voice"
-              },
-              {
-                "position": 2,
-                "text": "Small pads in the throat that shake by themselves"
-              },
-              {
-                "position": 3,
-                "text": "Warm air moving into the lungs"
-              },
-              {
-                "position": 4,
-                "text": "Signals from the brain to throat muscles"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "the brain sends a rapid, repeated signal to small muscles in the throat",
-            "explanation": {
-              "en": "Paragraph 2 says that brain signals make the throat muscles move.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q04",
-            "kind": "detail",
-            "prompt": "What did the 2023 study show?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "A purr-like sound can be made without moving muscles"
-              },
-              {
-                "position": 2,
-                "text": "Only sick cats are able to purr"
-              },
-              {
-                "position": 3,
-                "text": "Cats purr more often and more deeply when the weather is warm and damp"
-              },
-              {
-                "position": 4,
-                "text": "Muscles play no part in purring"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "although no brain signals or moving muscles were involved",
-            "explanation": {
-              "en": "The voice boxes made the sound without muscles, but the team did not say muscles play no part.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q05",
-            "kind": "inference",
-            "prompt": "What do the researchers in the 2023 study probably believe about muscles?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "They are the only cause of purring"
-              },
-              {
-                "position": 2,
-                "text": "They may control a sound that is already possible"
-              },
-              {
-                "position": 3,
-                "text": "They work only when a cat is frightened or badly injured"
-              },
-              {
-                "position": 4,
-                "text": "They are too weak to make any sound"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "muscles might shape a sound that the voice box can already make by itself",
-            "explanation": {
-              "en": "The team argued that muscles might shape the sound, not create it alone.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q06",
-            "kind": "reference",
-            "prompt": "The word \"they\" in \"they made sounds in the same low range\" refers to",
-            "choices": [
-              {
-                "position": 1,
-                "text": "the researchers"
-              },
-              {
-                "position": 2,
-                "text": "the voice boxes"
-              },
-              {
-                "position": 3,
-                "text": "natural illnesses"
-              },
-              {
-                "position": 4,
-                "text": "brain signals"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "When warm, damp air was blown through them, they made sounds in the same low range as a purr",
-            "explanation": {
-              "en": "Air was blown through the voice boxes, and these made the sounds.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q07",
-            "kind": "purpose",
-            "prompt": "Why does the writer mention a person who hums?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "To show that people are able to copy the sound of a cat"
-              },
-              {
-                "position": 2,
-                "text": "To prove that cats enjoy music"
-              },
-              {
-                "position": 3,
-                "text": "To explain how vocal folds work"
-              },
-              {
-                "position": 4,
-                "text": "To compare purring with a way of calming oneself"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "purring may help a cat to calm itself, much as a person might hum in a stressful moment",
-            "explanation": {
-              "en": "The comparison shows how purring might help a cat in a difficult moment.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q08",
-            "kind": "detail",
-            "prompt": "What did listeners notice about the purrs for food?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "They were much lower"
-              },
-              {
-                "position": 2,
-                "text": "They sounded more urgent"
-              },
-              {
-                "position": 3,
-                "text": "They could be heard only by cat owners"
-              },
-              {
-                "position": 4,
-                "text": "They were easier to enjoy"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "Listeners judged the food purrs to be more urgent and less pleasant",
-            "explanation": {
-              "en": "People heard the food purrs as more urgent, even without owning a cat.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q09",
-            "kind": "vocabulary",
-            "prompt": "The word \"contented\" in the last sentence is closest in meaning to",
-            "choices": [
-              {
-                "position": 1,
-                "text": "noisy"
-              },
-              {
-                "position": 2,
-                "text": "happy"
-              },
-              {
-                "position": 3,
-                "text": "hungry"
-              },
-              {
-                "position": 4,
-                "text": "trained"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "the purr is clearly more than a sign of a contented pet",
-            "explanation": {
-              "en": "The passage says many people think a purr simply means happiness.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-02-Q10",
-            "kind": "inference",
-            "prompt": "With which statement would the writer most likely agree?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Owners should not respond to purring"
-              },
-              {
-                "position": 2,
-                "text": "Scientists now fully understand purring"
-              },
-              {
-                "position": 3,
-                "text": "Cats purr only when people are near"
-              },
-              {
-                "position": 4,
-                "text": "A purring cat is not always a happy cat"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "cats have also been heard purring when they are injured, frightened or giving birth",
-            "explanation": {
-              "en": "Cats also purr when they are hurt or afraid, so purring does not always mean happiness.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          }
-        ]
-      },
-      {
-        "id": "LONG-03",
-        "type": "long",
-        "title": "Is a shorter week a better week?",
-        "paragraphs": [
-          "Imagine finishing work every Thursday afternoon and receiving the same salary as before. A few years ago this would have sounded like a dream. Now companies in several countries have tested a four-day week, and many of them report that they do not want to go back.",
-          "Supporters of the idea make a simple argument. Office workers, they say, lose hours each day to long meetings, unnecessary emails and constant interruptions. When a day is taken away, teams are forced to decide what really matters. Meetings become shorter, and tasks that nobody needed quietly disappear. Employees return on Monday better rested, and fewer of them leave for other jobs.",
-          "I find much of this convincing, but I am not ready to celebrate yet. To begin with, the companies that join such trials usually choose to do so. They tend to be well organised already, and their managers want the experiment to succeed. We should be careful about assuming that the results would be the same everywhere.",
-          "More importantly, not all work can be squeezed. A designer may be able to finish five days of work in four, but a nurse cannot care for patients more quickly, and a bus cannot be driven through the city at double speed. In jobs like these, a shorter week means hiring more people, and someone has to pay for them. If only office staff gain an extra day of rest, the gap between comfortable jobs and hard ones will grow wider.",
-          "None of this means that the idea should be abandoned. It means that we should ask a better question. Instead of asking whether everyone should work four days, we could ask what each kind of worker needs in order to rest properly. For some, the answer will be a free Friday. For others, it may be a timetable that is known a month in advance, or simply enough colleagues to make a real lunch break possible. A shorter week is one good tool. It is not the whole toolbox."
-        ],
-        "questions": [
-          {
-            "id": "LONG-03-Q01",
-            "kind": "main idea",
-            "prompt": "What is the writer's main point?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Every company should change to a four-day week as soon as possible to keep its workers"
-              },
-              {
-                "position": 2,
-                "text": "A four-day week always makes workers less productive"
-              },
-              {
-                "position": 3,
-                "text": "Office workers should be paid less than nurses"
-              },
-              {
-                "position": 4,
-                "text": "A four-day week can help, but it does not suit every kind of job"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "A shorter week is one good tool. It is not the whole toolbox",
-            "explanation": {
-              "en": "The writer accepts the benefits but says different workers need different solutions.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q02",
-            "kind": "detail",
-            "prompt": "According to supporters, what happens when a working day is removed?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Teams stop doing unimportant tasks"
-              },
-              {
-                "position": 2,
-                "text": "Salaries fall slightly"
-              },
-              {
-                "position": 3,
-                "text": "Employees take more work home"
-              },
-              {
-                "position": 4,
-                "text": "Meetings take place at weekends"
-              }
-            ],
-            "correct_position": 1,
-            "evidence": "tasks that nobody needed quietly disappear",
-            "explanation": {
-              "en": "Supporters say teams decide what matters and drop tasks that nobody needed.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q03",
-            "kind": "tone",
-            "prompt": "Which word best describes the writer's attitude to the four-day week?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Bored"
-              },
-              {
-                "position": 2,
-                "text": "Cautious"
-              },
-              {
-                "position": 3,
-                "text": "Angry"
-              },
-              {
-                "position": 4,
-                "text": "Delighted"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "I find much of this convincing, but I am not ready to celebrate yet",
-            "explanation": {
-              "en": "The writer sees good points but wants to be careful.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q04",
-            "kind": "inference",
-            "prompt": "Why does the writer doubt the results of the trials?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "The workers did not tell the truth"
-              },
-              {
-                "position": 2,
-                "text": "The managers wanted the trials to fail"
-              },
-              {
-                "position": 3,
-                "text": "The trials lasted for only a few weeks in each country"
-              },
-              {
-                "position": 4,
-                "text": "The companies that took part were not typical"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "They tend to be well organised already, and their managers want the experiment to succeed",
-            "explanation": {
-              "en": "Companies that choose to join are already well organised, so others may get different results.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q05",
-            "kind": "vocabulary",
-            "prompt": "The word \"squeezed\" in paragraph 4 is closest in meaning to",
-            "choices": [
-              {
-                "position": 1,
-                "text": "done by machines"
-              },
-              {
-                "position": 2,
-                "text": "paid for in advance"
-              },
-              {
-                "position": 3,
-                "text": "shared with customers"
-              },
-              {
-                "position": 4,
-                "text": "fitted into less time"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "A designer may be able to finish five days of work in four",
-            "explanation": {
-              "en": "The example is about doing the same work in fewer days.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q06",
-            "kind": "purpose",
-            "prompt": "Why does the writer mention a bus?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "To explain why workers arrive late"
-              },
-              {
-                "position": 2,
-                "text": "To compare the cost of travel in two cities"
-              },
-              {
-                "position": 3,
-                "text": "To suggest that workers should use public transport"
-              },
-              {
-                "position": 4,
-                "text": "To show that some work cannot be done faster"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "a bus cannot be driven through the city at double speed",
-            "explanation": {
-              "en": "The bus is an example of a job that always takes the same time.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q07",
-            "kind": "detail",
-            "prompt": "What would hospitals need in order to offer nurses a shorter week?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Faster nurses"
-              },
-              {
-                "position": 2,
-                "text": "More staff"
-              },
-              {
-                "position": 3,
-                "text": "Fewer patients"
-              },
-              {
-                "position": 4,
-                "text": "Shorter meetings"
-              }
-            ],
-            "correct_position": 2,
-            "evidence": "In jobs like these, a shorter week means hiring more people",
-            "explanation": {
-              "en": "The writer says jobs such as nursing would need more people.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q08",
-            "kind": "inference",
-            "prompt": "What does the writer fear if only office staff get a four-day week?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Companies will hold more trials"
-              },
-              {
-                "position": 2,
-                "text": "Offices will close on Mondays"
-              },
-              {
-                "position": 3,
-                "text": "Nurses will become designers"
-              },
-              {
-                "position": 4,
-                "text": "Differences between workers will become greater"
-              }
-            ],
-            "correct_position": 4,
-            "evidence": "the gap between comfortable jobs and hard ones will grow wider",
-            "explanation": {
-              "en": "The gap between comfortable and hard jobs would become wider.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q09",
-            "kind": "reference",
-            "prompt": "In paragraph 5, \"For others\" refers to other",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Fridays"
-              },
-              {
-                "position": 2,
-                "text": "questions"
-              },
-              {
-                "position": 3,
-                "text": "workers"
-              },
-              {
-                "position": 4,
-                "text": "companies"
-              }
-            ],
-            "correct_position": 3,
-            "evidence": "ask what each kind of worker needs in order to rest properly. For some, the answer will be a free Friday. For others",
-            "explanation": {
-              "en": "The sentence before is about what each kind of worker needs.",
-              "th": null,
-              "my": null
-            },
-            "status": "draft"
-          },
-          {
-            "id": "LONG-03-Q10",
-            "kind": "detail",
-            "prompt": "Which of these does the writer suggest as a way to help some workers rest?",
-            "choices": [
-              {
-                "position": 1,
-                "text": "Paying them for unused holidays"
-              },
-              {
-                "position": 2,
-                "text": "Letting them start work later"
-              },
-              {
-                "position": 3,
-                "text": "Telling them their work timetable early"
-              },
-              {
-                "position": 4,
-                "text": "Giving them longer meetings"
-              }
-            ],
-            "correct_position": 3,
-            "evidence": "a timetable that is known a month in advance",
-            "explanation": {
-              "en": "The writer gives an early timetable as one example.",
               "th": null,
               "my": null
             },

@@ -926,5 +926,121 @@
       "th": "ระวังคู่นี้: borrow กับ lend, say กับ tell, most กับ almost, lose กับ loose",
       "my": "ဒီအတွဲတွေကို သတိထားပါ: borrow နဲ့ lend, say နဲ့ tell, most နဲ့ almost, lose နဲ့ loose"
     }
+  },
+  {
+    "pattern": "SUBJUNCTIVE",
+    "order": 17,
+    "status": "draft",
+    "title": {
+      "en": "Verbs after \"suggest that\"",
+      "th": "กริยาหลัง suggest that (Subjunctive)",
+      "my": "suggest that နောက်က ကြိယာ (Subjunctive)"
+    },
+    "idea": {
+      "en": "After verbs of advice or demand + that, use the base verb for every subject.",
+      "th": "หลังกริยาแนะนำหรือเรียกร้อง + that ให้ใช้กริยารูปเดิมกับทุกประธาน",
+      "my": "အကြံပေးတဲ့ ဒါမှမဟုတ် တောင်းဆိုတဲ့ကြိယာ + that နောက်မှာ ကတ္တားဘာပဲဖြစ်ဖြစ် ကြိယာမူရင်းပုံစံကို သုံးပါ။"
+    },
+    "rules": [
+      {
+        "wrong": "I suggest that he goes now.",
+        "right": "I suggest that he go now.",
+        "text": {
+          "en": "No -s, even with he, she or it.",
+          "th": "ไม่เติม -s แม้ประธานเป็น he, she หรือ it",
+          "my": "he, she, it ဖြစ်နေရင်တောင် -s မထည့်ပါနဲ့။"
+        }
+      },
+      {
+        "wrong": "They asked that the door was closed.",
+        "right": "They asked that the door be closed.",
+        "text": {
+          "en": "Use be, not is, are or was.",
+          "th": "ใช้ be ไม่ใช้ is, are หรือ was",
+          "my": "is, are, was မဟုတ်ဘဲ be ကို သုံးပါ။"
+        }
+      },
+      {
+        "wrong": "It is important that she comes early.",
+        "right": "It is important that she come early.",
+        "text": {
+          "en": "The same rule follows it is important, essential or necessary that.",
+          "th": "ใช้กฎเดียวกันหลัง it is important, essential หรือ necessary that",
+          "my": "it is important, essential, necessary that နောက်မှာလည်း ဒီစည်းမျဉ်းအတိုင်းပါပဲ။"
+        }
+      },
+      {
+        "wrong": "He asked that we do not wait.",
+        "right": "He asked that we not wait.",
+        "text": {
+          "en": "For the negative, use not + base verb.",
+          "th": "รูปปฏิเสธใช้ not + กริยารูปเดิม",
+          "my": "အငြင်းပုံစံမှာ not + ကြိယာမူရင်းပုံစံ သုံးပါ။"
+        }
+      }
+    ],
+    "tip": {
+      "en": "Look for: suggest, recommend, request, require, insist, demand, propose + that. Then check the next verb.",
+      "th": "มองหา suggest, recommend, request, require, insist, demand, propose + that แล้วเช็กกริยาตัวถัดไป",
+      "my": "suggest, recommend, request, require, insist, demand, propose + that ကို ရှာပြီး နောက်က ကြိယာကို စစ်ပါ။"
+    }
+  },
+  {
+    "pattern": "MODIFIER",
+    "order": 18,
+    "status": "draft",
+    "title": {
+      "en": "Opening phrases and the subject",
+      "th": "วลีขึ้นต้นกับประธาน (Modifiers)",
+      "my": "ဝါကျအစ စကားစုနဲ့ ကတ္တား (Modifiers)"
+    },
+    "idea": {
+      "en": "The subject after the comma must be the one that does the action in the opening phrase.",
+      "th": "ประธานหลังเครื่องหมายจุลภาคต้องเป็นผู้ทำกริยาในวลีขึ้นต้น",
+      "my": "ကော်မာနောက်က ကတ္တားဟာ ဝါကျအစ စကားစုထဲက အလုပ်ကို လုပ်တဲ့သူ ဖြစ်ရပါမယ်။"
+    },
+    "rules": [
+      {
+        "wrong": "Opening the door, the cat ran out.",
+        "right": "When I opened the door, the cat ran out.",
+        "text": {
+          "en": "Who opened the door? If it is not the subject, add the person.",
+          "th": "ใครเปิดประตู ถ้าไม่ใช่ประธาน ให้เพิ่มคนทำ",
+          "my": "တံခါးကို ဘယ်သူဖွင့်တာလဲ။ ကတ္တားမဟုတ်ရင် လုပ်တဲ့သူကို ထည့်ပါ။"
+        }
+      },
+      {
+        "wrong": "Having eaten lunch, the dishes were washed by Tom.",
+        "right": "Having eaten lunch, Tom washed the dishes.",
+        "text": {
+          "en": "After Having + past participle, the person comes first.",
+          "th": "หลัง Having + past participle ให้ขึ้นต้นด้วยคนทำ",
+          "my": "Having + past participle နောက်မှာ လုပ်တဲ့သူက အရင်လာပါတယ်။"
+        }
+      },
+      {
+        "wrong": "Written in 1920, many students love the book.",
+        "right": "Written in 1920, the book is loved by many students.",
+        "text": {
+          "en": "What was written? The book, so the book is the subject.",
+          "th": "อะไรถูกเขียน คำตอบคือหนังสือ ดังนั้นหนังสือเป็นประธาน",
+          "my": "ဘာကို ရေးခဲ့တာလဲ။ စာအုပ်ဖြစ်လို့ စာအုပ်က ကတ္တားပါ။"
+        }
+      },
+      {
+        "wrong": "To pass the test, practice is needed every day.",
+        "right": "To pass the test, you need to practice every day.",
+        "text": {
+          "en": "After To + verb, the subject is the person with that goal.",
+          "th": "หลัง To + กริยา ประธานคือคนที่มีเป้าหมายนั้น",
+          "my": "To + ကြိယာ နောက်မှာ အဲဒီရည်ရွယ်ချက်ရှိတဲ့သူက ကတ္တားဖြစ်ပါတယ်။"
+        }
+      }
+    ],
+    "tip": {
+      "en": "When a sentence starts with an -ing, -ed or To phrase, ask: who or what does this?",
+      "th": "เมื่อประโยคขึ้นต้นด้วยวลี -ing, -ed หรือ To ให้ถามว่า ใครหรืออะไรทำสิ่งนี้",
+      "my": "ဝါကျက -ing, -ed ဒါမှမဟုတ် To စကားစုနဲ့ စရင် ဒါကို ဘယ်သူ ဒါမှမဟုတ် ဘာက လုပ်တာလဲလို့ မေးပါ။"
+    }
   }
 ]

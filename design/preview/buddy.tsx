@@ -2,11 +2,28 @@ import { useEffect } from "react";
 import { useSaved } from "./fake/progress";
 
 export type Buddy = "max" | "milo";
-export type Slot = "hat" | "bed" | "toy";
+export type Slot = "outfit" | "hat" | "bed" | "toy";
 const LINE = `stroke="#3b2a2a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"`;
+
+/** The shape of a top: under the chin, over the shoulders, down to the paws. */
+const TOP = "M200 432Q320 486 440 432C482 462 492 520 474 562Q320 592 166 562C148 520 158 462 200 432Z";
+const top = (fill: string) => `<path d="${TOP}" fill="${fill}" ${LINE}/>`;
+const berry = (x: number, y: number) => `<g transform="translate(${x} ${y})"><path d="M-14 -6Q0 -16 14 -6Q14 12 0 20Q-14 12 -14 -6Z" fill="#f2606f"/><path d="M-10 -9L0 -3L10 -9L0 -17Z" fill="#4f9d69"/></g>`;
 
 /** Things to buy. The drawings use the same 640 x 636 space as the cats. */
 export const ITEMS: { id: string; slot: Slot; price: number; name: Record<"en" | "th" | "my", string>; art: string }[] = [
+  { id: "hoodie", slot: "outfit", price: 40, name: { en: "Lilac hoodie", th: "ฮู้ดดี้สีม่วงอ่อน", my: "ခရမ်းနုရောင် ဟူဒီ" },
+    art: `${top("#cdb7ee")}<path d="M196 430Q320 520 444 430Q446 458 420 474Q320 526 220 474Q194 458 196 430Z" fill="#b79be3" ${LINE}/><path d="M290 502V538M350 502V538" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M250 578L268 540H372L390 578" fill="#b79be3" ${LINE}/>` },
+  { id: "varsity", slot: "outfit", price: 70, name: { en: "Varsity jacket", th: "แจ็กเก็ตวาร์ซิตี้", my: "ဗာစီတီ ဂျာကင်" },
+    art: `${top("#2f8f7f")}<path d="M200 432C158 462 148 520 166 562L214 571Q204 500 228 446ZM440 432C482 462 492 520 474 562L426 571Q436 500 412 446Z" fill="#fff6e6" ${LINE}/><path d="M280 456L320 520L360 456Q320 466 280 456Z" fill="#fff" ${LINE}/><path d="M320 520V581" ${LINE}/><path d="M216 554Q320 578 424 554" fill="none" stroke="#ffd166" stroke-width="9"/><text x="378" y="532" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="600" font-size="50" fill="#ffd166">M</text><g fill="#ffd166"><circle cx="304" cy="534" r="6"/><circle cx="304" cy="558" r="6"/></g>` },
+  { id: "denim", slot: "outfit", price: 60, name: { en: "Denim dungarees", th: "เอี๊ยมยีนส์", my: "ဂျင်း ဒန်ဂရီ" },
+    art: `${top("#fff3dc")}<g stroke="#ff9fb0" stroke-width="10" fill="none"><path d="M172 484Q200 500 222 500M160 520Q190 534 214 534M468 484Q440 500 418 500M480 520Q450 534 426 534"/></g><path d="M236 446L262 494H378L404 446L428 454L402 512Q440 528 474 562Q320 592 166 562Q200 528 238 512L212 454Z" fill="#6f9fd0" ${LINE}/><path d="M282 522H358V546Q320 566 282 546Z" fill="#5a89ba" ${LINE}/><g fill="#ffd166" ${LINE}><circle cx="258" cy="500" r="10"/><circle cx="382" cy="500" r="10"/></g>` },
+  { id: "sailor", slot: "outfit", price: 50, name: { en: "Sailor top", th: "เสื้อกะลาสี", my: "ရေတပ်သား အင်္ကျီ" },
+    art: `${top("#ffffff")}<path d="M196 430Q320 486 444 430L456 484L374 506L320 524L266 506L184 484Z" fill="#3f5f94" ${LINE}/><path d="M200 474L272 492L320 508L368 492L440 474" fill="none" stroke="#fff" stroke-width="6"/><g fill="#ff7f8e" ${LINE}><path d="M320 524L272 504Q264 530 278 552Z"/><path d="M320 524L368 504Q376 530 362 552Z"/><circle cx="320" cy="526" r="13"/></g>` },
+  { id: "berry", slot: "outfit", price: 45, name: { en: "Strawberry cardigan", th: "คาร์ดิแกนสตรอว์เบอร์รี", my: "စတော်ဘယ်ရီ ကာဒီဂန်" },
+    art: `${top("#ffd3da")}<path d="M288 458L320 506L352 458Q320 468 288 458Z" fill="#fff" ${LINE}/><path d="M320 506V582" ${LINE}/>${[[212, 484], [252, 528], [202, 542], [388, 528], [428, 484], [438, 542]].map(([x, y]) => berry(x, y)).join("")}<g fill="#fff" stroke="#3b2a2a" stroke-width="4"><circle cx="320" cy="528" r="8"/><circle cx="320" cy="558" r="8"/></g>` },
+  { id: "puffer", slot: "outfit", price: 90, name: { en: "Mint puffer jacket", th: "เสื้อพัฟเฟอร์สีมินต์", my: "မင့်ရောင် ပဖ်ဖာဂျာကင်" },
+    art: `<path d="M196 430Q320 486 444 430Q492 446 490 486Q506 512 492 536Q492 562 470 570Q320 598 170 570Q148 562 148 536Q134 512 150 486Q148 446 196 430Z" fill="#a5e0cd" ${LINE}/><path d="M150 486Q236 516 320 516Q404 516 490 486M148 536Q236 560 320 560Q404 560 492 536" fill="none" stroke="#58a892" stroke-width="7" stroke-linecap="round"/><path d="M196 428Q320 484 444 428L438 466Q320 514 202 466Z" fill="#c9f0e3" ${LINE}/><path d="M320 496V588" ${LINE}/><rect x="311" y="506" width="18" height="26" rx="7" fill="#ffd166" stroke="#3b2a2a" stroke-width="5"/>` },
   { id: "bow", slot: "hat", price: 20, name: { en: "Pink bow", th: "โบว์สีชมพู", my: "ပန်းရောင် ဖဲပြား" },
     art: `<g fill="#ff7f8e" ${LINE}><path d="M320 100L236 58Q222 100 236 142Z"/><path d="M320 100L404 58Q418 100 404 142Z"/><circle cx="320" cy="100" r="22"/></g>` },
   { id: "party", slot: "hat", price: 40, name: { en: "Party hat", th: "หมวกปาร์ตี้", my: "ပါတီဦးထုပ်" },
@@ -31,7 +48,7 @@ export function BuddyPic({ buddy, wearing, className }: { buddy: Buddy; wearing?
   return (
     <svg aria-hidden viewBox="0 -70 640 726" className={className}>
       <image href={`./brand/${buddy}.svg`} width="640" height="636" />
-      {art("bed")}{art("hat")}{art("toy")}
+      {art("outfit")}{art("bed")}{art("hat")}{art("toy")}
     </svg>
   );
 }

@@ -22,6 +22,9 @@
 | 2026-12-23 | Cat levels for each pattern: box (under 10 answers), kitten (below 70%), clever (70 to 89%), purr-fect (90% or more) | Same limits as PLAN.md section 11. The real percentage is always shown too |
 | 2026-12-23 | "Study buddy" in Burmese is "စာကြည့်ဖော်" | Correction from the owner. Use this word everywhere |
 | 2026-12-23 | The fish bowl shows today's answers and is full at 10 | One practice set is 10 questions, so it is a small daily goal |
+| 2026-12-23 | 16 patterns, not 13. Added verb types, word order and word choice | The owner's Writing book has 16 chapters, and Thai prep sites list these topics too. No official list of topics was found |
+| 2026-12-23 | No questions are copied from the Writing book, and the study pack's practice test is not used | The book is copyrighted. The owner plans to take that test on 26 December, so it should stay unseen |
+| 2026-12-23 | Lesson examples never repeat a practice question | A lesson must not give away an answer. `check-lessons.mjs` checks this |
 
 ## To do before the site goes live (milestone 9)
 
@@ -29,3 +32,4 @@
 - Copy the email templates and login settings from `supabase/` to the live project.
 - Supabase limits logins per IP address, and all our requests come from one server. Send the student's address with each request, or many students logging in together could be blocked.
 - Add a privacy page and account deletion.
+- Check the exam table (120 questions, 130 minutes) on the official test centre page.

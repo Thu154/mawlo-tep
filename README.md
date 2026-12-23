@@ -24,5 +24,6 @@ Test emails do not leave your computer. Read them at http://localhost:54324
 | `npm test` | Translations, dates, forms and database security |
 | `npm run build`, then `npm run test:e2e` | The whole account flow in a browser |
 | `node content/check-questions.mjs` | The question file |
+| `node content/check-lessons.mjs` | The lesson file |
 
 `npm test` and `npm run test:e2e` need the local database.

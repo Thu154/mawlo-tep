@@ -4418,5 +4418,1025 @@
       "my": null
     },
     "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-001",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 1,
+    "prompt": "The price of rice [has raised] [steadily] since [the beginning] of [last year].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "has raised"
+      },
+      {
+        "position": 2,
+        "text": "steadily"
+      },
+      {
+        "position": 3,
+        "text": "the beginning"
+      },
+      {
+        "position": 4,
+        "text": "last year"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "has risen",
+    "corrected_sentence": "The price of rice has risen steadily since the beginning of last year.",
+    "explanation": {
+      "en": "\"Raise\" needs an object. The price goes up by itself, so use \"rise\": has risen.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-002",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 1,
+    "prompt": "The hotel manager [made] the guests [to wait] [in the lobby] until their rooms [were ready].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "made"
+      },
+      {
+        "position": 2,
+        "text": "to wait"
+      },
+      {
+        "position": 3,
+        "text": "in the lobby"
+      },
+      {
+        "position": 4,
+        "text": "were ready"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "wait",
+    "corrected_sentence": "The hotel manager made the guests wait in the lobby until their rooms were ready.",
+    "explanation": {
+      "en": "After \"make + person\", use the base verb without \"to\": made the guests wait.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-003",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 1,
+    "prompt": "Many employees [prefer] to [discuss about] [their concerns] with a supervisor [in private].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "prefer"
+      },
+      {
+        "position": 2,
+        "text": "discuss about"
+      },
+      {
+        "position": 3,
+        "text": "their concerns"
+      },
+      {
+        "position": 4,
+        "text": "in private"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "discuss",
+    "corrected_sentence": "Many employees prefer to discuss their concerns with a supervisor in private.",
+    "explanation": {
+      "en": "\"Discuss\" takes a direct object. Do not add \"about\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-004",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 2,
+    "prompt": "The teacher [encouraged] her [quieter] students [to speak] up and let them [to choose] their own topics.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "encouraged"
+      },
+      {
+        "position": 2,
+        "text": "quieter"
+      },
+      {
+        "position": 3,
+        "text": "to speak"
+      },
+      {
+        "position": 4,
+        "text": "to choose"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "choose",
+    "corrected_sentence": "The teacher encouraged her quieter students to speak up and let them choose their own topics.",
+    "explanation": {
+      "en": "After \"let + person\", use the base verb without \"to\": let them choose.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-005",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 2,
+    "prompt": "After the heavy rain, [several] old trees [were fallen] [across] the main road [leading] to the village.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "several"
+      },
+      {
+        "position": 2,
+        "text": "were fallen"
+      },
+      {
+        "position": 3,
+        "text": "across"
+      },
+      {
+        "position": 4,
+        "text": "leading"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "fell",
+    "corrected_sentence": "After the heavy rain, several old trees fell across the main road leading to the village.",
+    "explanation": {
+      "en": "\"Fall\" has no object, so it cannot be passive. Use the past simple: fell.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-006",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 1,
+    "prompt": "The new soup [tastes] [surprisingly] [sweetly] even though it [contains] no sugar.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "tastes"
+      },
+      {
+        "position": 2,
+        "text": "surprisingly"
+      },
+      {
+        "position": 3,
+        "text": "sweetly"
+      },
+      {
+        "position": 4,
+        "text": "contains"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "sweet",
+    "corrected_sentence": "The new soup tastes surprisingly sweet even though it contains no sugar.",
+    "explanation": {
+      "en": "\"Taste\" is a linking verb here, so it is followed by an adjective: tastes sweet.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-007",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 3,
+    "prompt": "The director had the [damaged] windows [replaced] before the festival and got two volunteers [paint] the [front] door.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "damaged"
+      },
+      {
+        "position": 2,
+        "text": "replaced"
+      },
+      {
+        "position": 3,
+        "text": "paint"
+      },
+      {
+        "position": 4,
+        "text": "front"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "to paint",
+    "corrected_sentence": "The director had the damaged windows replaced before the festival and got two volunteers to paint the front door.",
+    "explanation": {
+      "en": "After \"get + person\", use \"to\" + base verb: got two volunteers to paint.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-008",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 2,
+    "prompt": "The documents [that] were on the desk [yesterday morning] have [mysteriously] [been disappeared].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "that"
+      },
+      {
+        "position": 2,
+        "text": "yesterday morning"
+      },
+      {
+        "position": 3,
+        "text": "mysteriously"
+      },
+      {
+        "position": 4,
+        "text": "been disappeared"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "disappeared",
+    "corrected_sentence": "The documents that were on the desk yesterday morning have mysteriously disappeared.",
+    "explanation": {
+      "en": "\"Disappear\" has no object, so it cannot be passive: have disappeared.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-009",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 2,
+    "prompt": "The company [plans] to [lay] new cables [under] the street and will [rise] the monthly fee next year.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "plans"
+      },
+      {
+        "position": 2,
+        "text": "lay"
+      },
+      {
+        "position": 3,
+        "text": "under"
+      },
+      {
+        "position": 4,
+        "text": "rise"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "raise",
+    "corrected_sentence": "The company plans to lay new cables under the street and will raise the monthly fee next year.",
+    "explanation": {
+      "en": "\"Rise\" has no object. With an object (the monthly fee), use \"raise\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "VERB_TYPE-010",
+    "section": "WRITING",
+    "pattern": "VERB_TYPE",
+    "difficulty": 2,
+    "prompt": "The scholarship [enables] students from [low-income] families [to continue] their studies and helps them [finding] part-time jobs.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "enables"
+      },
+      {
+        "position": 2,
+        "text": "low-income"
+      },
+      {
+        "position": 3,
+        "text": "to continue"
+      },
+      {
+        "position": 4,
+        "text": "finding"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "find",
+    "corrected_sentence": "The scholarship enables students from low-income families to continue their studies and helps them find part-time jobs.",
+    "explanation": {
+      "en": "After \"help + person\", use the base verb, with or without \"to\": helps them find.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-001",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 1,
+    "prompt": "The tourists asked [where was the museum] and [how long] the walk [would] [take].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "where was the museum"
+      },
+      {
+        "position": 2,
+        "text": "how long"
+      },
+      {
+        "position": 3,
+        "text": "would"
+      },
+      {
+        "position": 4,
+        "text": "take"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "where the museum was",
+    "corrected_sentence": "The tourists asked where the museum was and how long the walk would take.",
+    "explanation": {
+      "en": "A question inside a sentence uses normal word order: subject before verb.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-002",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 2,
+    "prompt": "Never before [the city has] [experienced] [such] a long period of [dry] weather.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "the city has"
+      },
+      {
+        "position": 2,
+        "text": "experienced"
+      },
+      {
+        "position": 3,
+        "text": "such"
+      },
+      {
+        "position": 4,
+        "text": "dry"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "has the city",
+    "corrected_sentence": "Never before has the city experienced such a long period of dry weather.",
+    "explanation": {
+      "en": "After a negative opening such as \"never before\", put the auxiliary before the subject.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-003",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 1,
+    "prompt": "The water in the lake is not [enough warm] [for] children [to swim] [in] during winter.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "enough warm"
+      },
+      {
+        "position": 2,
+        "text": "for"
+      },
+      {
+        "position": 3,
+        "text": "to swim"
+      },
+      {
+        "position": 4,
+        "text": "in"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "warm enough",
+    "corrected_sentence": "The water in the lake is not warm enough for children to swim in during winter.",
+    "explanation": {
+      "en": "\"Enough\" comes after an adjective: warm enough.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-004",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 2,
+    "prompt": "Researchers [still] do not know [exactly] why [do some people] recover [so quickly] from the illness.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "still"
+      },
+      {
+        "position": 2,
+        "text": "exactly"
+      },
+      {
+        "position": 3,
+        "text": "do some people"
+      },
+      {
+        "position": 4,
+        "text": "so quickly"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "some people",
+    "corrected_sentence": "Researchers still do not know exactly why some people recover so quickly from the illness.",
+    "explanation": {
+      "en": "A question inside a sentence uses normal word order and does not need \"do\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-005",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 1,
+    "prompt": "The museum [recently] opened a [new gallery] that displays [hundreds of] [paintings beautiful] from the region.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "recently"
+      },
+      {
+        "position": 2,
+        "text": "new gallery"
+      },
+      {
+        "position": 3,
+        "text": "hundreds of"
+      },
+      {
+        "position": 4,
+        "text": "paintings beautiful"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "beautiful paintings",
+    "corrected_sentence": "The museum recently opened a new gallery that displays hundreds of beautiful paintings from the region.",
+    "explanation": {
+      "en": "In English, an adjective like \"beautiful\" comes before its noun.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-006",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 3,
+    "prompt": "Only after the test results [had been checked] [did the doctors] [realize] how serious [was the problem].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "had been checked"
+      },
+      {
+        "position": 2,
+        "text": "did the doctors"
+      },
+      {
+        "position": 3,
+        "text": "realize"
+      },
+      {
+        "position": 4,
+        "text": "was the problem"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "the problem was",
+    "corrected_sentence": "Only after the test results had been checked did the doctors realize how serious the problem was.",
+    "explanation": {
+      "en": "\"How serious\" begins a clause inside the sentence, so the subject comes before the verb.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-007",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 2,
+    "prompt": "[Hardly] [the meeting had] [begun] when the fire alarm [went off].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Hardly"
+      },
+      {
+        "position": 2,
+        "text": "the meeting had"
+      },
+      {
+        "position": 3,
+        "text": "begun"
+      },
+      {
+        "position": 4,
+        "text": "went off"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "had the meeting",
+    "corrected_sentence": "Hardly had the meeting begun when the fire alarm went off.",
+    "explanation": {
+      "en": "After \"hardly\" at the start of a sentence, put the auxiliary before the subject.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-008",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 1,
+    "prompt": "Students who live [far from] the campus [take usually] the [early] bus [to avoid] heavy traffic.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "far from"
+      },
+      {
+        "position": 2,
+        "text": "take usually"
+      },
+      {
+        "position": 3,
+        "text": "early"
+      },
+      {
+        "position": 4,
+        "text": "to avoid"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "usually take",
+    "corrected_sentence": "Students who live far from the campus usually take the early bus to avoid heavy traffic.",
+    "explanation": {
+      "en": "Put words like \"usually\" before the main verb, not between the verb and its object.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-009",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 3,
+    "prompt": "So [popular] [the exhibition was] that the gallery [extended] it [for] another month.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "popular"
+      },
+      {
+        "position": 2,
+        "text": "the exhibition was"
+      },
+      {
+        "position": 3,
+        "text": "extended"
+      },
+      {
+        "position": 4,
+        "text": "for"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "was the exhibition",
+    "corrected_sentence": "So popular was the exhibition that the gallery extended it for another month.",
+    "explanation": {
+      "en": "When \"so + adjective\" starts the sentence, the verb comes before the subject.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_ORDER-010",
+    "section": "WRITING",
+    "pattern": "WORD_ORDER",
+    "difficulty": 2,
+    "prompt": "The manager wants to know how much [the repairs] will [cost], who will pay [for them], and when [will they be finished].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "the repairs"
+      },
+      {
+        "position": 2,
+        "text": "cost"
+      },
+      {
+        "position": 3,
+        "text": "for them"
+      },
+      {
+        "position": 4,
+        "text": "will they be finished"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "they will be finished",
+    "corrected_sentence": "The manager wants to know how much the repairs will cost, who will pay for them, and when they will be finished.",
+    "explanation": {
+      "en": "A question inside a sentence uses normal word order: subject before auxiliary.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-001",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "The scientist who [discovered] the new species [she named] it [after] [her] first teacher.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "discovered"
+      },
+      {
+        "position": 2,
+        "text": "she named"
+      },
+      {
+        "position": 3,
+        "text": "after"
+      },
+      {
+        "position": 4,
+        "text": "her"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "named",
+    "corrected_sentence": "The scientist who discovered the new species named it after her first teacher.",
+    "explanation": {
+      "en": "The subject is already \"the scientist\". Do not repeat it with \"she\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-002",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "After the conference, the speakers [returned back] [to] [their] hotels [by] taxi.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "returned back"
+      },
+      {
+        "position": 2,
+        "text": "to"
+      },
+      {
+        "position": 3,
+        "text": "their"
+      },
+      {
+        "position": 4,
+        "text": "by"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "returned",
+    "corrected_sentence": "After the conference, the speakers returned to their hotels by taxi.",
+    "explanation": {
+      "en": "\"Return\" already means \"go back\", so \"back\" repeats the meaning.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-003",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "[Living] near a busy road can have a serious [affect] on the health [of] [young] children.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Living"
+      },
+      {
+        "position": 2,
+        "text": "affect"
+      },
+      {
+        "position": 3,
+        "text": "of"
+      },
+      {
+        "position": 4,
+        "text": "young"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "effect",
+    "corrected_sentence": "Living near a busy road can have a serious effect on the health of young children.",
+    "explanation": {
+      "en": "\"Affect\" is usually a verb. After \"a serious\", use the noun \"effect\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-004",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "The new regulations [apply] to [all] drivers, [regardless] of their [old] or experience.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "apply"
+      },
+      {
+        "position": 2,
+        "text": "all"
+      },
+      {
+        "position": 3,
+        "text": "regardless"
+      },
+      {
+        "position": 4,
+        "text": "old"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "age",
+    "corrected_sentence": "The new regulations apply to all drivers, regardless of their age or experience.",
+    "explanation": {
+      "en": "\"Their\" needs a noun. The noun for how old someone is is \"age\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-005",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 2,
+    "prompt": "[Beside] teaching [at] the university, Dr. Somsak also [writes] [articles] for a newspaper.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Beside"
+      },
+      {
+        "position": 2,
+        "text": "at"
+      },
+      {
+        "position": 3,
+        "text": "writes"
+      },
+      {
+        "position": 4,
+        "text": "articles"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Besides",
+    "corrected_sentence": "Besides teaching at the university, Dr. Somsak also writes articles for a newspaper.",
+    "explanation": {
+      "en": "\"Beside\" means next to. \"Besides\" means in addition to.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-006",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "The library [allows] members [to lend] up to [five] books [at a time].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "allows"
+      },
+      {
+        "position": 2,
+        "text": "to lend"
+      },
+      {
+        "position": 3,
+        "text": "five"
+      },
+      {
+        "position": 4,
+        "text": "at a time"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "to borrow",
+    "corrected_sentence": "The library allows members to borrow up to five books at a time.",
+    "explanation": {
+      "en": "The library lends books. Members take them, so they borrow.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-007",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "The company [did] a [serious] mistake when it [ignored] its customers' [complaints].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "did"
+      },
+      {
+        "position": 2,
+        "text": "serious"
+      },
+      {
+        "position": 3,
+        "text": "ignored"
+      },
+      {
+        "position": 4,
+        "text": "complaints"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "made",
+    "corrected_sentence": "The company made a serious mistake when it ignored its customers' complaints.",
+    "explanation": {
+      "en": "The fixed phrase is \"make a mistake\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-008",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 2,
+    "prompt": "Thailand [is] known for [its] beaches, and [almost] visitors come to [enjoy] them.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is"
+      },
+      {
+        "position": 2,
+        "text": "its"
+      },
+      {
+        "position": 3,
+        "text": "almost"
+      },
+      {
+        "position": 4,
+        "text": "enjoy"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "most",
+    "corrected_sentence": "Thailand is known for its beaches, and most visitors come to enjoy them.",
+    "explanation": {
+      "en": "\"Almost\" is an adverb and cannot describe a noun directly. Use \"most visitors\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-009",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "The office [is open] every day of [the week] [accept] Sunday, when it [closes] for cleaning.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is open"
+      },
+      {
+        "position": 2,
+        "text": "the week"
+      },
+      {
+        "position": 3,
+        "text": "accept"
+      },
+      {
+        "position": 4,
+        "text": "closes"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "except",
+    "corrected_sentence": "The office is open every day of the week except Sunday, when it closes for cleaning.",
+    "explanation": {
+      "en": "\"Accept\" means to agree to take. \"Except\" means not including.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_CHOICE-010",
+    "section": "WRITING",
+    "pattern": "WORD_CHOICE",
+    "difficulty": 1,
+    "prompt": "Experts [warn] that many small shops [could] [soon] [loose] their customers to online stores.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "warn"
+      },
+      {
+        "position": 2,
+        "text": "could"
+      },
+      {
+        "position": 3,
+        "text": "soon"
+      },
+      {
+        "position": 4,
+        "text": "loose"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "lose",
+    "corrected_sentence": "Experts warn that many small shops could soon lose their customers to online stores.",
+    "explanation": {
+      "en": "\"Loose\" means not tight. The verb is \"lose\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
   }
 ]

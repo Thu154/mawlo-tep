@@ -22,15 +22,23 @@ lessons.forEach((lesson, i) => {
     if (used.has(plain(rule.wrong)) || used.has(plain(rule.right))) fail(`rule ${n + 1} gives away a practice question`);
   });
   // The longer teaching part: explanation, tables and exercises with a reason for all four choices.
-  lesson.detail?.sections.forEach((section, n) => {
+  if (!lesson.detail) return fail("needs its teaching part");
+  if (!lesson.detail.sections.some((s) => s.rows?.length >= 3)) fail("needs a table of rules with examples");
+  if (!lesson.detail.sections.some((s) => s.words?.length >= 3)) fail("needs a list of common words");
+  if (lesson.detail.exercises.length !== 3) fail("needs 3 exercises");
+  lesson.detail.sections.forEach((section, n) => {
     texts[`section ${n + 1} title`] = section.title;
     texts[`section ${n + 1} text`] = section.text;
     section.rows?.forEach((row, r) => {
       texts[`section ${n + 1} row ${r + 1}`] = row.use;
       if (!row.form || !/\*\*.+?\*\*/.test(row.example)) fail(`section ${n + 1} row ${r + 1} needs a form and an example`);
     });
+    section.words?.forEach((group, g) => {
+      texts[`section ${n + 1} words ${g + 1}`] = group.label;
+      if (!group.words?.trim()) fail(`section ${n + 1} word list ${g + 1} is empty`);
+    });
   });
-  lesson.detail?.exercises.forEach((exercise, n) => {
+  lesson.detail.exercises.forEach((exercise, n) => {
     const marked = [...exercise.prompt.matchAll(/\[(.+?)\]/g)].map((m) => m[1]);
     if (marked.length !== 4 || exercise.notes.length !== 4) fail(`exercise ${n + 1} needs 4 marked parts and 4 reasons`);
     if (!marked[exercise.correct_position - 1] || marked[exercise.correct_position - 1] === exercise.correction) fail(`exercise ${n + 1} has a wrong answer key`);

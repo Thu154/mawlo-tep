@@ -15,7 +15,7 @@ import { StudentHome } from "../../src/components/student-home";
 import { card, link } from "../../src/components/ui";
 import Image from "./fake/image";
 import { Link } from "./fake/navigation";
-import { LessonExercises, LessonSections, type Detail } from "./lesson";
+import { LABELS as LESSON_LABELS, LessonExercises, LessonSections, type Detail } from "./lesson";
 import { Practice } from "./practice";
 import { get, go, newProfile, set, useStore } from "./fake/store";
 
@@ -76,8 +76,9 @@ function Lessons() {
           <details key={lesson.pattern} className="rounded-3xl bg-white p-5">
             <summary className="cursor-pointer font-cute text-xl font-semibold">{lesson.order}. {lesson.title[locale]}</summary>
             <p className="mt-3 text-lg">{lesson.idea[locale]}</p>
-            {"detail" in lesson && <LessonSections detail={lesson.detail as Detail} locale={locale} />}
-            <ul className="mt-6 space-y-4">
+            <LessonSections detail={lesson.detail as Detail} locale={locale} />
+            <h3 className="mt-6 font-cute text-lg font-semibold">{LESSON_LABELS[locale].mistakes}</h3>
+            <ul className="mt-3 space-y-4">
               {lesson.rules.map((rule) => (
                 <li key={rule.right} className="rounded-2xl bg-mint/50 p-4">
                   <p className="font-semibold">{rule.text[locale]}</p>
@@ -87,7 +88,7 @@ function Lessons() {
               ))}
             </ul>
             <p className="mt-4"><strong>{label.tip}:</strong> {lesson.tip[locale]}</p>
-            {"detail" in lesson && <LessonExercises detail={lesson.detail as Detail} locale={locale} />}
+            <LessonExercises detail={lesson.detail as Detail} locale={locale} />
           </details>
         ))}
       </div>

@@ -35,7 +35,7 @@
 | 2026-12-23 | The private preview shows draft questions with every answer removed. The student copies a code and `content/mark.mjs` marks it | The preview has no server, and answers must never reach the browser before submitting |
 | 2026-12-23 | Two practice modes: list and flashcards. The flashcard turns over only after the server has saved an answer | The owner asked for it. Showing the answer first would break the rule about answers in the browser |
 | 2026-12-23 | Every choice gets its own reason, right or wrong, in `content/choice-notes.json` | The owner likes how their book explains answers. A separate file leaves the original questions unchanged |
-| 2026-12-23 | Lessons follow this order: meaning, table of forms, common mistakes, tip, exercises with full reasons. Lesson 5 is the sample | This is the book's teaching order. All words and examples are our own, because the book is copyrighted |
+| 2026-12-23 | Lessons follow this order: meaning, rules with examples, common words, common mistakes, tip, exercises with full reasons | This is the book's teaching order. All words and examples are our own, because the book is copyrighted |
 | 2026-12-23 | Lesson exercises show their answer in the page. They are teaching examples, never scored and never the same as a practice question | The rule about hidden answers protects practice and test questions |
 
 ## To do before the site goes live (milestone 9)

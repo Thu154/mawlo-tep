@@ -287,6 +287,255 @@
       "en": "Marry, enter and reach take an object with no preposition: enter the room.",
       "th": "marry, enter และ reach ตามด้วยกรรมทันที ไม่ใช้บุพบท: enter the room",
       "my": "marry, enter, reach နောက်မှာ ဝိဘတ်မပါဘဲ ကံ တိုက်ရိုက်လိုက်ပါတယ်။ enter the room"
+    },
+    "detail": {
+      "sections": [
+        {
+          "title": {
+            "en": "What does a verb do?",
+            "th": "กริยาทำหน้าที่อะไร",
+            "my": "ကြိယာက ဘာလုပ်ပေးတာလဲ"
+          },
+          "text": {
+            "en": "A verb tells us what the subject does or is. Every sentence needs one main verb that matches its subject and its time.",
+            "th": "กริยาบอกว่าประธานทำอะไรหรือเป็นอะไร ทุกประโยคต้องมีกริยาแท้หนึ่งตัวที่ตรงกับประธานและเวลา",
+            "my": "ကြိယာက ကတ္တား ဘာလုပ်တယ်၊ ဘာဖြစ်တယ်ဆိုတာ ပြောပြပါတယ်။ ဝါကျတိုင်းမှာ ကတ္တားနဲ့ အချိန်ကို ကိုက်ညီတဲ့ အဓိကကြိယာတစ်ခု လိုပါတယ်။"
+          }
+        },
+        {
+          "title": {
+            "en": "The five verb forms",
+            "th": "กริยา 5 รูป",
+            "my": "ကြိယာပုံစံ 5 မျိုး"
+          },
+          "text": {
+            "en": "Look at the word before the verb. It tells you which form you need.",
+            "th": "ดูคำที่อยู่หน้ากริยา คำนั้นบอกว่าต้องใช้รูปไหน",
+            "my": "ကြိယာရှေ့က စကားလုံးကို ကြည့်ပါ။ ဘယ်ပုံစံ သုံးရမလဲ သိနိုင်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "V1: cook",
+              "use": {
+                "en": "After a plural subject, or I and you: present simple",
+                "th": "หลังประธานพหูพจน์ หรือ I, you: present simple",
+                "my": "အများကိန်းကတ္တား ဒါမှမဟုတ် I, you နောက်မှာ: present simple"
+              },
+              "example": "My parents **cook** every evening."
+            },
+            {
+              "form": "V1 + s/es: cooks",
+              "use": {
+                "en": "After a singular subject: present simple",
+                "th": "หลังประธานเอกพจน์: present simple",
+                "my": "အနည်းကိန်းကတ္တား နောက်မှာ: present simple"
+              },
+              "example": "My father **cooks** on Sundays."
+            },
+            {
+              "form": "V2: cooked, wrote",
+              "use": {
+                "en": "After any subject, for a finished time: past simple",
+                "th": "หลังประธานทุกตัว เมื่อเวลาจบแล้ว: past simple",
+                "my": "ပြီးသွားတဲ့အချိန်အတွက် ဘယ်ကတ္တားနောက်မှာမဆို: past simple"
+              },
+              "example": "Nida **wrote** two emails last night."
+            },
+            {
+              "form": "V-ing: cooking",
+              "use": {
+                "en": "After be: a continuous tense",
+                "th": "หลัง be: continuous tense",
+                "my": "be နောက်မှာ: continuous tense"
+              },
+              "example": "The cats **are sleeping** on my notes."
+            },
+            {
+              "form": "V3: cooked, written",
+              "use": {
+                "en": "After have: a perfect tense",
+                "th": "หลัง have: perfect tense",
+                "my": "have နောက်မှာ: perfect tense"
+              },
+              "example": "We **have finished** the first chapter."
+            },
+            {
+              "form": "V3: cooked, written",
+              "use": {
+                "en": "After be: the passive",
+                "th": "หลัง be: passive (ประธานถูกกระทำ)",
+                "my": "be နောက်မှာ: passive (ကတ္တားက အလုပ်ခံရတာ)"
+              },
+              "example": "The letter **was written** in 1950."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Helping verbs",
+            "th": "กริยาช่วย",
+            "my": "အကူကြိယာများ"
+          },
+          "text": {
+            "en": "A helping verb always controls the form of the next verb.",
+            "th": "กริยาช่วยกำหนดรูปของกริยาตัวถัดไปเสมอ",
+            "my": "အကူကြိယာက နောက်ကြိယာရဲ့ပုံစံကို အမြဲသတ်မှတ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "do, does, did + V1",
+              "use": {
+                "en": "For negatives and questions",
+                "th": "ใช้ในประโยคปฏิเสธและคำถาม",
+                "my": "အငြင်းဝါကျနဲ့ အမေးဝါကျတွေအတွက်"
+              },
+              "example": "Milo **does** not **like** car rides."
+            },
+            {
+              "form": "can, could, will, would, may, might, should, must + V1",
+              "use": {
+                "en": "Never add -s, -ed, -ing or to",
+                "th": "ไม่เติม -s, -ed, -ing หรือ to",
+                "my": "-s, -ed, -ing, to ဘယ်တော့မှ မထည့်ပါနဲ့"
+              },
+              "example": "Visitors **must show** a ticket."
+            },
+            {
+              "form": "has, have, had + V3",
+              "use": {
+                "en": "For perfect tenses",
+                "th": "ใช้ใน perfect tense",
+                "my": "perfect tense တွေအတွက်"
+              },
+              "example": "The bus **had left** before we arrived."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Verbs that do another job",
+            "th": "กริยาที่ทำหน้าที่อื่น",
+            "my": "တခြားအလုပ်လုပ်တဲ့ ကြိယာများ"
+          },
+          "text": {
+            "en": "These forms are not the main verb. The sentence still needs one.",
+            "th": "รูปเหล่านี้ไม่ใช่กริยาแท้ ประโยคยังต้องมีกริยาแท้อีกตัว",
+            "my": "ဒီပုံစံတွေက အဓိကကြိယာ မဟုတ်ပါ။ ဝါကျမှာ အဓိကကြိယာ ထပ်လိုပါသေးတယ်။"
+          },
+          "rows": [
+            {
+              "form": "V-ing, to + V1",
+              "use": {
+                "en": "Works as a noun",
+                "th": "ทำหน้าที่เป็นคำนาม",
+                "my": "နာမ်အဖြစ် သုံးတာ"
+              },
+              "example": "**Reading** at night helps me relax."
+            },
+            {
+              "form": "V-ing",
+              "use": {
+                "en": "Works as an adjective: describes what causes a feeling",
+                "th": "ทำหน้าที่เป็น adjective: บอกสิ่งที่ทำให้รู้สึก",
+                "my": "နာမဝိသေသနအဖြစ် သုံးတာ: ခံစားမှုဖြစ်စေတဲ့အရာကို ဖော်ပြတာ"
+              },
+              "example": "It was a **tiring** journey."
+            },
+            {
+              "form": "V3",
+              "use": {
+                "en": "Works as an adjective: describes how someone feels, or what was done to something",
+                "th": "ทำหน้าที่เป็น adjective: บอกความรู้สึก หรือสิ่งที่ถูกกระทำ",
+                "my": "နာမဝိသေသနအဖြစ် သုံးတာ: ခံစားရပုံ ဒါမှမဟုတ် အလုပ်ခံရတဲ့အရာကို ဖော်ပြတာ"
+              },
+              "example": "The **tired** players sat beside a **broken** window."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "prompt": "My cousin [has] [wrote] three [short] stories since she [moved] to Phuket.",
+          "correct_position": 2,
+          "correction": "written",
+          "notes": [
+            {
+              "en": "\"My cousin\" is singular, so \"has\" is right.",
+              "th": "\"My cousin\" เป็นเอกพจน์ จึงใช้ has ถูกต้อง",
+              "my": "\"My cousin\" က အနည်းကိန်းဖြစ်လို့ has မှန်ပါတယ်။"
+            },
+            {
+              "en": "After \"has\", use V3. \"Wrote\" is V2.",
+              "th": "หลัง has ต้องใช้กริยาช่อง 3 แต่ wrote เป็นช่อง 2",
+              "my": "has နောက်မှာ V3 သုံးရပါမယ်။ wrote က V2 ပါ။"
+            },
+            {
+              "en": "\"Short\" is an adjective before the noun \"stories\".",
+              "th": "\"Short\" เป็น adjective ขยายคำนาม stories",
+              "my": "short က နာမ် stories ရှေ့က နာမဝိသေသနပါ။"
+            },
+            {
+              "en": "After \"since\", use V2 for the starting point.",
+              "th": "หลัง since ใช้กริยาช่อง 2 บอกจุดเริ่มต้น",
+              "my": "since နောက်မှာ စတင်တဲ့အချိန်အတွက် V2 သုံးပါတယ်။"
+            }
+          ]
+        },
+        {
+          "prompt": "The children can [swimming] [well] because they [practice] [every] week.",
+          "correct_position": 1,
+          "correction": "swim",
+          "notes": [
+            {
+              "en": "After the modal \"can\", use V1 with no -ing.",
+              "th": "หลัง can ต้องใช้กริยาช่อง 1 ไม่เติม -ing",
+              "my": "can နောက်မှာ -ing မပါတဲ့ V1 သုံးရပါမယ်။"
+            },
+            {
+              "en": "\"Well\" is an adverb describing how they swim.",
+              "th": "\"Well\" เป็น adverb ขยายวิธีว่ายน้ำ",
+              "my": "well က ရေကူးပုံကို ဖော်ပြတဲ့ ကြိယာဝိသေသနပါ။"
+            },
+            {
+              "en": "\"They\" is plural, so V1 with no -s is right.",
+              "th": "\"They\" เป็นพหูพจน์ จึงใช้ช่อง 1 ไม่เติม -s",
+              "my": "they က အများကိန်းဖြစ်လို့ -s မပါတဲ့ V1 မှန်ပါတယ်။"
+            },
+            {
+              "en": "\"Every\" goes with the singular noun \"week\".",
+              "th": "\"Every\" ใช้กับคำนามเอกพจน์ week",
+              "my": "every က အနည်းကိန်းနာမ် week နဲ့ တွဲပါတယ်။"
+            }
+          ]
+        },
+        {
+          "prompt": "The [broken] window [was] [repairing] by my neighbour [yesterday].",
+          "correct_position": 3,
+          "correction": "repaired",
+          "notes": [
+            {
+              "en": "\"Broken\" is V3 used as an adjective before \"window\".",
+              "th": "\"Broken\" เป็นกริยาช่อง 3 ที่ใช้เป็น adjective ขยาย window",
+              "my": "broken က window ရှေ့မှာ နာမဝိသေသနအဖြစ် သုံးထားတဲ့ V3 ပါ။"
+            },
+            {
+              "en": "\"Window\" is singular and the time is past, so \"was\" is right.",
+              "th": "\"Window\" เป็นเอกพจน์และเป็นอดีต จึงใช้ was ถูกต้อง",
+              "my": "window က အနည်းကိန်းဖြစ်ပြီး အတိတ်ကာလမို့ was မှန်ပါတယ်။"
+            },
+            {
+              "en": "The window does not repair anything. Use be + V3 for the passive.",
+              "th": "หน้าต่างไม่ได้ซ่อมเอง ต้องใช้ be + กริยาช่อง 3 (passive)",
+              "my": "ပြတင်းပေါက်က ကိုယ်တိုင် မပြင်ပါ။ passive အတွက် be + V3 သုံးပါ။"
+            },
+            {
+              "en": "\"Yesterday\" shows a finished time and matches \"was\".",
+              "th": "\"Yesterday\" บอกเวลาในอดีตและตรงกับ was",
+              "my": "yesterday က ပြီးသွားတဲ့အချိန်ကို ပြပြီး was နဲ့ ကိုက်ညီပါတယ်။"
+            }
+          ]
+        }
+      ]
     }
   },
   {

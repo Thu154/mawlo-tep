@@ -1,0 +1,4762 @@
+{
+ "WORD_FORM-001": {
+  "1": {
+   "en": "\"Rapid\" is an adjective describing the noun after it.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Has changed\" is the present perfect: has + past participle.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"People\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-002": {
+  "2": {
+   "en": "\"Effective\" is an adjective after \"proved\", which works like \"be\" here.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After the preposition \"in\", use the -ing form.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Older\" is an adjective before the noun \"patients\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-003": {
+  "1": {
+   "en": "\"Engineers\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After the modal \"must\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After the preposition \"before\", use the -ing form.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-004": {
+  "1": {
+   "en": "\"Free\" is an adjective before the noun \"admission\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Particularly\" is an adverb describing an adjective.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Young\" is an adjective before the noun \"visitors\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-005": {
+  "1": {
+   "en": "\"Small\" is an adjective before the noun \"size\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Remarkably\" is an adverb describing the adjective \"successful\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Successful\" is an adjective after \"become\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-006": {
+  "1": {
+   "en": "\"Committee\" is a noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Final\" is an adjective before the noun.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Carefully\" is an adverb describing \"reviewing\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-007": {
+  "1": {
+   "en": "\"Scientists\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Loss\" is a noun after \"the\" and before \"of\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Global\" is an adjective before the noun \"climate\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-008": {
+  "1": {
+   "en": "\"Lecturer\" is a noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Back\" is used as an adjective before \"row\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Barely\" is an adverb meaning \"almost not\". It fits before \"hear\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-009": {
+  "1": {
+   "en": "\"Regular\" is an adjective before the noun \"exercise\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After the modal \"can\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Well-being\" is a noun after the adjective \"mental\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_FORM-010": {
+  "1": {
+   "en": "\"Report\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Detailed\" is an adjective before the noun \"analysis\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Analysis\" is a singular noun after \"a\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-001": {
+  "1": {
+   "en": "\"Quality\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Sold\" is a past participle: the products are sold.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Considerably\" is an adverb describing \"improved\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-002": {
+  "1": {
+   "en": "After \"each of the\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"required to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"By Friday\" means not later than Friday.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-003": {
+  "1": {
+   "en": "\"Foreign\" is an adjective before the noun \"tourists\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"the number of\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Visiting\" is a participle: tourists who visit.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-004": {
+  "1": {
+   "en": "\"Students\" is a plural noun after \"nor the\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Aware\" is an adjective after \"be\" and goes with \"of\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Change\" is a singular noun after \"the\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-005": {
+  "2": {
+   "en": "\"Several\" goes with plural countable nouns.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Reasons\" is plural after \"several\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Was delayed\" is passive: someone delayed the project.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-006": {
+  "2": {
+   "en": "\"Is considered\" is passive, so the past participle is needed.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"The most\" is right for a superlative with a long adjective.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Difficult\" is an adjective before \"subjects\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-007": {
+  "1": {
+   "en": "\"Scientist\" is a singular noun and the real subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Assistants\" is a plural noun after \"her\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Effects\" is a noun after \"the\" and before \"of\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-008": {
+  "1": {
+   "en": "\"Main\" is an adjective before the noun \"causes\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"one of the\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Pollution\" is an uncountable noun, so it has no -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-009": {
+  "1": {
+   "en": "After \"two\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Who\" is the subject of \"approved\" and means a person.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SV_AGREE-010": {
+  "1": {
+   "en": "After \"most\", use a plural noun here.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Cost\" is a singular noun after \"the\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"In\" is the right preposition with \"the city\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-001": {
+  "2": {
+   "en": "\"First\" is an adjective before \"overseas branch\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Since then\" goes with the present perfect.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Steadily\" is an adverb describing \"has expanded\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-002": {
+  "1": {
+   "en": "The past simple is right for the moment when the fire began.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"most of the\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Left\" is the past participle after \"had\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-003": {
+  "1": {
+   "en": "After \"by the time\", use the present simple for the future.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Tomorrow\" shows that the time is in the future.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"finish\", use the -ing form.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-004": {
+  "2": {
+   "en": "\"Lower\" is a comparative adjective before \"temperature\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"When\" introduces a condition that is always true.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Pressure\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-005": {
+  "2": {
+   "en": "\"Since\" goes with a starting point such as 2018.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Know\" is a state, so the present simple is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Staff\" is a group noun and does not need -s here.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-006": {
+  "1": {
+   "en": "\"Researchers\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past continuous shows an action that was in progress.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Last night\" is the right phrase for a finished time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-007": {
+  "1": {
+   "en": "\"Students\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Who\" means \"students\", so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Next week\" shows a future time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-008": {
+  "1": {
+   "en": "\"Over the past decade\" means during the last ten years.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Decade\" is singular: one period of ten years.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Population\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-009": {
+  "1": {
+   "en": "\"Usually\" goes before the main verb and shows a habit.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The present simple is right for a habit, with -s for \"Mr. Lee\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Yesterday\" shows a change to a past time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "TENSE-010": {
+  "2": {
+   "en": "\"Will\" is right in the main part of a future sentence.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Continue\" shares \"will\" with \"return\", so it is a base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"The match\" is the object of \"continue\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-001": {
+  "1": {
+   "en": "\"Novel\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Young\" is an adjective before \"author\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Who\" means one author, so the verb needs -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-002": {
+  "1": {
+   "en": "\"Results\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Local\" is an adjective before \"election\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Tomorrow\" shows the future, so \"will\" is right.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-003": {
+  "1": {
+   "en": "\"Ancient\" is an adjective before \"temple\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"By\" introduces the people who do the action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Thousands of\" is right without a number before it.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-004": {
+  "1": {
+   "en": "\"Several\" is followed by a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"During\" is followed by a noun: the storm.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Heavy\" is an adjective before \"storm\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-005": {
+  "1": {
+   "en": "\"Accident\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Because\" is followed by a subject and a verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Was using\" is the past continuous: be + -ing.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-006": {
+  "1": {
+   "en": "\"Laboratory\" is a noun that describes \"equipment\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After the modal \"must\", use the base verb \"be\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Locked\" is a past participle used as an adjective.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-007": {
+  "1": {
+   "en": "After a comma, \"which\" adds information about the bridge.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Still\" goes between \"is\" and the past participle.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Is used\" is passive: people use the bridge.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-008": {
+  "2": {
+   "en": "\"As\" means \"in the role of\" here.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Many\" goes with plural countable nouns.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Countries\" is plural after \"many\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-009": {
+  "1": {
+   "en": "\"Main\" is an adjective before \"road\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Road\" is singular, so \"was\" is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Longer\" is a comparative adjective before \"route\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PASSIVE-010": {
+  "1": {
+   "en": "\"New\" is an adjective before \"library\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Was designed\" is passive, with \"by\" + the architect.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Is expected to\" is a fixed passive pattern.",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-001": {
+  "1": {
+   "en": "\"Many\" goes with the plural noun \"people\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"People\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Rush hour\" is a noun phrase after \"during\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-002": {
+  "1": {
+   "en": "\"Government\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Has decided\" is the present perfect.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Public\" is an adjective before \"health\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-003": {
+  "2": {
+   "en": "An -ing subject is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Patience\" is an uncountable noun and the object.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Regular\" is an adjective before \"practice\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-004": {
+  "1": {
+   "en": "\"Interested\" describes how a person feels and goes with \"in\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Scholarship\" is a singular noun after \"a\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Abroad\" is an adverb and needs no preposition.",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-005": {
+  "1": {
+   "en": "\"Doctor\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Immediately\" is an adverb describing \"stop\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-006": {
+  "2": {
+   "en": "\"New\" is an adjective before \"director\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"At the conference\" is right for an event.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Next month\" shows a future time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-007": {
+  "1": {
+   "en": "\"Made\" + person + base verb means \"forced\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple matches \"made\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Many\" goes with the plural noun \"mistakes\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-008": {
+  "1": {
+   "en": "\"Although\" joins two opposite ideas, each with a subject and a verb.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"finish\", use the -ing form.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple matches \"finished\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-009": {
+  "1": {
+   "en": "\"It is worth\" is the correct phrase.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Old\" is an adjective before \"market\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Early\" is an adverb of time here.",
+   "th": null,
+   "my": null
+  }
+ },
+ "GER_INF-010": {
+  "1": {
+   "en": "\"New\" is an adjective before \"software\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Software\" is uncountable, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Users\" is a plural noun and the object of \"enables\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-001": {
+  "2": {
+   "en": "\"Speech\" is a singular noun after \"the\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Too\" goes before an adjective.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Long\" is an adjective after \"was\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-002": {
+  "1": {
+   "en": "\"Results\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Twice\" is an adverb meaning two times.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-003": {
+  "1": {
+   "en": "\"Man\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The subject is \"the man\", so \"is\" is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Owner\" is a noun after \"the\" and before \"of\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-004": {
+  "2": {
+   "en": "\"Products\" is plural, so \"are\" is right.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Are exported\" is passive: people export them.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Over\" means \"more than\" before a number.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-005": {
+  "2": {
+   "en": "\"Simple\" is an adjective before \"English\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Suitable\" is an adjective after \"is\" and goes with \"for\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Beginners\" is a plural noun after \"for\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-006": {
+  "2": {
+   "en": "\"Test\" is a noun and the object.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for the second action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Quietly\" is an adverb describing \"left\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-007": {
+  "2": {
+   "en": "\"Were taken\" is passive: someone took the passengers.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"The nearest\" is a correct superlative.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"By\" + a vehicle shows how people travel.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-008": {
+  "1": {
+   "en": "\"Scientist\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Published\" is the main verb in the past simple.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Method\" is a singular noun after \"a new\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-009": {
+  "1": {
+   "en": "\"Police\" takes a plural verb.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Are looking\" is the present continuous: be + -ing.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"On\" is right before a day.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PARTICIPLE-010": {
+  "1": {
+   "en": "\"Children\" is a plural noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Felt\" is the main verb in the past simple.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Tired\" describes how the children felt.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-001": {
+  "1": {
+   "en": "\"Manager\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"asked someone to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Slides\" is a plural noun and the object.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-002": {
+  "1": {
+   "en": "\"Proud\" is an adjective after \"is\" and goes with \"of\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Long\" is an adjective before \"history\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After the preposition \"of\", use the -ing form.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-003": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Breakfast\" is a noun after \"before\" and needs no article.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Without\" is a preposition before \"any help\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-004": {
+  "1": {
+   "en": "\"Older\" is a comparative before \"than\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Still\" goes before the main verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Well\" is an adverb describing \"works\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-005": {
+  "1": {
+   "en": "\"Climate\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Cooler\" is a comparative before \"than\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Provinces\" is a plural noun: there are several.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-006": {
+  "2": {
+   "en": "\"He and his brother\" is plural, so \"have\" is right.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Run\" is also the past participle: have run.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"For\" goes with a length of time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-007": {
+  "1": {
+   "en": "After \"if\", use the present simple.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"This\" goes with the singular noun \"message\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Before\" is a preposition of time here.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-008": {
+  "1": {
+   "en": "\"People\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"While\" shows a contrast between two groups.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Others\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-009": {
+  "1": {
+   "en": "After \"two\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"in order to\", use the base verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PRONOUN-010": {
+  "1": {
+   "en": "\"Usually\" goes before the main verb and shows a habit.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"My sister and I\" is plural, so \"do\" is right.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Do the shopping\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-001": {
+  "1": {
+   "en": "\"Woman\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The verb matches \"the woman\", so it needs -s.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Retired\" is an adjective before \"nurse\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-002": {
+  "1": {
+   "en": "\"Small\" is an adjective before \"village\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished time.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Early\" is an adjective before \"childhood\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-003": {
+  "2": {
+   "en": "\"Have been\" is right with the plural noun \"books\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Have been translated\" is the passive.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Many\" goes with the plural noun \"languages\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-004": {
+  "1": {
+   "en": "\"Laptop\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"That\" refers to a thing and joins the two parts.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Already\" goes between \"has\" and the past participle.",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-005": {
+  "2": {
+   "en": "\"Chemistry\" is the object of \"teaches\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Dr. Chen\" is one person, so \"has\" is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Award\" is a singular noun after \"a national\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-006": {
+  "1": {
+   "en": "\"Many\" goes with a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Reasons\" is plural after \"many\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"People\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-007": {
+  "2": {
+   "en": "The past simple matches \"was\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Close\" is an adjective after \"was\" and goes with \"to\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Beach\" is a singular noun after \"the\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-008": {
+  "2": {
+   "en": "\"Often\" goes before the main verb.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Have difficulty\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"have difficulty\", use the -ing form.",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-009": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Surprised\" is the past verb of the second part.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Who\" refers to \"everyone\", which means people.",
+   "th": null,
+   "my": null
+  }
+ },
+ "REL_CLAUSE-010": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"New\" is an adjective before \"engineers\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Engineers\" is plural after \"two\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-001": {
+  "2": {
+   "en": "\"Today\" is an adverb of time.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Because of\" is followed by a noun.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Holiday\" is a singular noun after \"the\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-002": {
+  "2": {
+   "en": "\"Who\" refers to a person: the man.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Always\" goes before the main verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Who\" means one man, so the verb needs -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-003": {
+  "2": {
+   "en": "\"Students\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Find something difficult\" uses an adjective.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"At first\" is a fixed phrase meaning \"in the beginning\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-004": {
+  "1": {
+   "en": "\"Official\" is an adjective before \"website\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"does not\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Entrance\" is a noun that describes \"exam\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-005": {
+  "2": {
+   "en": "\"Every\" takes a singular verb, so \"has\" is right.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"A\" is right before the consonant sound in \"private\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Private\" is an adjective before \"bathroom\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-006": {
+  "1": {
+   "en": "The present simple with -s is right for a fact.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Sets\" matches \"rises\" because both share one subject.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"The west\" needs \"the\", like other directions.",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-007": {
+  "1": {
+   "en": "\"Some\" can go with uncountable nouns.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After the preposition \"about\", use the -ing form.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Research\" is a noun that describes \"proposal\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-008": {
+  "1": {
+   "en": "\"Teacher\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Little\" goes with the uncountable noun \"time\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-009": {
+  "2": {
+   "en": "\"People\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"know how to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Type\" is singular after \"this\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "DETERMINER-010": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Kept\" matches \"sold\" because both are past.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Amount\" goes with something uncountable, such as rice.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-001": {
+  "1": {
+   "en": "\"Will be held\" is passive: people hold the meeting.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"At\" is right for a place such as an office.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Main\" is an adjective before \"office\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-002": {
+  "1": {
+   "en": "\"Responsible\" is an adjective after \"has been\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After a preposition, use the -ing form.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Since\" goes with a starting point such as March.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-003": {
+  "1": {
+   "en": "\"Final\" is an adjective before \"price\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Price\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Quality\" is a noun, like \"size\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-004": {
+  "2": {
+   "en": "\"Heavy\" is the usual adjective for a lot of traffic.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"On time\" means not late.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-005": {
+  "1": {
+   "en": "\"Different\" is an adjective after \"are\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Reported\" is a past participle: results that were reported.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Earlier\" is an adjective before \"study\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-006": {
+  "1": {
+   "en": "\"Higher\" is a comparative adjective after \"is\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Satisfied\" describes how the workers feel.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Working conditions\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-007": {
+  "1": {
+   "en": "\"Factory\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Its\" shows that the workers belong to the factory.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Provide someone with something\" is the right pattern.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-008": {
+  "1": {
+   "en": "\"Are not allowed to\" is a correct passive pattern.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"allowed to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Phones\" is a plural noun and the object.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-009": {
+  "1": {
+   "en": "\"Was introduced\" is passive: someone introduced the policy.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"In response\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Complaints\" is a plural noun.",
+   "th": null,
+   "my": null
+  }
+ },
+ "PREPOSITION-010": {
+  "1": {
+   "en": "\"Medicine\" is a singular noun after \"this\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Must be taken\" is passive with a modal.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Twice a day\" is the right phrase for how often.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-001": {
+  "1": {
+   "en": "\"Hotel\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Expensive\" is an adjective after \"was\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Poor\" is an adjective after \"was\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-002": {
+  "1": {
+   "en": "\"Course\" is singular and matches \"teaches\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"teach someone to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Confidently\" is an adverb describing how they speak.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-003": {
+  "1": {
+   "en": "\"Lighter\" is a comparative adjective.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Cheaper\" has the same form as \"lighter\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Previous\" is an adjective before \"model\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-004": {
+  "1": {
+   "en": "\"Either\" starts a choice between two things.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"By card\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"In cash\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-005": {
+  "1": {
+   "en": "\"Was cancelled\" is passive: someone cancelled the flight.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Weather\" is uncountable, so \"was\" is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Dangerous\" is an adjective after \"too\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-006": {
+  "1": {
+   "en": "\"He\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"enjoy\", use the -ing form.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Friends\" is a plural noun after \"his\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-007": {
+  "1": {
+   "en": "\"Neither\" starts a pair about two negative things.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The nearest noun is \"the gallery\", so \"is\" is right.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"On\" is right before \"public holidays\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-008": {
+  "1": {
+   "en": "\"So\" goes before an adjective: so icy.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"decide to\", use the base verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-009": {
+  "2": {
+   "en": "\"Hurry\" is the verb after \"unless you\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Will\" is right in the result part.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"will\", use the base verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONJUNCTION-010": {
+  "1": {
+   "en": "\"Organized\" is an adjective, like \"creative\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Able\" is an adjective, so all three match.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Quickly\" is an adverb describing \"work\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-001": {
+  "2": {
+   "en": "\"Than\" is right after a comparative.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"One\" replaces the noun \"road\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The past simple is right with \"yesterday\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-002": {
+  "1": {
+   "en": "After \"three\", use a plural noun.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Practical\" is an adjective after \"the most\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"The least\" is the opposite of \"the most\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-003": {
+  "1": {
+   "en": "\"New\" is an adjective before \"engine\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Old\" is an adjective before \"one\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"But\" joins two different ideas.",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-004": {
+  "2": {
+   "en": "\"Mountain\" is a singular noun after the superlative.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After a superlative, use \"in\" with a place.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"The world\" is the right phrase for all places.",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-005": {
+  "1": {
+   "en": "\"By train\" shows how people travel.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Usually\" goes after \"is\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"By plane\" matches \"by train\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-006": {
+  "1": {
+   "en": "\"You\" takes a verb without -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Will\" shows the future result.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"will\", use the base verb \"be\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-007": {
+  "1": {
+   "en": "\"Much\" makes a comparative stronger.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"More\" is right before a long adjective.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Interesting\" describes the film, not a person's feeling.",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-008": {
+  "1": {
+   "en": "\"Population\" is a singular noun and the subject.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Far\" makes a comparative stronger.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Larger\" is a comparative before \"than\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-009": {
+  "1": {
+   "en": "\"Patient\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Than\" is right after a comparative.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Did\" replaces \"felt\", so we do not repeat it.",
+   "th": null,
+   "my": null
+  }
+ },
+ "COMPARISON-010": {
+  "1": {
+   "en": "\"Second\" is an adjective before \"experiment\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Twice as ... as\" needs the second \"as\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-001": {
+  "2": {
+   "en": "\"Will\" is right in the result part.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Will be held\" is passive: people hold the event.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Indoors\" is an adverb of place.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-002": {
+  "1": {
+   "en": "\"More\" goes with the uncountable noun \"time\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"would\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Play the piano\" is right with musical instruments.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-003": {
+  "1": {
+   "en": "\"Earlier\" is a comparative adverb describing \"left\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Missed\" is the past participle after \"have\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Beginning\" is a noun after \"the\" and before \"of\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-004": {
+  "2": {
+   "en": "\"Properly\" is an adverb describing \"advertised\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Would have been\" shows an unreal past result.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Higher\" is a comparative adjective after \"been\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-005": {
+  "1": {
+   "en": "\"Water\" is uncountable, so \"is\" is right.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Is heated\" is passive: someone heats the water.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The present simple with -s is right for a fact.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-006": {
+  "2": {
+   "en": "After \"would\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Offer\" is a noun after \"the\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Hesitation\" is a noun after \"without\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-007": {
+  "1": {
+   "en": "\"Will\" is right in the result part.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"if\", use the present simple.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Regularly\" is an adverb describing \"water\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-008": {
+  "1": {
+   "en": "\"Had the driver seen\" means \"if the driver had seen\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Seen\" is the past participle after \"had\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"In time\" means early enough.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-009": {
+  "2": {
+   "en": "\"Enough\" goes before a noun: enough money.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"enough money to\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Around the world\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CONDITIONAL-010": {
+  "1": {
+   "en": "\"Had listened\" is right for an unreal past condition.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Could have\" shows an unreal past possibility.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Been\" is needed for the passive after \"could have\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-001": {
+  "2": {
+   "en": "\"Steadily\" is an adverb describing how the price changed.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"The beginning\" is a noun phrase, followed by \"of\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Last year\" is a past starting point after \"since\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-002": {
+  "1": {
+   "en": "\"Made\" + person + base verb means \"forced\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"In\" is the right preposition with \"the lobby\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Rooms\" is plural, so \"were\" is right.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-003": {
+  "1": {
+   "en": "\"Employees\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Their concerns\" is the object of the verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"In private\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-004": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Quieter\" is a comparative adjective before \"students\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Encourage someone to do\" is the right pattern.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-005": {
+  "1": {
+   "en": "\"Several\" goes with the plural noun \"trees\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Across\" means from one side to the other.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Leading\" is a participle: the road that leads.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-006": {
+  "1": {
+   "en": "\"Soup\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Surprisingly\" is an adverb describing an adjective.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"It\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-007": {
+  "1": {
+   "en": "\"Damaged\" is a past participle used as an adjective.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Have something replaced\" means someone else replaces it.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Front\" is an adjective before \"door\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-008": {
+  "1": {
+   "en": "\"That\" refers to the documents.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Yesterday morning\" goes with the past verb \"were\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Mysteriously\" is an adverb describing the main verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-009": {
+  "1": {
+   "en": "\"Company\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Lay\" means \"put down\" and has an object: cables.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Under\" is the right preposition with \"the street\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "VERB_TYPE-010": {
+  "1": {
+   "en": "\"Scholarship\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Low-income\" is an adjective before \"families\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Enable someone to do\" is the right pattern.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-001": {
+  "2": {
+   "en": "\"How long\" asks about a length of time.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Would\" matches the past verb \"asked\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "After \"would\", use the base verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-002": {
+  "2": {
+   "en": "\"Has experienced\" needs the past participle.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Such a\" + adjective + noun is the right order.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Dry\" is an adjective before \"weather\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-003": {
+  "2": {
+   "en": "\"For children\" says who the water is warm enough for.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Enough for someone to do\" is the right pattern.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"In\" is right after \"swim\": they swim in the water.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-004": {
+  "1": {
+   "en": "\"Still\" goes before \"do not\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Exactly\" is an adverb before the question word.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"So quickly\" is an adverb phrase describing \"recover\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-005": {
+  "1": {
+   "en": "\"Recently\" goes before the main verb.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"New\" is an adjective before the noun \"gallery\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Hundreds of\" is right without a number before it.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-006": {
+  "1": {
+   "en": "The past perfect passive shows what happened first.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"only after ...\", the helping verb goes before the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"did\", use the base verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-007": {
+  "1": {
+   "en": "\"Hardly ... when\" is a fixed pair.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Begun\" is the past participle after \"had\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Went off\" means the alarm started to ring.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-008": {
+  "1": {
+   "en": "\"Far from\" is the right phrase for distance.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Early\" is an adjective before \"bus\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"To avoid\" shows the purpose.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-009": {
+  "1": {
+   "en": "\"Popular\" is an adjective after \"so\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"For\" goes with a length of time.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_ORDER-010": {
+  "1": {
+   "en": "\"The repairs\" comes before \"will\" in an indirect question.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"will\", use the base verb.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Pay for\" is the right verb and preposition.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-001": {
+  "1": {
+   "en": "\"Discovered\" means found something that already existed.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Name something after someone\" is the right pattern.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Her\" shows whose teacher it was.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-002": {
+  "2": {
+   "en": "\"Return\" goes with \"to\" before a place.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Their\" refers to the speakers.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"By taxi\" shows how they travelled.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-003": {
+  "1": {
+   "en": "An -ing form can be the subject of a sentence.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Of\" joins \"health\" and \"children\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Young\" is an adjective before \"children\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-004": {
+  "1": {
+   "en": "\"Regulations\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"All\" goes with the plural noun \"drivers\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Regardless of\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-005": {
+  "2": {
+   "en": "\"At\" is right with \"the university\" as a workplace.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Dr. Somsak\" is one person, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Articles\" is a plural noun and the object.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-006": {
+  "1": {
+   "en": "\"Allow someone to do\" is the right pattern.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Five\" is the number after \"up to\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"At a time\" means on one occasion.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-007": {
+  "2": {
+   "en": "\"Serious\" is an adjective before \"mistake\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Complaints\" is a plural noun and the object.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-008": {
+  "1": {
+   "en": "\"Is known for\" is a correct passive phrase.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Its\" refers to Thailand.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"To enjoy\" shows the purpose.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-009": {
+  "1": {
+   "en": "\"Is open\" uses the adjective \"open\" correctly.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Every day of the week\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"It\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  }
+ },
+ "WORD_CHOICE-010": {
+  "1": {
+   "en": "\"Experts\" is plural, so the verb has no -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Could\" shows that something is possible.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Soon\" goes between the modal and the main verb.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-001": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Anna\" is the subject after \"that\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Every morning\" shows how often.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-002": {
+  "1": {
+   "en": "\"University\" is singular, so the verb needs -s.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Letters\" is plural after \"two\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Letters of recommendation\" is a fixed phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-003": {
+  "2": {
+   "en": "\"In\" is right with \"a cool place\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Away from\" means not near.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Direct\" is an adjective before \"sunlight\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-004": {
+  "1": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Move to\" is the right verb and preposition.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Larger\" is a comparative adjective before \"room\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-005": {
+  "1": {
+   "en": "\"During\" is followed by a noun: the interview.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Shorter\" is a comparative adjective before \"sentences\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-006": {
+  "1": {
+   "en": "\"New\" is an adjective before \"rules\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "After \"demand that\", the base verb \"rest\" is right.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"At least\" means not less than.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-007": {
+  "1": {
+   "en": "\"Politely\" is an adverb describing \"asks\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"That\" introduces what the museum asks.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "After \"asks that\", the base verb \"stay\" is right.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-008": {
+  "1": {
+   "en": "\"Because of\" is followed by a noun.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Traveling\" is a participle: passengers who travel.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-009": {
+  "2": {
+   "en": "\"Written\" is a past participle: a summary that is written.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Plain\" is an adjective meaning simple and clear.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Readers\" is a plural noun after \"for\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "SUBJUNCTIVE-010": {
+  "1": {
+   "en": "\"Several\" goes with the plural noun \"parents\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Have asked\" is the present perfect.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Meals\" is a plural noun after \"healthier\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-001": {
+  "2": {
+   "en": "\"Suddenly\" is an adverb describing \"ran out\".",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Ran out\" is the past form of \"run out\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Run out of\" is the right phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-002": {
+  "1": {
+   "en": "\"Having finished\" shows that the experiment ended first.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Before\" shows which action happened first.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-003": {
+  "1": {
+   "en": "\"Built\" is a past participle: people built the station.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Admire for\" introduces the reason.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Beautiful\" is an adjective before \"glass roof\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-004": {
+  "1": {
+   "en": "\"Your\" shows whose writing it is.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Writing\" is a noun after \"your\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Every day\" as two words shows how often.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-005": {
+  "1": {
+   "en": "\"Although\" can be followed by an adjective: although tired.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"After\" is a preposition before \"the long flight\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"That afternoon\" is right for a time in a past story.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-006": {
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Indoors\" is an adverb of place.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Played\" matches \"stayed\" because both are past.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-007": {
+  "1": {
+   "en": "\"Smaller\" is a comparative after \"looked\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Than\" is right after a comparative.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Had expected\" shows the earlier idea.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-008": {
+  "1": {
+   "en": "\"Old\" is an adjective before \"photographs\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Were found\" is passive: someone found them.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"In a box\" is right for a place inside something.",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-009": {
+  "1": {
+   "en": "\"Tall\" is an adjective before \"towers\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Could be seen\" is passive with a modal.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Clearly\" is an adverb describing \"seen\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "MODIFIER-010": {
+  "2": {
+   "en": "The past simple is right for a finished action.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Another\" goes with a singular noun.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Because of\" is followed by a noun: her father's job.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q01": {
+  "1": {
+   "en": "A modal is never followed by a verb with -s.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Spent\" is a past form, not a base verb.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Spending\" cannot follow a modal directly.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q02": {
+  "2": {
+   "en": "\"For this matter\" is not a phrase that shows a reason.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"As a result\" is a phrase, but \"for this result\" is not.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "We do not say \"for this effect\" to give a reason.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q03": {
+  "1": {
+   "en": "\"A deal of\" is not used. \"A great deal of\" needs an uncountable noun.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Amount\" goes with uncountable nouns, but \"towns\" is countable.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"A growing many of\" is not possible in English.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q04": {
+  "2": {
+   "en": "\"Which\" would need a missing subject or object, but this clause is complete.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"What\" cannot refer back to a noun such as \"places\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Who\" refers to people, not places.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q05": {
+  "2": {
+   "en": "\"It\" would make two sentences joined only by a comma.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"That\" cannot be used after a comma to add information.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"What\" cannot refer back to a noun such as \"fee\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q06": {
+  "1": {
+   "en": "\"In a time\" is not the phrase for one occasion.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"By a time\" is not a correct phrase.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"On a time\" is not a correct phrase.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q07": {
+  "1": {
+   "en": "\"Are showing\" would mean that the members teach others.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Are show\" has no correct verb form.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Showed\" is the past form, not the past participle needed here.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q08": {
+  "1": {
+   "en": "\"It\" is singular, but \"machines\" is plural.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"They\" is a subject pronoun, but an object is needed.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Their\" must be followed by a noun.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q09": {
+  "1": {
+   "en": "The sentence adds a benefit. It does not show a difference.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The sentence is a new point, not an example of the last one.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Otherwise\" means \"if not\", which does not fit.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q10": {
+  "1": {
+   "en": "\"Stay ask\" is not possible: the second verb needs \"to\".",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The verb cannot have -s after \"stay\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Stay asked\" does not show a purpose.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q11": {
+  "1": {
+   "en": "The difficulties are not a result of the benefits.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"As a result\" also shows a result, but this is a contrast.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Similarly\" introduces a similar idea, but this idea is opposite.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q12": {
+  "1": {
+   "en": "\"Damaging\" would mean that the tools harm something.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Damage\" is a noun or base verb and does not match \"late\".",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Damages\" does not describe the condition of the tools.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q13": {
+  "1": {
+   "en": "\"Depend of\" is not correct in English.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Depend from\" is not correct in English.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"Depend with\" is not correct in English.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q14": {
+  "1": {
+   "en": "Finding money would not be the reason for closing.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Although\" does not show the condition for closing.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "\"If\" gives the opposite meaning: money would not close them.",
+   "th": null,
+   "my": null
+  }
+ },
+ "CLOZE-01-Q15": {
+  "1": {
+   "en": "\"Hopefully\" is an adverb, but \"remain\" needs an adjective.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "\"Hope\" is a noun or verb and does not describe the organisers.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Hopes\" is a noun or verb and does not describe the organisers.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-01-Q01": {
+  "1": {
+   "en": "The email does not ask staff to do any repairs.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The first floor is a place to work, not the place of a meeting.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The move is short and stays in the same building.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-01-Q02": {
+  "1": {
+   "en": "The IT team will carry the computers, not the staff.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The email says not to pack computers.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The email says nothing about taking computers home.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-01-Q03": {
+  "2": {
+   "en": "The IT team only moves the computers.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Staff leave boxes by the desk, but those without names go to storage.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The boxes are kept. Nothing is thrown away.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-01-Q04": {
+  "2": {
+   "en": "Car parking is not affected.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "These staff only need to use the main entrance.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The email does not mention staff who are late with packing.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-01-Q05": {
+  "1": {
+   "en": "Staff are told not to use it, so they must usually use it.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "It will be locked during the repairs, not after them.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The email does not say where the entrance leads.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q01": {
+  "1": {
+   "en": "The passage does not say which food is healthier.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage does not say this. In fact, potatoes came from South America.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The passage mentions armies but does not say that potatoes caused wars.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q02": {
+  "2": {
+   "en": "The passage does not mention keeping them in holes.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Different varieties grew at different heights, but this did not preserve them.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Salt is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q03": {
+  "1": {
+   "en": "People avoided the plant, so they were not excited.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "They knew about the plant but did not trust it.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "There is nothing about wanting what others have.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q04": {
+  "1": {
+   "en": "Speed of growth is not given as a reason.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage does not talk about soldiers' taste.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Rulers encouraged planting, but guards are not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q05": {
+  "1": {
+   "en": "The disease moved between fields, not the crops.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Storage is not given as a cause.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The passage does not mention the weather in 1845.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q06": {
+  "1": {
+   "en": "The passage does not mention large companies.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The price of these varieties is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The cost of growing them is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q07": {
+  "2": {
+   "en": "Spanish ships took potatoes to Europe, but selling is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "They grew many varieties, not one.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "1845 is about Ireland, not the Andes.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-01-Q08": {
+  "1": {
+   "en": "The writer does not argue about eating potatoes.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Several places are mentioned, but two countries are not compared.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The passage tells a history. It does not solve a list of problems.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q01": {
+  "1": {
+   "en": "Cats are not compared with other pets.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The start of life with humans is not discussed.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Injured cats are one detail, not the main topic.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q02": {
+  "2": {
+   "en": "Air passing through the throat makes the sound.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage calls it low and steady, not louder.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "People hear it easily, so this is not true.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q03": {
+  "1": {
+   "en": "The team did not claim this. They said muscles may shape the sound.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The cats had been ill, but the study was not about sick cats purring.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Warm, damp air was used in the test. It was not about weather.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q04": {
+  "2": {
+   "en": "The researchers did the test, but the sound came from something else.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The sentence says that no brain signals were involved.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Illnesses are how the cats died and cannot make sounds.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q05": {
+  "1": {
+   "en": "Vocal folds are explained in paragraph 2, not here.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Music for cats is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The person hums to feel calm, not to copy a cat.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q06": {
+  "1": {
+   "en": "These purrs contained a higher sound, not a lower one.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Listeners found them less pleasant.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Even people without cats heard the difference.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q07": {
+  "1": {
+   "en": "The word describes a feeling, not training.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Hungry cats purr differently, but that is not this word's meaning.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Noisy\" describes a sound, not a pet's feeling.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-02-Q08": {
+  "1": {
+   "en": "The writer says that scientists still do not agree.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage does not say that cats purr only near people.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The writer gives no advice about responding.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q01": {
+  "1": {
+   "en": "The writer does not say what anyone should be paid.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The writer is careful and does not want this for every company.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Many companies reported good results, so \"always\" is wrong.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q02": {
+  "2": {
+   "en": "The writer has clear opinions and is interested in the topic.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The writer uses a calm and polite tone.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The writer is \"not ready to celebrate yet\".",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q03": {
+  "1": {
+   "en": "The writer does not say that workers lied.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The managers wanted the trials to succeed.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The length of the trials is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q04": {
+  "2": {
+   "en": "Machines are not mentioned in this paragraph.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The word is about time, not payment.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The word is about time, not about sharing work.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q05": {
+  "2": {
+   "en": "Workers who arrive late are not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The cost of travel is not discussed.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The writer gives no advice about transport.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q06": {
+  "1": {
+   "en": "The passage says that nurses cannot care for patients more quickly.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The passage does not suggest having fewer patients.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Shorter meetings help offices, not hospitals.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q07": {
+  "2": {
+   "en": "More trials are not something the writer fears.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "This is not mentioned as a problem.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The two jobs are only examples of different work.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-03-Q08": {
+  "1": {
+   "en": "A free Friday is an answer for some people, not the people themselves.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The question is about each kind of worker, not other questions.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Companies are discussed earlier, not in this sentence.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q01": {
+  "1": {
+   "en": "The passage does not say that deserts are growing.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Bridges are mentioned only as something that can be damaged.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Making glass is one detail in the first paragraph.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q02": {
+  "2": {
+   "en": "Distance from cities is not given as the reason.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Salt is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Colour is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q03": {
+  "1": {
+   "en": "The sentence is about types of grain, not deserts.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Builders choose the grains. They do not hold together in concrete.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "These places appear in the next sentence.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q04": {
+  "2": {
+   "en": "Drinking water is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Beaches protect villages less, but the storms do not change.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Salt in river water is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q05": {
+  "1": {
+   "en": "The passage does not say what city people think of beaches.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage does not mention any disagreement.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The passage does not mention newspapers.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q06": {
+  "1": {
+   "en": "Moving to cities is not discussed.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The passage says that digging gives work, not that it is safe.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The writer does not give families this advice.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q07": {
+  "1": {
+   "en": "The answers may work, but the writer does not call them a surprise.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Cost is not the meaning of this word.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "These are new ideas, not old customs.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-04-Q08": {
+  "1": {
+   "en": "The writer does not suggest building in deserts.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Digging river beds is part of the problem.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Plastic is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q01": {
+  "1": {
+   "en": "Coffee is only a detail in the first paragraph.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The writer supports self-testing and does not ask for fewer tests.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He studied how fast people forget, not people who never forget.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q02": {
+  "1": {
+   "en": "Being tired is not part of what he found.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "He used lists of syllables but did not compare them with stories.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "It becomes slower, not faster.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q03": {
+  "1": {
+   "en": "That is a grammar meaning, which does not fit here.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "That is a school meaning, but here the word is about a person.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The word does not mean \"reason\" here.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q04": {
+  "2": {
+   "en": "Writing notes is not the reason given.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "A little forgetting helps, but the brain works. It does not rest.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The meaning of the word does not change.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q05": {
+  "1": {
+   "en": "This is not mentioned in the passage.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The passage talks about a false feeling, not about being tired.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Printed mistakes are not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q06": {
+  "2": {
+   "en": "The price of paper is not the point.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The paper shows memory, not opinions.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Changing answers after a test is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q07": {
+  "1": {
+   "en": "Students are not what teachers finish. The word means a thing that is studied.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "A teacher returns to old topics, so the teacher is the subject.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Mistakes are in the sentence before and are not finished.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LONG-05-Q08": {
+  "1": {
+   "en": "The writer wants students to return to old topics.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "One long session is what the writer advises against.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Rereading feels comfortable but is less effective than testing yourself.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-02-Q01": {
+  "2": {
+   "en": "Volunteers are not paid.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The notice says that you do not need to be an expert.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Volunteers must help for at least four months.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-02-Q02": {
+  "1": {
+   "en": "The notice does not say where the boats come from.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The language of the training is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The language of the website is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-02-Q03": {
+  "1": {
+   "en": "A travel allowance is offered.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "A discount in the museum shop is offered.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Free entry to all exhibitions is offered.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-02-Q04": {
+  "1": {
+   "en": "The word is about giving time, not getting money.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "This is almost the opposite meaning.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The guides do something for four months. They do not wait.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-02-Q05": {
+  "1": {
+   "en": "Visiting is not part of applying.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Training comes later, in June.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The interview comes after the form.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-03-Q01": {
+  "1": {
+   "en": "Cost is one detail, not the whole topic.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Hot roofs are discussed, but not why cities are getting hotter.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The passage gives no painting instructions.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-03-Q02": {
+  "1": {
+   "en": "\"Afternoon\" is a time and cannot be reflected.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The roof does the reflecting, so it is not the thing reflected.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Air is only compared with the roof's temperature.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-03-Q03": {
+  "1": {
+   "en": "People in the street are not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Lower floors notice little difference in tall buildings.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Other buildings are not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-03-Q04": {
+  "1": {
+   "en": "A clean roof works better, not worse.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "A hot place is where a white roof helps most.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The rooms are directly below the roof, so they benefit.",
+   "th": null,
+   "my": null
+  }
+ },
+ "SHORT-03-Q05": {
+  "1": {
+   "en": "Lower floors are mentioned, but nobody is told to ask them.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The passage says white paint is cheaper than new cooling systems.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Dust makes the roof work less well.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-01-Q01": {
+  "1": {
+   "en": "He says where the stop is, not that it moved.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He says nothing about whether the shop is open.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The stop is across the park. He does not suggest waiting.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-02-Q01": {
+  "1": {
+   "en": "She does not mention repairs.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "There is already another printer, so buying one is not her idea.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The desk only shows where the printer is.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-03-Q01": {
+  "1": {
+   "en": "He offers to help, so he will not leave.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He does not say anything about taking things out.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "They will carry this box together.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-04-Q01": {
+  "1": {
+   "en": "She talks about last night, so she has been to a concert.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "She was glad that it ended.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She talks about her feeling at the end, not when she arrived.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-05-Q01": {
+  "1": {
+   "en": "Tuesday is the day of the class, not the first step.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "A fee is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She needs a form, not a letter.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-06-Q01": {
+  "2": {
+   "en": "The old phone fell in the sink. It was not lost.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "She does not give an opinion about the new phone.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She did not wait for the sale, so a lower price is unlikely.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-07-Q01": {
+  "1": {
+   "en": "He says \"don't worry\", so he can pay.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "He does not offer to go to the office.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The wallet is still at the office.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-08-Q01": {
+  "1": {
+   "en": "She does not tell him to wait.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "She says the professor is in meetings, not that he can join.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She does not mention another professor.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-09-Q01": {
+  "2": {
+   "en": "He asks about the weather, not the path.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Saturday has not come yet, so the hike is still a plan.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "His question does not invite her.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-10-Q01": {
+  "1": {
+   "en": "The report did not go to the wrong person.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The manager asked for more figures, but she does not say she never saw them.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "\"Last year\" describes the figures, not when she finished.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-11-Q01": {
+  "2": {
+   "en": "He talks about meals, not about waking up.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "An empty stomach may make her feel sick.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "Feeling sick is what she should avoid, not the time to take it.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-12-Q01": {
+  "2": {
+   "en": "She agrees only about the first half.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "She does not talk about how long it was.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She liked the first half and does not say it was long.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-13-Q01": {
+  "1": {
+   "en": "A hotel is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He gives a way to get in today, so she need not wait.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "A spare key means nobody has to break the lock.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-14-Q01": {
+  "1": {
+   "en": "She does not say that his age is wrong.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "She talks about success, not danger.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "A party is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-SHORT-15-Q01": {
+  "2": {
+   "en": "The woman says that it is close to work.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Furniture is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The woman says it is lovely, and he does not disagree.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-01-Q01": {
+  "1": {
+   "en": "He does not ask the way.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "His flight landed an hour ago.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He gives the woman his receipt.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-01-Q02": {
+  "1": {
+   "en": "He has a hotel, because she offers to deliver there.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The price is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The distance to the hotel is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-01-Q03": {
+  "1": {
+   "en": "The new plan lets him arrive on time, so he need not change it.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "He is staying for his interview. Only the suitcase is coming by plane.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "His own suit will arrive at nine.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-02-Q01": {
+  "1": {
+   "en": "She does not say that information was missing.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Rivers are part of geography.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She does not say that someone else chose it.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-02-Q02": {
+  "1": {
+   "en": "The sellers are in the man's project, not at the canal.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "The condition of the water is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The age of the boats is not mentioned.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-02-Q03": {
+  "1": {
+   "en": "Friday is for approving topics, not for finishing.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Her grandmother already has old photographs.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "The interviews are for his own project.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-03-Q01": {
+  "1": {
+   "en": "He does not promise to dig, even at the end.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He says it would be a lovely place, so he sees good points too.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "He does not sound angry, and he can see both sides.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-03-Q02": {
+  "1": {
+   "en": "He talks about his hot desk later, for another reason.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "He does not ask her to do anything.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "His team's plant is nearly dead, so it is not a good example.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-LONG-03-Q03": {
+  "2": {
+   "en": "Meeting other teams is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He mentions lunch, but not growing vegetables.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "He does not say that he wants time away from his desk.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-01-Q01": {
+  "2": {
+   "en": "The path is only two kilometres, and hills are not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Owls may be near the lake, but a rest is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The guide does not say that she walks slowly.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-01-Q02": {
+  "1": {
+   "en": "The phone signal is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "She says that the reason is not the noise.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "The rain fell in the morning and is not the reason.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-01-Q03": {
+  "2": {
+   "en": "She cannot promise anything.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Last week's group heard them.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "She does not connect owls with the weather.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-02-Q01": {
+  "1": {
+   "en": "Children are mentioned, but not how much sleep they need.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Extra oxygen was only one test in the talk.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "He makes a joke about the lecture but gives no advice.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-02-Q02": {
+  "1": {
+   "en": "Falling asleep is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "Temperature belongs to a different idea in the talk.",
+   "th": null,
+   "my": null
+  },
+  "4": {
+   "en": "They continued to yawn as often as before.",
+   "th": null,
+   "my": null
+  }
+ },
+ "LISTEN-TALK-02-Q03": {
+  "1": {
+   "en": "Understanding feelings gets better later, at about four or five.",
+   "th": null,
+   "my": null
+  },
+  "2": {
+   "en": "Being tired is not mentioned.",
+   "th": null,
+   "my": null
+  },
+  "3": {
+   "en": "He talks about catching yawns, not how often children yawn.",
+   "th": null,
+   "my": null
+  }
+ }
+}

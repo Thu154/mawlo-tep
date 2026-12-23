@@ -21,6 +21,22 @@ lessons.forEach((lesson, i) => {
     if (!rule.wrong || !rule.right || rule.wrong === rule.right) fail(`rule ${n + 1} needs a wrong and a right example`);
     if (used.has(plain(rule.wrong)) || used.has(plain(rule.right))) fail(`rule ${n + 1} gives away a practice question`);
   });
+  // The longer teaching part: explanation, tables and exercises with a reason for all four choices.
+  lesson.detail?.sections.forEach((section, n) => {
+    texts[`section ${n + 1} title`] = section.title;
+    texts[`section ${n + 1} text`] = section.text;
+    section.rows?.forEach((row, r) => {
+      texts[`section ${n + 1} row ${r + 1}`] = row.use;
+      if (!row.form || !/\*\*.+?\*\*/.test(row.example)) fail(`section ${n + 1} row ${r + 1} needs a form and an example`);
+    });
+  });
+  lesson.detail?.exercises.forEach((exercise, n) => {
+    const marked = [...exercise.prompt.matchAll(/\[(.+?)\]/g)].map((m) => m[1]);
+    if (marked.length !== 4 || exercise.notes.length !== 4) fail(`exercise ${n + 1} needs 4 marked parts and 4 reasons`);
+    if (!marked[exercise.correct_position - 1] || marked[exercise.correct_position - 1] === exercise.correction) fail(`exercise ${n + 1} has a wrong answer key`);
+    if (used.has(plain(exercise.prompt))) fail(`exercise ${n + 1} is also a practice question`);
+    exercise.notes.forEach((note, i) => { texts[`exercise ${n + 1} reason ${i + 1}`] = note; });
+  });
   if (lesson.rules.length < 3) fail("needs at least 3 rules");
   for (const [name, text] of Object.entries(texts)) {
     for (const locale of ["en", "th", "my"]) if (!text[locale]?.trim()) fail(`${name} is missing ${locale}`);

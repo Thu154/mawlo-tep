@@ -1,5 +1,8 @@
 // Marks a code copied from the preview. Run: node content/mark.mjs WORD_FORM 1234-12341
+import { readFileSync } from "node:fs";
 import { getSets } from "./sets.mjs";
+
+const notes = JSON.parse(readFileSync(new URL("./choice-notes.json", import.meta.url), "utf8"));
 
 const [id, answers = ""] = process.argv.slice(2);
 const set = getSets().find((s) => s.id === id);
@@ -11,9 +14,14 @@ if (!set || answers.length !== questions.length || /[^1-4-]/.test(answers)) {
 const right = questions.filter((q, i) => Number(answers[i]) === q.correct_position).length;
 const skipped = [...answers].filter((a) => a === "-").length;
 console.log(`${id}: ${right} right, ${questions.length - right - skipped} wrong, ${skipped} skipped, of ${questions.length}`);
+// Like a textbook answer key: the reason for every choice, right or wrong.
 questions.forEach((q, i) => {
-  if (answers[i] === "-") console.log(`${i + 1}. ${q.id}: skipped`);
-  else if (Number(answers[i]) !== q.correct_position) {
-    console.log(`${i + 1}. ${q.id}: chose "${q.choices[answers[i] - 1].text}", answer "${q.correction ?? q.choices[q.correct_position - 1].text}". ${q.explanation.en}`);
+  if (answers[i] === "-") return console.log(`\n${i + 1}. ${q.id}: skipped, so the answer stays hidden`);
+  if (Number(answers[i]) === q.correct_position) return;
+  console.log(`\n${i + 1}. ${q.id}: ${q.prompt}\n   You chose ${answers[i]}.`);
+  for (const { position, text } of q.choices) {
+    const answer = position === q.correct_position;
+    const fix = answer && q.correction !== undefined ? ` -> ${q.correction || "(remove it)"}` : "";
+    console.log(`   ${answer ? "ANSWER" : "      "} ${position} ${text}${fix}: ${answer ? q.explanation.en : notes[q.id][position].en}`);
   }
 });

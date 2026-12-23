@@ -6,6 +6,7 @@ import lessons from "../../content/lessons.json";
 import { card } from "../../src/components/ui";
 import { dueMistakes } from "@/lib/progress";
 import { bangkokToday, useSaved } from "./fake/progress";
+import { Daily } from "./daily";
 import { go, set as setStore, useStore, type Locale } from "./fake/store";
 
 const PATTERNS = lessons.map((l) => l.pattern);
@@ -13,19 +14,19 @@ const KEY = "mawlo-plan";
 
 const WORDS = {
   en: {
-    title: "Your plan", left: (n: number) => (n === 1 ? "Your exam is tomorrow" : `${n} days until your exam`), today: "Today", coming: "Next days", example: "Using 9 January as an example. Set your own exam date in Settings.",
+    title: "Your plan", recap: "See my weekly recap", left: (n: number) => (n === 1 ? "Your exam is tomorrow" : `${n} days until your exam`), today: "Today", coming: "Next days", example: "Using 9 January as an example. Set your own exam date in Settings.",
     say: { max: "One small step today. I'll sit with you.", milo: "Today's list! Let's tick everything! Tick tick tick!" }, done: { max: "All done. Good work. Now rest with me.", milo: "ALL DONE! You're amazing! Playtime!" },
     lesson: "Lesson", open: "Read", practise: "Practise", start: "Start", about: (n: number) => `about ${n} min`, mistakes: "Look at your mistakes again", tips: "Read the tip in every lesson", rest: "Prepare your ID and sleep early", exam: "Exam day! Good luck. Max and Milo believe in you.", past: "Your exam date has passed. Set a new one in Settings.",
     saved: "Your ticks are saved only on this device.", move: "If you miss a lesson, the plan moves it to the next days.", finished: (n: number) => `${n} of 18 lessons done`,
   },
   th: {
-    title: "แผนของคุณ", left: (n: number) => (n === 1 ? "พรุ่งนี้สอบแล้ว" : `อีก ${n} วันจะถึงวันสอบ`), today: "วันนี้", coming: "วันถัดไป", example: "ใช้วันที่ 9 มกราคมเป็นตัวอย่าง ตั้งวันสอบของคุณได้ในการตั้งค่า",
+    title: "แผนของคุณ", recap: "ดูสรุปประจำสัปดาห์", left: (n: number) => (n === 1 ? "พรุ่งนี้สอบแล้ว" : `อีก ${n} วันจะถึงวันสอบ`), today: "วันนี้", coming: "วันถัดไป", example: "ใช้วันที่ 9 มกราคมเป็นตัวอย่าง ตั้งวันสอบของคุณได้ในการตั้งค่า",
     say: { max: "วันนี้ก้าวเล็ก ๆ ก็พอ เดี๋ยวฉันนั่งเป็นเพื่อน", milo: "รายการวันนี้! มาติ๊กให้ครบกัน! ติ๊ก ติ๊ก ติ๊ก!" }, done: { max: "ครบแล้ว เก่งมาก มาพักกับฉันนะ", milo: "ครบแล้ว! เก่งที่สุด! ไปเล่นกัน!" },
     lesson: "บทที่", open: "อ่าน", practise: "ฝึก", start: "เริ่ม", about: (n: number) => `ประมาณ ${n} นาที`, mistakes: "ดูข้อที่ผิดอีกครั้ง", tips: "อ่านเคล็ดลับของทุกบท", rest: "เตรียมบัตรประชาชนและนอนเร็ว", exam: "วันสอบ! โชคดีนะ Max และ Milo เชื่อมั่นในตัวคุณ", past: "วันสอบผ่านไปแล้ว ตั้งวันใหม่ได้ในการตั้งค่า",
     saved: "เครื่องหมายถูกบันทึกไว้ในเครื่องนี้เท่านั้น", move: "ถ้าพลาดบทไหน แผนจะเลื่อนไปวันถัดไป", finished: (n: number) => `เรียนแล้ว ${n} จาก 18 บท`,
   },
   my: {
-    title: "သင့်ရဲ့ အစီအစဉ်", left: (n: number) => (n === 1 ? "မနက်ဖြန် စာမေးပွဲပါ" : `စာမေးပွဲအထိ ${n} ရက် လိုပါသေးတယ်`), today: "ဒီနေ့", coming: "နောက်ရက်များ", example: "ဇန်နဝါရီ 9 ရက်ကို ဥပမာအဖြစ် သုံးထားပါတယ်။ ဆက်တင်မှာ သင့်စာမေးပွဲရက်ကို ထည့်ပါ။",
+    title: "သင့်ရဲ့ အစီအစဉ်", recap: "အပတ်စဉ် ပြန်ကြည့်ချက် ကြည့်မယ်", left: (n: number) => (n === 1 ? "မနက်ဖြန် စာမေးပွဲပါ" : `စာမေးပွဲအထိ ${n} ရက် လိုပါသေးတယ်`), today: "ဒီနေ့", coming: "နောက်ရက်များ", example: "ဇန်နဝါရီ 9 ရက်ကို ဥပမာအဖြစ် သုံးထားပါတယ်။ ဆက်တင်မှာ သင့်စာမေးပွဲရက်ကို ထည့်ပါ။",
     say: { max: "ဒီနေ့ ခြေလှမ်းသေးသေးလေးပဲ လှမ်းရအောင်။ ဘေးမှာ ထိုင်နေမယ်။", milo: "ဒီနေ့စာရင်း! အကုန်အမှန်ခြစ်ရအောင်! ခြစ် ခြစ် ခြစ်!" }, done: { max: "အားလုံးပြီးပြီ။ တော်တယ်။ အခု အတူနားရအောင်။", milo: "အကုန်ပြီးပြီ! အရမ်းတော်တယ်! ကစားချိန်!" },
     lesson: "သင်ခန်းစာ", open: "ဖတ်မယ်", practise: "လေ့ကျင့်မယ်", start: "စမယ်", about: (n: number) => `${n} မိနစ်လောက်`, mistakes: "မှားခဲ့တာတွေ ပြန်ကြည့်ပါ", tips: "သင်ခန်းစာတိုင်းက အကြံပြုချက်ကို ဖတ်ပါ", rest: "မှတ်ပုံတင် ပြင်ဆင်ပြီး စောစောအိပ်ပါ", exam: "စာမေးပွဲနေ့! ကံကောင်းပါစေ။ Max နဲ့ Milo က သင့်ကို ယုံကြည်ပါတယ်။", past: "စာမေးပွဲရက် ကျော်သွားပါပြီ။ ဆက်တင်မှာ ရက်အသစ် ထည့်ပါ။",
     saved: "အမှန်ခြစ်တွေကို ဒီစက်ထဲမှာပဲ သိမ်းထားပါတယ်။", move: "သင်ခန်းစာတစ်ခု လွတ်သွားရင် နောက်ရက်တွေကို ရွှေ့ပေးပါမယ်။", finished: (n: number) => `သင်ခန်းစာ 18 ခုမှာ ${n} ခု ပြီးပါပြီ`,
@@ -120,6 +121,8 @@ export function Plan() {
             </ul>
             <p className="mt-2 text-sm text-soft">{words.finished(PATTERNS.filter(doneDay).length)}. {words.saved}</p>
           </section>
+          <button type="button" className={`${small} mt-4 bg-white`} onClick={() => go("/recap")}>{words.recap}</button>
+          <Daily />
           {rest.length > 0 && (
             <section className="mt-6">
               <h2 className="font-cute text-2xl font-semibold">{words.coming}</h2>

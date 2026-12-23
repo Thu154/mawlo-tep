@@ -47,6 +47,8 @@
 | 2026-12-23 | The 100 academic words are our own choice with our own examples. Thai and Burmese meanings are not checked by a person yet | We have no official list |
 | 2026-12-23 | No leaderboard, chat or predicted CU-TEP score | Much work, little learning, and we have no official data for a prediction |
 | 2026-12-23 | The preview keeps progress in the browser only. The real website will keep it in the database | The preview has no server |
+| 2026-12-23 | 40 idiom cards, and "Today's three": one word, one idiom and one grammar tip, chosen from the date in Bangkok | Everyone sees the same three on one day, with no AI and nothing to store. The idioms are our own choice, and the translations are not checked by a person yet |
+| 2026-12-23 | The weekly recap runs Monday to Sunday, Bangkok time. A pattern needs 3 answers in the week to be called strongest or weakest | It matches the weekly chart, and one lucky answer should not decide it |
 
 ## To do before the site goes live (milestone 9)
 

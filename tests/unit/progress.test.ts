@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { applyMark, dueMistakes, EMPTY, fishEarned, levelOf, readResult, type Mark } from "../../src/lib/progress";
+import { applyMark, dueMistakes, EMPTY, fishEarned, levelOf, mondayOf, readResult, weekRecap, type Mark } from "../../src/lib/progress";
 
 const mark = (id: string, right: boolean, date: string): Mark => ({ id, right, date });
 
@@ -35,4 +35,17 @@ test("result codes", () => {
   expect(readResult("RESULT S +x- #ab1", ids)).toEqual({ stamp: "ab1", marks: [{ id: "A-001", right: true }, { id: "A-002", right: false }] });
   expect(readResult(" RESULT REVIEW LONG-05-Q07x SV_AGREE-004+ #ab2 ", ids)?.marks).toEqual([{ id: "LONG-05-Q07", right: false }, { id: "SV_AGREE-004", right: true }]);
   for (const bad of ["", "RESULT S +x #ab1", "RESULT S +x-", "RESULT T +x- #a", "RESULT S +xy #a", "RESULT REVIEW A-001 #a", "Mark S 123"]) expect(readResult(bad, ids)).toBeNull();
+});
+
+test("weekly recap", () => {
+  expect(["2026-12-21", "2026-12-23", "2026-12-27", "2026-12-28"].map(mondayOf)).toEqual(["2026-12-21", "2026-12-21", "2026-12-21", "2026-12-28"]);
+  const marks = [
+    mark("A-1", true, "2026-12-20"), // The Sunday before is another week.
+    ...[1, 2, 3].map((n) => mark(`A-${n}`, n === 1, "2026-12-21")), ...[1, 2, 3, 4].map((n) => mark(`B-${n}`, true, "2026-12-27")), mark("C-1", false, "2026-12-27"),
+  ];
+  expect(weekRecap(marks, "2026-12-21", ["A", "B", "C"])).toEqual({
+    answers: 8, percent: 63, fish: 13, perDay: [3, 0, 0, 0, 0, 0, 5], weakest: { pattern: "A", percent: 33 }, best: { pattern: "B", percent: 100 },
+  });
+  expect(weekRecap([], "2026-12-21", ["A"])).toEqual({ answers: 0, percent: null, fish: 0, perDay: [0, 0, 0, 0, 0, 0, 0], weakest: null, best: null });
+  expect(weekRecap(marks.slice(4, 8), "2026-12-21", ["B"])).toMatchObject({ weakest: null, best: { pattern: "B" } });
 });

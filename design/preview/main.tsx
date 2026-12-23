@@ -16,10 +16,12 @@ import { card, field, link } from "../../src/components/ui";
 import Image from "./fake/image";
 import { Link } from "./fake/navigation";
 import { LABELS as LESSON_LABELS, LessonExercises, LessonSections, type Detail } from "./lesson";
+import { Daily } from "./daily";
 import { Dashboard } from "./dashboard";
 import { Plan } from "./plan";
 import { Mistakes } from "./mistakes";
 import { Practice } from "./practice";
+import { Recap } from "./recap";
 import { Shop } from "./shop";
 import { Words } from "./words";
 import { useSaved } from "./fake/progress";
@@ -49,7 +51,7 @@ function PreviewBar() {
     <aside lang="en" className="bg-ink px-4 py-2 text-white">
       <p className="text-center text-sm">Preview: accounts are pretend and nothing is sent. Please don&apos;t type a real password.</p>
       <nav aria-label="Preview pages" className="flex justify-start gap-1 overflow-x-auto sm:flex-wrap sm:justify-center">
-        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/plan", "Daily plan"], ["/practise", "Practise"], ["/mistakes", "Mistakes"], ["/learn", "Lessons (draft)"], ["/words", "Words"], ["/dashboard", "Dashboard (sample)"], ["/shop", "Fish shop"]].map(([to, text]) => (
+        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/plan", "Daily plan"], ["/practise", "Practise"], ["/mistakes", "Mistakes"], ["/learn", "Lessons (draft)"], ["/words", "Words and idioms"], ["/recap", "Weekly recap"], ["/dashboard", "Dashboard (sample)"], ["/shop", "Fish shop"]].map(([to, text]) => (
           <button key={to} type="button" aria-current={path === to ? "page" : undefined} onClick={() => open(to)} className={item}>{text}</button>
         ))}
       </nav>
@@ -152,6 +154,7 @@ function Page() {
     case "/mistakes": return <PageShell loggedIn={!!profile}><Mistakes /></PageShell>;
     case "/words": return <PageShell loggedIn={!!profile}><Words /></PageShell>;
     case "/shop": return <PageShell loggedIn={!!profile}><Shop /></PageShell>;
+    case "/recap": return <PageShell loggedIn={!!profile}><Recap /></PageShell>;
     case "/plan": return <PageShell loggedIn={!!profile}><Plan /></PageShell>;
     case "/learn": return <PageShell loggedIn={!!profile}><Lessons /></PageShell>;
     case "/dashboard": return <PageShell width="wide" loggedIn={!!profile}><Dashboard practise={() => go("/practise")} /></PageShell>;
@@ -160,7 +163,7 @@ function Page() {
   }
   if (!profile) return <Visitor />;
   if (!profile.study_buddy) return <PageShell loggedIn><BuddyChooser /></PageShell>;
-  return <PageShell width="wide" loggedIn><StudentHome name={profile.display_name} buddy={profile.study_buddy} examDate={profile.exam_date} /></PageShell>;
+  return <PageShell width="wide" loggedIn><StudentHome name={profile.display_name} buddy={profile.study_buddy} examDate={profile.exam_date} /><Daily /></PageShell>;
 }
 const Visitor = () => <PageShell width="wide"><Intro /></PageShell>;
 

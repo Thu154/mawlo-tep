@@ -47,6 +47,8 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Every attempt saved
 - Added on 23 December 2026: mistake notebook (1, 3 and 7 days), timed mock tests, daily plan until the exam
 - Added on 23 December 2026: 100 academic word cards, read aloud, problem reports, lesson search and saved lessons, reasons in Thai and Burmese
+- Added on 23 December 2026: 40 idiom cards, and a daily word, idiom and grammar tip
+- Added on 23 December 2026: weekly recap, Monday to Sunday
 - Added on 23 December 2026: fish shop, paw prints, crown celebration
 - Student dashboard
 - Rule-based suggestions, grammar only

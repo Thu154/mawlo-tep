@@ -59,3 +59,25 @@ export function readResult(code: string, idsOf: (set: string) => string[] | unde
   if (!ids || body.length !== ids.length || /[^+x-]/.test(body)) return null;
   return { stamp, marks: ids.map((id, i) => ({ id, right: body[i] === "+" })).filter((_, i) => body[i] !== "-") };
 }
+
+/** The Monday of the week that a date is in. */
+export const mondayOf = (date: string) => addDays(date, -((new Date(date).getUTCDay() + 6) % 7));
+
+/** The numbers for one week, Monday to Sunday. A pattern needs 3 answers in the week to be called best or weakest. */
+export function weekRecap(marks: Mark[], monday: string, patterns: string[]) {
+  const end = addDays(monday, 7);
+  const week = marks.filter((mark) => mark.date >= monday && mark.date < end);
+  const share = (list: Mark[]) => (list.length ? Math.round((list.filter((mark) => mark.right).length / list.length) * 100) : null);
+  const ranked = patterns
+    .map((pattern) => ({ pattern, list: week.filter((mark) => mark.id.startsWith(`${pattern}-`)) }))
+    .filter(({ list }) => list.length >= 3)
+    .map(({ pattern, list }) => ({ pattern, percent: share(list)! }))
+    .sort((a, b) => a.percent - b.percent);
+  const weakest = ranked[0] && ranked[0].percent < 100 ? ranked[0] : null;
+  const best = ranked.at(-1);
+  return {
+    answers: week.length, percent: share(week), fish: fishEarned(week),
+    perDay: Array.from({ length: 7 }, (_, i) => week.filter((mark) => mark.date === addDays(monday, i)).length),
+    weakest, best: best && best.percent > (weakest?.percent ?? 0) ? best : null,
+  };
+}

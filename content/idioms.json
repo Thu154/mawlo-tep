@@ -1,0 +1,322 @@
+[
+ {
+  "word": "a piece of cake",
+  "type": "idiom",
+  "meaning": "something very easy",
+  "example": "The first question was a piece of cake.",
+  "th": "เรื่องง่ายมาก",
+  "my": "အလွန်လွယ်တဲ့အရာ"
+ },
+ {
+  "word": "once in a blue moon",
+  "type": "idiom",
+  "meaning": "very rarely",
+  "example": "He eats meat once in a blue moon.",
+  "th": "นาน ๆ ครั้ง",
+  "my": "တစ်ခါတလေမှသာ၊ ရှားရှားပါးပါး"
+ },
+ {
+  "word": "under the weather",
+  "type": "idiom",
+  "meaning": "feeling a little ill",
+  "example": "I'm staying home because I feel under the weather.",
+  "th": "รู้สึกไม่ค่อยสบาย",
+  "my": "နေမကောင်းချင်သလို ဖြစ်နေတာ"
+ },
+ {
+  "word": "break the ice",
+  "type": "idiom",
+  "meaning": "to help people feel relaxed when they first meet",
+  "example": "A funny story can break the ice at a meeting.",
+  "th": "ทำให้หายเกร็งเมื่อเจอกันครั้งแรก",
+  "my": "စတွေ့ချိန် အနေရခက်တာကို ပြေလျော့စေသည်"
+ },
+ {
+  "word": "hit the books",
+  "type": "idiom",
+  "meaning": "to study hard",
+  "example": "I need to hit the books this weekend.",
+  "th": "ตั้งใจอ่านหนังสือ",
+  "my": "စာကို ကြိုးစားကျက်သည်"
+ },
+ {
+  "word": "call it a day",
+  "type": "idiom",
+  "meaning": "to stop working for today",
+  "example": "It's late, so let's call it a day.",
+  "th": "พอแค่นี้สำหรับวันนี้",
+  "my": "ဒီနေ့အတွက် ဒီမှာပဲ နားကြသည်"
+ },
+ {
+  "word": "in the long run",
+  "type": "idiom",
+  "meaning": "after a long time, in the end",
+  "example": "Good shoes are cheaper in the long run.",
+  "th": "ในระยะยาว",
+  "my": "ရေရှည်မှာ"
+ },
+ {
+  "word": "on the same page",
+  "type": "idiom",
+  "meaning": "having the same understanding or plan",
+  "example": "Let's talk now so that we are all on the same page.",
+  "th": "เข้าใจตรงกัน",
+  "my": "နားလည်မှု တူညီနေတာ"
+ },
+ {
+  "word": "get cold feet",
+  "type": "idiom",
+  "meaning": "to become too nervous to do something you planned",
+  "example": "She got cold feet just before her speech.",
+  "th": "เกิดกลัวขึ้นมาในนาทีสุดท้าย",
+  "my": "လုပ်ခါနီးမှ ကြောက်သွားသည်"
+ },
+ {
+  "word": "cost an arm and a leg",
+  "type": "idiom",
+  "meaning": "to be very expensive",
+  "example": "The repairs cost an arm and a leg.",
+  "th": "แพงมาก",
+  "my": "ဈေးအရမ်းကြီးသည်"
+ },
+ {
+  "word": "keep an eye on",
+  "type": "idiom",
+  "meaning": "to watch something carefully",
+  "example": "Could you keep an eye on my bag?",
+  "th": "คอยดูให้",
+  "my": "မျက်စိဒေါက်ထောက် ကြည့်ထားသည်"
+ },
+ {
+  "word": "better late than never",
+  "type": "idiom",
+  "meaning": "it is good that it happened, even if late",
+  "example": "You finally replied! Better late than never.",
+  "th": "มาช้าดีกว่าไม่มา",
+  "my": "နောက်ကျတာက မဖြစ်တာထက် ကောင်းသည်"
+ },
+ {
+  "word": "make up your mind",
+  "type": "idiom",
+  "meaning": "to decide",
+  "example": "Please make up your mind before the shop closes.",
+  "th": "ตัดสินใจ",
+  "my": "ဆုံးဖြတ်ချက်ချသည်"
+ },
+ {
+  "word": "out of the blue",
+  "type": "idiom",
+  "meaning": "suddenly, when nobody expected it",
+  "example": "An old friend called me out of the blue.",
+  "th": "อย่างไม่คาดคิด",
+  "my": "ရုတ်တရက်၊ မမျှော်လင့်ဘဲ"
+ },
+ {
+  "word": "in hot water",
+  "type": "idiom",
+  "meaning": "in trouble",
+  "example": "He was in hot water for losing the keys.",
+  "th": "เดือดร้อน มีปัญหา",
+  "my": "ပြဿနာတက်နေတာ"
+ },
+ {
+  "word": "the last straw",
+  "type": "idiom",
+  "meaning": "the final problem that makes you stop accepting something",
+  "example": "The third delay was the last straw, so we left.",
+  "th": "ฟางเส้นสุดท้าย",
+  "my": "သည်းမခံနိုင်တော့တဲ့ နောက်ဆုံးအချက်"
+ },
+ {
+  "word": "learn by heart",
+  "type": "idiom",
+  "meaning": "to remember something exactly",
+  "example": "The children had to learn the poem by heart.",
+  "th": "ท่องจำจนขึ้นใจ",
+  "my": "အလွတ်ကျက်သည်"
+ },
+ {
+  "word": "take it easy",
+  "type": "idiom",
+  "meaning": "to relax and not work too hard",
+  "example": "The doctor told him to take it easy for a week.",
+  "th": "ทำตัวสบาย ๆ พักผ่อน",
+  "my": "အေးအေးဆေးဆေး နေသည်"
+ },
+ {
+  "word": "be up in the air",
+  "type": "idiom",
+  "meaning": "to be not decided yet",
+  "example": "Our travel plans are still up in the air.",
+  "th": "ยังไม่แน่นอน",
+  "my": "မသေချာသေးတာ"
+ },
+ {
+  "word": "pull someone's leg",
+  "type": "idiom",
+  "meaning": "to joke with someone by saying something untrue",
+  "example": "A pet tiger? You must be pulling my leg!",
+  "th": "พูดล้อเล่น อำเล่น",
+  "my": "နောက်ပြောင်သည်"
+ },
+ {
+  "word": "bite off more than you can chew",
+  "type": "idiom",
+  "meaning": "to try to do more than you are able to",
+  "example": "Taking six courses is biting off more than you can chew.",
+  "th": "ทำเกินกำลังตัวเอง",
+  "my": "ကိုယ်နိုင်တာထက် ပိုယူမိသည်"
+ },
+ {
+  "word": "two peas in a pod",
+  "type": "idiom",
+  "meaning": "two people who are very similar",
+  "example": "The twins are like two peas in a pod.",
+  "th": "เหมือนกันมาก",
+  "my": "တစ်ပုံစံတည်း တူသူနှစ်ယောက်"
+ },
+ {
+  "word": "let the cat out of the bag",
+  "type": "idiom",
+  "meaning": "to tell a secret by mistake",
+  "example": "Tom let the cat out of the bag about the party.",
+  "th": "เผลอบอกความลับ",
+  "my": "လျှို့ဝှက်ချက်ကို မတော်တဆ ဖွင့်ပြောမိသည်"
+ },
+ {
+  "word": "see eye to eye",
+  "type": "idiom",
+  "meaning": "to agree with someone",
+  "example": "My brother and I don't always see eye to eye.",
+  "th": "เห็นตรงกัน",
+  "my": "သဘောထား တူညီသည်"
+ },
+ {
+  "word": "burn the midnight oil",
+  "type": "idiom",
+  "meaning": "to work or study late at night",
+  "example": "She is burning the midnight oil before the exam.",
+  "th": "ทำงานหรืออ่านหนังสือจนดึก",
+  "my": "ညနက်သန်းခေါင်အထိ အလုပ်လုပ်၊ စာကျက်သည်"
+ },
+ {
+  "word": "a blessing in disguise",
+  "type": "idiom",
+  "meaning": "something that seems bad but turns out well",
+  "example": "Missing the bus was a blessing in disguise.",
+  "th": "เรื่องร้ายที่กลายเป็นดี",
+  "my": "အစက ဆိုးပေမဲ့ နောက်မှ ကောင်းသွားတာ"
+ },
+ {
+  "word": "cut corners",
+  "type": "idiom",
+  "meaning": "to do something badly to save time or money",
+  "example": "The builders cut corners, and now the roof leaks.",
+  "th": "ทำลวก ๆ เพื่อประหยัด",
+  "my": "အချိန် ဒါမှမဟုတ် ငွေသက်သာအောင် ဖြစ်သလိုလုပ်သည်"
+ },
+ {
+  "word": "get the hang of",
+  "type": "idiom",
+  "meaning": "to learn how to do something",
+  "example": "You will soon get the hang of the new system.",
+  "th": "เริ่มทำเป็น จับทางได้",
+  "my": "လုပ်တတ်လာသည်"
+ },
+ {
+  "word": "miss the boat",
+  "type": "idiom",
+  "meaning": "to be too late for a chance",
+  "example": "Apply today, or you may miss the boat.",
+  "th": "พลาดโอกาส",
+  "my": "အခွင့်အရေး လွတ်သွားသည်"
+ },
+ {
+  "word": "from scratch",
+  "type": "idiom",
+  "meaning": "from the very beginning",
+  "example": "He built the website from scratch.",
+  "th": "ตั้งแต่เริ่มต้น",
+  "my": "အစကနေ"
+ },
+ {
+  "word": "rain or shine",
+  "type": "idiom",
+  "meaning": "whatever happens",
+  "example": "She runs every morning, rain or shine.",
+  "th": "ไม่ว่าจะเกิดอะไรขึ้น",
+  "my": "ဘာပဲဖြစ်ဖြစ်"
+ },
+ {
+  "word": "ring a bell",
+  "type": "idiom",
+  "meaning": "to sound familiar",
+  "example": "The name rings a bell, but I can't place it.",
+  "th": "ฟังดูคุ้น ๆ",
+  "my": "ကြားဖူးသလို ရှိသည်"
+ },
+ {
+  "word": "sit on the fence",
+  "type": "idiom",
+  "meaning": "to not choose a side",
+  "example": "You can't sit on the fence; please vote.",
+  "th": "ไม่เลือกข้าง",
+  "my": "ဘယ်ဘက်မှ မရွေးဘဲ ကြားနေသည်"
+ },
+ {
+  "word": "think outside the box",
+  "type": "idiom",
+  "meaning": "to find new and unusual ideas",
+  "example": "Good designers think outside the box.",
+  "th": "คิดนอกกรอบ",
+  "my": "ဘောင်ကျော် စဉ်းစားသည်"
+ },
+ {
+  "word": "the tip of the iceberg",
+  "type": "idiom",
+  "meaning": "a small part of a much bigger problem",
+  "example": "These complaints are just the tip of the iceberg.",
+  "th": "แค่ส่วนเล็กของปัญหาใหญ่",
+  "my": "ပြဿနာကြီးရဲ့ အစိတ်အပိုင်းလေးမျှသာ"
+ },
+ {
+  "word": "time flies",
+  "type": "idiom",
+  "meaning": "time passes very quickly",
+  "example": "Time flies when you're having fun.",
+  "th": "เวลาผ่านไปเร็วมาก",
+  "my": "အချိန်ကုန်တာ မြန်လွန်းသည်"
+ },
+ {
+  "word": "turn over a new leaf",
+  "type": "idiom",
+  "meaning": "to start behaving in a better way",
+  "example": "He has turned over a new leaf and studies daily.",
+  "th": "เริ่มต้นใหม่ให้ดีกว่าเดิม",
+  "my": "အကျင့်သစ်နဲ့ အသစ်ပြန်စသည်"
+ },
+ {
+  "word": "walk on air",
+  "type": "idiom",
+  "meaning": "to feel extremely happy",
+  "example": "She was walking on air after she passed.",
+  "th": "ดีใจจนตัวลอย",
+  "my": "အရမ်းပျော်နေသည်"
+ },
+ {
+  "word": "practice makes perfect",
+  "type": "idiom",
+  "meaning": "you get better by doing something many times",
+  "example": "Keep writing every day, because practice makes perfect.",
+  "th": "ฝึกบ่อย ๆ ก็เก่งเอง",
+  "my": "လေ့ကျင့်ဖန်များရင် ကျွမ်းကျင်လာသည်"
+ },
+ {
+  "word": "keep your chin up",
+  "type": "idiom",
+  "meaning": "to stay cheerful in a difficult time",
+  "example": "Keep your chin up; the next test will go better.",
+  "th": "อย่าเพิ่งท้อ",
+  "my": "စိတ်ဓာတ်မကျဘဲ အားတင်းထားသည်"
+ }
+]

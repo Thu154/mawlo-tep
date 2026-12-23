@@ -7,7 +7,7 @@ type State = { path: string; locale: Locale; profile: Profile | null; mail: null
 // Page names used in the link. claude.ai keeps "settings" for itself.
 const NAMES: Record<string, string> = {
   "/": "home", "/login": "login", "/signup": "signup", "/forgot-password": "forgot", "/reset-password": "new-password",
-  "/choose-buddy": "choose-buddy", "/settings": "my-settings", "/learn": "learn", "/practise": "practise", "/plan": "plan", "/mistakes": "mistakes", "/words": "words", "/shop": "shop", "/dashboard": "dashboard",
+  "/choose-buddy": "choose-buddy", "/settings": "my-settings", "/learn": "learn", "/practise": "practise", "/plan": "plan", "/mistakes": "mistakes", "/words": "words", "/shop": "shop", "/recap": "recap", "/dashboard": "dashboard",
 };
 const fromHash = () => Object.keys(NAMES).find((path) => NAMES[path] === location.hash.slice(1)) ?? "/";
 

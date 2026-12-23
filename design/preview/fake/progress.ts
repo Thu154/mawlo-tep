@@ -2,8 +2,8 @@ import { useSyncExternalStore } from "react";
 import { EMPTY, type Progress } from "@/lib/progress";
 
 /** Things kept on this device only. The real website will keep them in the database. */
-type Saved = { "mawlo-progress": Progress; "mawlo-words": string[]; "mawlo-lessons": string[] };
-const START: Saved = { "mawlo-progress": EMPTY, "mawlo-words": [], "mawlo-lessons": [] };
+type Saved = { "mawlo-progress": Progress; "mawlo-words": string[]; "mawlo-lessons": string[]; "mawlo-word-days": Record<string, string> };
+const START: Saved = { "mawlo-progress": EMPTY, "mawlo-words": [], "mawlo-lessons": [], "mawlo-word-days": {} };
 
 const cache: Partial<Saved> = {};
 const listeners = new Set<() => void>();

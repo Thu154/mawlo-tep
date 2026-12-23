@@ -1,0 +1,802 @@
+[
+ {
+  "word": "abandon",
+  "type": "verb",
+  "meaning": "to leave something and not come back to it",
+  "example": "The villagers had to abandon their homes after the flood.",
+  "th": "ละทิ้ง",
+  "my": "စွန့်ပစ်သည်"
+ },
+ {
+  "word": "abundant",
+  "type": "adjective",
+  "meaning": "existing in large amounts",
+  "example": "Fish are abundant in this part of the river.",
+  "th": "อุดมสมบูรณ์",
+  "my": "ပေါများသော"
+ },
+ {
+  "word": "accurate",
+  "type": "adjective",
+  "meaning": "correct in every detail",
+  "example": "The map is old, but it is still accurate.",
+  "th": "แม่นยำ",
+  "my": "တိကျသော"
+ },
+ {
+  "word": "acquire",
+  "type": "verb",
+  "meaning": "to get or learn something",
+  "example": "Children acquire new words very quickly.",
+  "th": "ได้มา",
+  "my": "ရယူသည်"
+ },
+ {
+  "word": "adapt",
+  "type": "verb",
+  "meaning": "to change so that you fit a new situation",
+  "example": "Some plants adapt well to dry weather.",
+  "th": "ปรับตัว",
+  "my": "လိုက်လျောညီထွေ ပြောင်းလဲသည်"
+ },
+ {
+  "word": "adequate",
+  "type": "adjective",
+  "meaning": "enough for what is needed",
+  "example": "The room has adequate light for reading.",
+  "th": "เพียงพอ",
+  "my": "လုံလောက်သော"
+ },
+ {
+  "word": "affect",
+  "type": "verb",
+  "meaning": "to cause a change in someone or something",
+  "example": "Too little sleep can affect your memory.",
+  "th": "ส่งผลต่อ",
+  "my": "သက်ရောက်သည်"
+ },
+ {
+  "word": "alter",
+  "type": "verb",
+  "meaning": "to change something",
+  "example": "The tailor can alter the dress for you.",
+  "th": "เปลี่ยนแปลง",
+  "my": "ပြောင်းလဲသည်"
+ },
+ {
+  "word": "analyse",
+  "type": "verb",
+  "meaning": "to study something carefully, part by part",
+  "example": "The team will analyse the results next week.",
+  "th": "วิเคราะห์",
+  "my": "ခွဲခြမ်းစိတ်ဖြာသည်"
+ },
+ {
+  "word": "ancient",
+  "type": "adjective",
+  "meaning": "very old, from long ago",
+  "example": "We visited an ancient temple in the north.",
+  "th": "โบราณ",
+  "my": "ရှေးဟောင်း"
+ },
+ {
+  "word": "annual",
+  "type": "adjective",
+  "meaning": "happening once every year",
+  "example": "The school holds its annual fair in May.",
+  "th": "ประจำปี",
+  "my": "နှစ်စဉ်"
+ },
+ {
+  "word": "anticipate",
+  "type": "verb",
+  "meaning": "to expect that something will happen",
+  "example": "We anticipate heavy traffic before the holiday.",
+  "th": "คาดการณ์",
+  "my": "ကြိုတင်မျှော်လင့်သည်"
+ },
+ {
+  "word": "apparent",
+  "type": "adjective",
+  "meaning": "easy to see or understand",
+  "example": "It soon became apparent that she was lost.",
+  "th": "เห็นได้ชัด",
+  "my": "ထင်ရှားသော"
+ },
+ {
+  "word": "approach",
+  "type": "noun",
+  "meaning": "a way of doing something",
+  "example": "The teacher tried a new approach to grammar.",
+  "th": "แนวทาง",
+  "my": "ချဉ်းကပ်ပုံ"
+ },
+ {
+  "word": "appropriate",
+  "type": "adjective",
+  "meaning": "right for a situation",
+  "example": "Wear appropriate shoes for walking in the forest.",
+  "th": "เหมาะสม",
+  "my": "သင့်လျော်သော"
+ },
+ {
+  "word": "assess",
+  "type": "verb",
+  "meaning": "to judge how good or large something is",
+  "example": "The test helps us assess your reading.",
+  "th": "ประเมิน",
+  "my": "အကဲဖြတ်သည်"
+ },
+ {
+  "word": "assume",
+  "type": "verb",
+  "meaning": "to think something is true without proof",
+  "example": "Do not assume that everyone agrees.",
+  "th": "สันนิษฐาน",
+  "my": "ယူဆသည်"
+ },
+ {
+  "word": "attempt",
+  "type": "noun",
+  "meaning": "an act of trying to do something",
+  "example": "She passed the driving test on her second attempt.",
+  "th": "ความพยายาม",
+  "my": "ကြိုးပမ်းမှု"
+ },
+ {
+  "word": "available",
+  "type": "adjective",
+  "meaning": "that you can get or use",
+  "example": "The book is available in the library.",
+  "th": "มีให้ใช้",
+  "my": "ရရှိနိုင်သော"
+ },
+ {
+  "word": "avoid",
+  "type": "verb",
+  "meaning": "to stay away from something, or stop it happening",
+  "example": "Leave early to avoid the rain.",
+  "th": "หลีกเลี่ยง",
+  "my": "ရှောင်ရှားသည်"
+ },
+ {
+  "word": "benefit",
+  "type": "noun",
+  "meaning": "a good result or advantage",
+  "example": "One benefit of cycling is that it is free.",
+  "th": "ประโยชน์",
+  "my": "အကျိုးကျေးဇူး"
+ },
+ {
+  "word": "brief",
+  "type": "adjective",
+  "meaning": "short in time or length",
+  "example": "He gave a brief talk about his job.",
+  "th": "สั้น",
+  "my": "တိုတောင်းသော"
+ },
+ {
+  "word": "challenge",
+  "type": "noun",
+  "meaning": "something new and difficult to do",
+  "example": "Learning to swim was a real challenge for me.",
+  "th": "ความท้าทาย",
+  "my": "စိန်ခေါ်မှု"
+ },
+ {
+  "word": "circumstances",
+  "type": "noun",
+  "meaning": "the facts of a situation",
+  "example": "Under these circumstances, we must wait.",
+  "th": "สถานการณ์",
+  "my": "အခြေအနေများ"
+ },
+ {
+  "word": "claim",
+  "type": "verb",
+  "meaning": "to say something is true, often without proof",
+  "example": "Some people claim that the lake is haunted.",
+  "th": "อ้าง",
+  "my": "အခိုင်အမာ ပြောဆိုသည်"
+ },
+ {
+  "word": "collapse",
+  "type": "verb",
+  "meaning": "to fall down suddenly",
+  "example": "The old bridge could collapse at any time.",
+  "th": "พังทลาย",
+  "my": "ပြိုကျသည်"
+ },
+ {
+  "word": "common",
+  "type": "adjective",
+  "meaning": "found or happening often",
+  "example": "Colds are common in the rainy season.",
+  "th": "พบได้บ่อย",
+  "my": "အဖြစ်များသော"
+ },
+ {
+  "word": "complex",
+  "type": "adjective",
+  "meaning": "having many parts, and hard to understand",
+  "example": "The human brain is very complex.",
+  "th": "ซับซ้อน",
+  "my": "ရှုပ်ထွေးသော"
+ },
+ {
+  "word": "concept",
+  "type": "noun",
+  "meaning": "an idea",
+  "example": "Zero was a new concept in early mathematics.",
+  "th": "แนวคิด",
+  "my": "သဘောတရား"
+ },
+ {
+  "word": "conclude",
+  "type": "verb",
+  "meaning": "to decide after thinking about the facts",
+  "example": "The doctors conclude that the drug is safe.",
+  "th": "สรุป",
+  "my": "ကောက်ချက်ချသည်"
+ },
+ {
+  "word": "conduct",
+  "type": "verb",
+  "meaning": "to organise and carry out something",
+  "example": "The students will conduct a survey on food waste.",
+  "th": "ดำเนินการ",
+  "my": "ဆောင်ရွက်သည်"
+ },
+ {
+  "word": "consequence",
+  "type": "noun",
+  "meaning": "a result of something",
+  "example": "One consequence of the storm was a power cut.",
+  "th": "ผลที่ตามมา",
+  "my": "အကျိုးဆက်"
+ },
+ {
+  "word": "considerable",
+  "type": "adjective",
+  "meaning": "large in amount",
+  "example": "The repair took a considerable amount of time.",
+  "th": "มากพอสมควร",
+  "my": "တော်တော်များသော"
+ },
+ {
+  "word": "consist of",
+  "type": "verb",
+  "meaning": "to be made of",
+  "example": "The course consists of ten short lessons.",
+  "th": "ประกอบด้วย",
+  "my": "ပါဝင်ဖွဲ့စည်းသည်"
+ },
+ {
+  "word": "constant",
+  "type": "adjective",
+  "meaning": "happening all the time, or not changing",
+  "example": "The machine keeps the room at a constant temperature.",
+  "th": "คงที่",
+  "my": "အမြဲမပြတ်သော"
+ },
+ {
+  "word": "consume",
+  "type": "verb",
+  "meaning": "to eat, drink or use up",
+  "example": "Older fridges consume more electricity.",
+  "th": "บริโภค",
+  "my": "စားသုံးသည်"
+ },
+ {
+  "word": "contribute",
+  "type": "verb",
+  "meaning": "to give something together with others",
+  "example": "Everyone can contribute an idea to the plan.",
+  "th": "มีส่วนช่วย",
+  "my": "ပါဝင်ကူညီသည်"
+ },
+ {
+  "word": "convenient",
+  "type": "adjective",
+  "meaning": "easy to use or get to",
+  "example": "The new station is convenient for office workers.",
+  "th": "สะดวก",
+  "my": "အဆင်ပြေသော"
+ },
+ {
+  "word": "crucial",
+  "type": "adjective",
+  "meaning": "very important",
+  "example": "Clean water is crucial for good health.",
+  "th": "สำคัญมาก",
+  "my": "အလွန်အရေးကြီးသော"
+ },
+ {
+  "word": "decline",
+  "type": "verb",
+  "meaning": "to become less or lower",
+  "example": "Bee numbers continue to decline in many countries.",
+  "th": "ลดลง",
+  "my": "ကျဆင်းသည်"
+ },
+ {
+  "word": "demand",
+  "type": "noun",
+  "meaning": "the need or wish of people to buy something",
+  "example": "Demand for umbrellas rises in June.",
+  "th": "ความต้องการ",
+  "my": "ဝယ်လိုအား"
+ },
+ {
+  "word": "demonstrate",
+  "type": "verb",
+  "meaning": "to show something clearly",
+  "example": "The chef will demonstrate how to cut a pineapple.",
+  "th": "สาธิต",
+  "my": "သရုပ်ပြသည်"
+ },
+ {
+  "word": "despite",
+  "type": "preposition",
+  "meaning": "even though something is true",
+  "example": "Despite the rain, the match went on.",
+  "th": "แม้ว่า",
+  "my": "သော်လည်း"
+ },
+ {
+  "word": "determine",
+  "type": "verb",
+  "meaning": "to find out or decide something",
+  "example": "The test will determine your level.",
+  "th": "กำหนด",
+  "my": "ဆုံးဖြတ်သည်"
+ },
+ {
+  "word": "diminish",
+  "type": "verb",
+  "meaning": "to become smaller or less important",
+  "example": "The pain will diminish after a few hours.",
+  "th": "ลดน้อยลง",
+  "my": "လျော့နည်းသည်"
+ },
+ {
+  "word": "distinct",
+  "type": "adjective",
+  "meaning": "clearly different",
+  "example": "The two languages are similar but distinct.",
+  "th": "แตกต่างชัดเจน",
+  "my": "ထင်ရှားကွဲပြားသော"
+ },
+ {
+  "word": "distribute",
+  "type": "verb",
+  "meaning": "to give things out to many people",
+  "example": "Volunteers distribute food every Sunday.",
+  "th": "แจกจ่าย",
+  "my": "ဖြန့်ဝေသည်"
+ },
+ {
+  "word": "diverse",
+  "type": "adjective",
+  "meaning": "very different from each other",
+  "example": "The city has a diverse population.",
+  "th": "หลากหลาย",
+  "my": "မျိုးစုံသော"
+ },
+ {
+  "word": "efficient",
+  "type": "adjective",
+  "meaning": "working well without wasting time or energy",
+  "example": "Trains are an efficient way to move many people.",
+  "th": "มีประสิทธิภาพ",
+  "my": "ထိရောက်မြန်ဆန်သော"
+ },
+ {
+  "word": "eliminate",
+  "type": "verb",
+  "meaning": "to remove something completely",
+  "example": "A good filter can eliminate the bad smell.",
+  "th": "กำจัด",
+  "my": "ဖယ်ရှားပစ်သည်"
+ },
+ {
+  "word": "emerge",
+  "type": "verb",
+  "meaning": "to come out or begin to be known",
+  "example": "New facts may emerge from the study.",
+  "th": "ปรากฏขึ้น",
+  "my": "ပေါ်ထွက်လာသည်"
+ },
+ {
+  "word": "emphasise",
+  "type": "verb",
+  "meaning": "to show that something is important",
+  "example": "Doctors emphasise the need for daily exercise.",
+  "th": "เน้นย้ำ",
+  "my": "အလေးပေးပြောသည်"
+ },
+ {
+  "word": "encourage",
+  "type": "verb",
+  "meaning": "to give someone hope or support to do something",
+  "example": "My parents encourage me to read more.",
+  "th": "สนับสนุนให้กำลังใจ",
+  "my": "အားပေးသည်"
+ },
+ {
+  "word": "enhance",
+  "type": "verb",
+  "meaning": "to make something better",
+  "example": "A little salt can enhance the taste of fruit.",
+  "th": "เสริมให้ดีขึ้น",
+  "my": "ပိုကောင်းအောင် လုပ်သည်"
+ },
+ {
+  "word": "enormous",
+  "type": "adjective",
+  "meaning": "very large",
+  "example": "An enormous tree stands behind the school.",
+  "th": "ใหญ่มาก",
+  "my": "ကြီးမားလှသော"
+ },
+ {
+  "word": "ensure",
+  "type": "verb",
+  "meaning": "to make certain that something happens",
+  "example": "Please ensure that all windows are closed.",
+  "th": "ทำให้แน่ใจ",
+  "my": "သေချာအောင် လုပ်သည်"
+ },
+ {
+  "word": "essential",
+  "type": "adjective",
+  "meaning": "completely necessary",
+  "example": "Good shoes are essential for a long walk.",
+  "th": "จำเป็นอย่างยิ่ง",
+  "my": "မရှိမဖြစ် လိုအပ်သော"
+ },
+ {
+  "word": "establish",
+  "type": "verb",
+  "meaning": "to start something that will last",
+  "example": "They plan to establish a clinic in the village.",
+  "th": "ก่อตั้ง",
+  "my": "တည်ထောင်သည်"
+ },
+ {
+  "word": "estimate",
+  "type": "verb",
+  "meaning": "to guess an amount carefully",
+  "example": "Experts estimate that the tree is 300 years old.",
+  "th": "ประมาณการ",
+  "my": "ခန့်မှန်းသည်"
+ },
+ {
+  "word": "evaluate",
+  "type": "verb",
+  "meaning": "to judge the quality of something",
+  "example": "Teachers evaluate each project at the end of term.",
+  "th": "ประเมินผล",
+  "my": "အကဲဖြတ်တန်ဖိုးထားသည်"
+ },
+ {
+  "word": "evidence",
+  "type": "noun",
+  "meaning": "facts that show something is true",
+  "example": "There is little evidence that the diet works.",
+  "th": "หลักฐาน",
+  "my": "သက်သေအထောက်အထား"
+ },
+ {
+  "word": "expand",
+  "type": "verb",
+  "meaning": "to become or make something larger",
+  "example": "The shop hopes to expand next year.",
+  "th": "ขยาย",
+  "my": "ချဲ့ထွင်သည်"
+ },
+ {
+  "word": "factor",
+  "type": "noun",
+  "meaning": "one of the things that cause a result",
+  "example": "Price was the main factor in our choice.",
+  "th": "ปัจจัย",
+  "my": "အကြောင်းရင်းအချက်"
+ },
+ {
+  "word": "familiar",
+  "type": "adjective",
+  "meaning": "well known to you",
+  "example": "Her face looks familiar, but I forget her name.",
+  "th": "คุ้นเคย",
+  "my": "ရင်းနှီးသော"
+ },
+ {
+  "word": "feature",
+  "type": "noun",
+  "meaning": "an important part of something",
+  "example": "The best feature of the flat is its balcony.",
+  "th": "ลักษณะเด่น",
+  "my": "ထူးခြားချက်"
+ },
+ {
+  "word": "fluctuate",
+  "type": "verb",
+  "meaning": "to go up and down often",
+  "example": "Vegetable prices fluctuate during the year.",
+  "th": "ขึ้น ๆ ลง ๆ",
+  "my": "အတက်အကျ ဖြစ်သည်"
+ },
+ {
+  "word": "frequent",
+  "type": "adjective",
+  "meaning": "happening often",
+  "example": "There are frequent buses to the airport.",
+  "th": "บ่อยครั้ง",
+  "my": "မကြာခဏဖြစ်သော"
+ },
+ {
+  "word": "gradual",
+  "type": "adjective",
+  "meaning": "happening slowly, step by step",
+  "example": "We saw a gradual improvement in the weather.",
+  "th": "ค่อยเป็นค่อยไป",
+  "my": "တဖြည်းဖြည်းဖြစ်သော"
+ },
+ {
+  "word": "identify",
+  "type": "verb",
+  "meaning": "to say who or what someone or something is",
+  "example": "Can you identify this bird from its song?",
+  "th": "ระบุ",
+  "my": "ဖော်ထုတ်သည်"
+ },
+ {
+  "word": "impact",
+  "type": "noun",
+  "meaning": "a strong effect",
+  "example": "Tourism has a big impact on small islands.",
+  "th": "ผลกระทบ",
+  "my": "သက်ရောက်မှု"
+ },
+ {
+  "word": "implement",
+  "type": "verb",
+  "meaning": "to start using a plan or rule",
+  "example": "The city will implement the new rule in March.",
+  "th": "นำไปปฏิบัติ",
+  "my": "အကောင်အထည်ဖော်သည်"
+ },
+ {
+  "word": "imply",
+  "type": "verb",
+  "meaning": "to say something without saying it directly",
+  "example": "Her words imply that she is not happy.",
+  "th": "บอกเป็นนัย",
+  "my": "သွယ်ဝိုက်ဖော်ပြသည်"
+ },
+ {
+  "word": "increase",
+  "type": "verb",
+  "meaning": "to become or make larger in number",
+  "example": "Sales of cold drinks increase in April.",
+  "th": "เพิ่มขึ้น",
+  "my": "တိုးလာသည်"
+ },
+ {
+  "word": "indicate",
+  "type": "verb",
+  "meaning": "to show or point to something",
+  "example": "Dark clouds usually indicate rain.",
+  "th": "บ่งชี้",
+  "my": "ညွှန်ပြသည်"
+ },
+ {
+  "word": "inevitable",
+  "type": "adjective",
+  "meaning": "sure to happen",
+  "example": "Some mistakes are inevitable when you learn.",
+  "th": "หลีกเลี่ยงไม่ได้",
+  "my": "မလွှဲမရှောင်သာသော"
+ },
+ {
+  "word": "influence",
+  "type": "noun",
+  "meaning": "the power to change how people think or act",
+  "example": "Music had a strong influence on his life.",
+  "th": "อิทธิพล",
+  "my": "ဩဇာလွှမ်းမိုးမှု"
+ },
+ {
+  "word": "initial",
+  "type": "adjective",
+  "meaning": "first, at the beginning",
+  "example": "My initial plan was to stay for two days.",
+  "th": "เริ่มแรก",
+  "my": "ကနဦး"
+ },
+ {
+  "word": "investigate",
+  "type": "verb",
+  "meaning": "to try to find out the facts",
+  "example": "Police will investigate the fire.",
+  "th": "สืบสวน",
+  "my": "စုံစမ်းစစ်ဆေးသည်"
+ },
+ {
+  "word": "maintain",
+  "type": "verb",
+  "meaning": "to keep something in good condition",
+  "example": "It costs a lot to maintain an old car.",
+  "th": "บำรุงรักษา",
+  "my": "ထိန်းသိမ်းသည်"
+ },
+ {
+  "word": "major",
+  "type": "adjective",
+  "meaning": "large or important",
+  "example": "Rice is a major crop in this area.",
+  "th": "หลัก",
+  "my": "အဓိကကျသော"
+ },
+ {
+  "word": "method",
+  "type": "noun",
+  "meaning": "a planned way of doing something",
+  "example": "This method of cooking uses very little oil.",
+  "th": "วิธีการ",
+  "my": "နည်းလမ်း"
+ },
+ {
+  "word": "obtain",
+  "type": "verb",
+  "meaning": "to get something, often with effort",
+  "example": "You must obtain a permit before you build.",
+  "th": "ได้รับ",
+  "my": "ရရှိသည်"
+ },
+ {
+  "word": "obvious",
+  "type": "adjective",
+  "meaning": "very easy to see or understand",
+  "example": "The answer was obvious after she explained it.",
+  "th": "ชัดเจน",
+  "my": "သိသာထင်ရှားသော"
+ },
+ {
+  "word": "occur",
+  "type": "verb",
+  "meaning": "to happen",
+  "example": "Most accidents occur at home.",
+  "th": "เกิดขึ้น",
+  "my": "ဖြစ်ပွားသည်"
+ },
+ {
+  "word": "participate",
+  "type": "verb",
+  "meaning": "to take part in something",
+  "example": "Over fifty students will participate in the race.",
+  "th": "เข้าร่วม",
+  "my": "ပါဝင်ဆင်နွှဲသည်"
+ },
+ {
+  "word": "previous",
+  "type": "adjective",
+  "meaning": "happening before now",
+  "example": "No previous experience is needed for this job.",
+  "th": "ก่อนหน้า",
+  "my": "ယခင်"
+ },
+ {
+  "word": "primary",
+  "type": "adjective",
+  "meaning": "most important, or first",
+  "example": "The primary aim of the trip is to learn.",
+  "th": "หลัก สำคัญที่สุด",
+  "my": "ပဓာန"
+ },
+ {
+  "word": "prohibit",
+  "type": "verb",
+  "meaning": "to say officially that something is not allowed",
+  "example": "The rules prohibit food in the computer room.",
+  "th": "ห้าม",
+  "my": "တားမြစ်သည်"
+ },
+ {
+  "word": "rapid",
+  "type": "adjective",
+  "meaning": "very fast",
+  "example": "The town has seen rapid growth since 2015.",
+  "th": "รวดเร็ว",
+  "my": "လျင်မြန်သော"
+ },
+ {
+  "word": "reluctant",
+  "type": "adjective",
+  "meaning": "not wanting to do something",
+  "example": "He was reluctant to speak in front of the class.",
+  "th": "ลังเลไม่เต็มใจ",
+  "my": "တွန့်ဆုတ်သော"
+ },
+ {
+  "word": "rely on",
+  "type": "verb",
+  "meaning": "to need or trust someone or something",
+  "example": "Many villages rely on rain for their water.",
+  "th": "พึ่งพา",
+  "my": "မှီခိုသည်"
+ },
+ {
+  "word": "require",
+  "type": "verb",
+  "meaning": "to need something",
+  "example": "This plant does not require much sun.",
+  "th": "ต้องการ",
+  "my": "လိုအပ်သည်"
+ },
+ {
+  "word": "research",
+  "type": "noun",
+  "meaning": "careful study to find new facts",
+  "example": "Her research is about how whales sleep.",
+  "th": "งานวิจัย",
+  "my": "သုတေသန"
+ },
+ {
+  "word": "respond",
+  "type": "verb",
+  "meaning": "to answer or react",
+  "example": "The company did not respond to my email.",
+  "th": "ตอบสนอง",
+  "my": "တုံ့ပြန်သည်"
+ },
+ {
+  "word": "restrict",
+  "type": "verb",
+  "meaning": "to limit something",
+  "example": "The park will restrict the number of visitors.",
+  "th": "จำกัด",
+  "my": "ကန့်သတ်သည်"
+ },
+ {
+  "word": "reveal",
+  "type": "verb",
+  "meaning": "to make something known",
+  "example": "The photos reveal how much the coast has changed.",
+  "th": "เปิดเผย",
+  "my": "ဖော်ထုတ်ပြသသည်"
+ },
+ {
+  "word": "significant",
+  "type": "adjective",
+  "meaning": "large or important enough to notice",
+  "example": "There was a significant drop in noise at night.",
+  "th": "มีนัยสำคัญ",
+  "my": "သိသာအရေးပါသော"
+ },
+ {
+  "word": "sufficient",
+  "type": "adjective",
+  "meaning": "enough",
+  "example": "We have sufficient chairs for everyone.",
+  "th": "เพียงพอ",
+  "my": "လုံလောက်သော"
+ },
+ {
+  "word": "therefore",
+  "type": "adverb",
+  "meaning": "for that reason",
+  "example": "The road was closed; therefore, we took the train.",
+  "th": "ดังนั้น",
+  "my": "ထို့ကြောင့်"
+ },
+ {
+  "word": "vary",
+  "type": "verb",
+  "meaning": "to be different from each other",
+  "example": "Prices vary from shop to shop.",
+  "th": "แตกต่างกันไป",
+  "my": "ကွဲပြားသည်"
+ }
+]

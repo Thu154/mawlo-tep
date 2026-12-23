@@ -28,8 +28,8 @@
     "corrected_sentence": "The rapid growth of online shopping has changed the way people buy everyday goods.",
     "explanation": {
       "en": "After the adjective \"rapid\", a noun is needed. \"Grow\" is a verb; the noun is \"growth\".",
-      "th": null,
-      "my": null
+      "th": "หลังคำคุณศัพท์ \"rapid\" ต้องใช้คำนาม \"grow\" เป็นคำกริยา คำนามคือ \"growth\"",
+      "my": "နာမဝိသေသန \"rapid\" ရဲ့နောက်မှာ နာမ် လိုပါတယ်။ \"grow\" က ကြိယာပါ။ နာမ်ပုံစံက \"growth\" ပါ။"
     },
     "status": "draft"
   },
@@ -62,8 +62,8 @@
     "corrected_sentence": "The new medicine proved highly effective in reducing pain among older patients.",
     "explanation": {
       "en": "An adverb is needed before the adjective \"effective\", so use \"highly\".",
-      "th": null,
-      "my": null
+      "th": "หน้าคำคุณศัพท์ \"effective\" ต้องใช้คำกริยาวิเศษณ์ จึงใช้ \"highly\"",
+      "my": "နာမဝိသေသန \"effective\" ရဲ့ရှေ့မှာ ကြိယာဝိသေသန လိုလို့ \"highly\" ကို သုံးပါ။"
     },
     "status": "draft"
   },
@@ -96,8 +96,8 @@
     "corrected_sentence": "Engineers must consider the strength of each material before designing a bridge.",
     "explanation": {
       "en": "After \"the\" and before \"of\", a noun is needed. The noun form of \"strong\" is \"strength\".",
-      "th": null,
-      "my": null
+      "th": "หลัง \"the\" และหน้า \"of\" ต้องใช้คำนาม คำนามของ \"strong\" คือ \"strength\"",
+      "my": "\"the\" နောက်၊ \"of\" ရှေ့မှာ နာမ် လိုပါတယ်။ \"strong\" ရဲ့ နာမ်ပုံစံက \"strength\" ပါ။"
     },
     "status": "draft"
   },
@@ -130,8 +130,8 @@
     "corrected_sentence": "The museum offers free admission, which makes it particularly attractive to young visitors.",
     "explanation": {
       "en": "\"Make it\" is followed by an adjective here. The adjective is \"attractive\".",
-      "th": null,
-      "my": null
+      "th": "ในประโยคนี้ \"make it\" ตามด้วยคำคุณศัพท์ ซึ่งก็คือ \"attractive\"",
+      "my": "ဒီမှာ \"make it\" နောက်မှာ နာမဝိသေသန လိုက်ရပါတယ်။ နာမဝိသေသနပုံစံက \"attractive\" ပါ။"
     },
     "status": "draft"
   },
@@ -164,8 +164,8 @@
     "corrected_sentence": "Despite its small size, the company has become remarkably successful in an extremely competitive market.",
     "explanation": {
       "en": "An adjective is needed before the noun \"market\". The adjective is \"competitive\".",
-      "th": null,
-      "my": null
+      "th": "หน้าคำนาม \"market\" ต้องใช้คำคุณศัพท์ ซึ่งก็คือ \"competitive\"",
+      "my": "နာမ် \"market\" ရှေ့မှာ နာမဝိသေသန လိုပါတယ်။ နာမဝိသေသနပုံစံက \"competitive\" ပါ။"
     },
     "status": "draft"
   },
@@ -198,8 +198,8 @@
     "corrected_sentence": "The committee made its final decision after carefully reviewing all the applications.",
     "explanation": {
       "en": "After \"its final\", a noun is needed. \"Decide\" is a verb; the noun is \"decision\".",
-      "th": null,
-      "my": null
+      "th": "หลัง \"its final\" ต้องใช้คำนาม \"decide\" เป็นคำกริยา คำนามคือ \"decision\"",
+      "my": "\"its final\" နောက်မှာ နာမ် လိုပါတယ်။ \"decide\" က ကြိယာပါ။ နာမ်ပုံစံက \"decision\" ပါ။"
     },
     "status": "draft"
   },
@@ -232,8 +232,8 @@
     "corrected_sentence": "Scientists warn that the loss of forests will seriously affect the global climate.",
     "explanation": {
       "en": "An adverb is needed to describe the verb \"affect\", so use \"seriously\".",
-      "th": null,
-      "my": null
+      "th": "ต้องใช้คำกริยาวิเศษณ์ขยายคำกริยา \"affect\" จึงใช้ \"seriously\"",
+      "my": "ကြိယာ \"affect\" ကို ဖော်ပြဖို့ ကြိယာဝိသေသန လိုလို့ \"seriously\" ကို သုံးပါ။"
     },
     "status": "draft"
   },
@@ -266,8 +266,8 @@
     "corrected_sentence": "The lecturer spoke so quietly that students in the back row could barely hear her.",
     "explanation": {
       "en": "An adverb is needed to describe how she spoke, so use \"quietly\".",
-      "th": null,
-      "my": null
+      "th": "ต้องใช้คำกริยาวิเศษณ์บอกว่าเธอพูดอย่างไร จึงใช้ \"quietly\"",
+      "my": "သူ ဘယ်လိုပြောခဲ့လဲ ဖော်ပြဖို့ ကြိယာဝိသေသန လိုလို့ \"quietly\" ကို သုံးပါ။"
     },
     "status": "draft"
   },
@@ -300,8 +300,8 @@
     "corrected_sentence": "Regular exercise can improve both mental well-being and physical health.",
     "explanation": {
       "en": "After the adjective \"physical\", a noun is needed. The noun is \"health\".",
-      "th": null,
-      "my": null
+      "th": "หลังคำคุณศัพท์ \"physical\" ต้องใช้คำนาม ซึ่งก็คือ \"health\"",
+      "my": "နာမဝိသေသန \"physical\" နောက်မှာ နာမ် လိုပါတယ်။ နာမ်ပုံစံက \"health\" ပါ။"
     },
     "status": "draft"
   },
@@ -334,8 +334,8 @@
     "corrected_sentence": "The report provides a detailed analysis of the economic effects of tourism.",
     "explanation": {
       "en": "An adjective is needed before \"effects\". The adjective meaning \"related to the economy\" is \"economic\".",
-      "th": null,
-      "my": null
+      "th": "หน้า \"effects\" ต้องใช้คำคุณศัพท์ คำที่แปลว่า \"เกี่ยวกับเศรษฐกิจ\" คือ \"economic\"",
+      "my": "\"effects\" ရှေ့မှာ နာမဝိသေသန လိုပါတယ်။ \"စီးပွားရေးနဲ့ဆိုင်တဲ့\" လို့ အဓိပ္ပာယ်ရတာက \"economic\" ပါ။"
     },
     "status": "draft"
   },

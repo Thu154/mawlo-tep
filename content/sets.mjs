@@ -8,9 +8,16 @@ export function getSets() {
   const titles = Object.fromEntries(read("./lessons.json").map((l) => [l.pattern, l.title.en]));
   const patterns = [...new Set(writing.map((q) => q.pattern))];
   const pick = (number, list) => list.map((p) => writing.find((q) => q.id === `${p}-${number}`));
-  const mixed = [...pick("010", patterns), ...pick("009", patterns.slice(0, 12))];
+  // Three mock tests of 30 questions. No question is in two of them, and each has every pattern.
+  const mocks = {
+    "WRITING-30": [...pick("010", patterns), ...pick("009", patterns.slice(0, 12))],
+    "WRITING-30-B": [...pick("008", patterns), ...pick("009", patterns.slice(12)), ...pick("007", patterns.slice(0, 6))],
+    "WRITING-30-C": [...pick("006", patterns), ...pick("007", patterns.slice(6))],
+  };
   const sets = [
-    { id: "WRITING-30", section: "Writing", title: "Mixed test, like the real section", minutes: 30, parts: [{ questions: mixed.map((_, i) => mixed[(i * 7) % 30]) }] },
+    ...Object.entries(mocks).map(([id, mock], n) => (
+      { id, section: "Writing", title: `Mock test ${n + 1}`, minutes: 30, parts: [{ questions: mock.map((_, i) => mock[(i * 7) % 30]) }] }
+    )),
     ...patterns.map((p) => ({ id: p, section: "Writing", title: titles[p], minutes: null, parts: [{ questions: writing.filter((q) => q.pattern === p) }] })),
   ];
   for (const [section, file] of [["Reading", "./reading.json"], ["Listening", "./listening.json"]]) {

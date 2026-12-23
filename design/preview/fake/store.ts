@@ -2,16 +2,16 @@ import { useSyncExternalStore } from "react";
 import type { Profile } from "@/lib/supabase";
 
 export type Locale = Profile["preferred_locale"];
-type State = { path: string; locale: Locale; profile: Profile | null; mail: null | "signup" | "forgot"; name: string };
+type State = { path: string; locale: Locale; profile: Profile | null; mail: null | "signup" | "forgot"; name: string; target: string | null };
 
 // Page names used in the link. claude.ai keeps "settings" for itself.
 const NAMES: Record<string, string> = {
   "/": "home", "/login": "login", "/signup": "signup", "/forgot-password": "forgot", "/reset-password": "new-password",
-  "/choose-buddy": "choose-buddy", "/settings": "my-settings", "/learn": "learn", "/practise": "practise", "/dashboard": "dashboard",
+  "/choose-buddy": "choose-buddy", "/settings": "my-settings", "/learn": "learn", "/practise": "practise", "/plan": "plan", "/mistakes": "mistakes", "/words": "words", "/shop": "shop", "/dashboard": "dashboard",
 };
 const fromHash = () => Object.keys(NAMES).find((path) => NAMES[path] === location.hash.slice(1)) ?? "/";
 
-let state: State = { path: fromHash(), locale: "en", profile: null, mail: null, name: "Student" };
+let state: State = { path: fromHash(), locale: "en", profile: null, mail: null, name: "Student", target: null };
 const listeners = new Set<() => void>();
 
 export const get = () => state;

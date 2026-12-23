@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { IntlProvider, useTranslations } from "use-intl";
 import lessons from "../../content/lessons.json";
@@ -12,19 +12,24 @@ import { Intro } from "../../src/components/intro";
 import { PageShell } from "../../src/components/page-shell";
 import { SettingsForm } from "../../src/components/settings-form";
 import { StudentHome } from "../../src/components/student-home";
-import { card, link } from "../../src/components/ui";
+import { card, field, link } from "../../src/components/ui";
 import Image from "./fake/image";
 import { Link } from "./fake/navigation";
 import { LABELS as LESSON_LABELS, LessonExercises, LessonSections, type Detail } from "./lesson";
 import { Dashboard } from "./dashboard";
+import { Plan } from "./plan";
+import { Mistakes } from "./mistakes";
 import { Practice } from "./practice";
+import { Shop } from "./shop";
+import { Words } from "./words";
+import { useSaved } from "./fake/progress";
 import { get, go, newProfile, set, useStore } from "./fake/store";
 
 const messages = { en, th, my };
 const LABELS = {
-  en: { rule: "Wrong", right: "Right", tip: "Tip" },
-  th: { rule: "ผิด", right: "ถูก", tip: "เคล็ดลับ" },
-  my: { rule: "အမှား", right: "အမှန်", tip: "အကြံပြုချက်" },
+  en: { rule: "Wrong", right: "Right", tip: "Tip", search: "Search lessons", only: "Saved lessons only", save: "Save this lesson", none: "No lesson found.", found: (n: number) => `Lessons found: ${n}` },
+  th: { rule: "ผิด", right: "ถูก", tip: "เคล็ดลับ", search: "ค้นหาบทเรียน", only: "เฉพาะบทที่บันทึกไว้", save: "บันทึกบทนี้", none: "ไม่พบบทเรียน", found: (n: number) => `${n} บท` },
+  my: { rule: "အမှား", right: "အမှန်", tip: "အကြံပြုချက်", search: "သင်ခန်းစာ ရှာမယ်", only: "သိမ်းထားတဲ့ သင်ခန်းစာတွေပဲ", save: "ဒီသင်ခန်းစာကို သိမ်းမယ်", none: "သင်ခန်းစာ မတွေ့ပါ။", found: (n: number) => `သင်ခန်းစာ ${n} ခု` },
 };
 
 /** Pages that need an account open with a pretend one. */
@@ -33,6 +38,7 @@ function open(path: string) {
   if (path !== "/" && (!profile || !profile.study_buddy)) {
     set({ profile: { ...(profile ?? newProfile(name)), study_buddy: path === "/choose-buddy" ? profile?.study_buddy ?? null : "milo" } });
   }
+  set({ target: null });
   go(path);
 }
 
@@ -41,9 +47,9 @@ function PreviewBar() {
   const item = "flex min-h-11 shrink-0 items-center rounded-full px-3 text-sm font-semibold underline underline-offset-4 aria-[current]:bg-white aria-[current]:text-ink aria-[current]:no-underline";
   return (
     <aside lang="en" className="bg-ink px-4 py-2 text-white">
-      <p className="text-center text-sm">Preview: accounts are pretend and nothing is saved or sent. Please don&apos;t type a real password.</p>
-      <nav aria-label="Preview pages" className="flex justify-start gap-1 overflow-x-auto sm:justify-center">
-        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/practise", "Practise"], ["/learn", "Lessons (draft)"], ["/dashboard", "Dashboard (sample)"]].map(([to, text]) => (
+      <p className="text-center text-sm">Preview: accounts are pretend and nothing is sent. Please don&apos;t type a real password.</p>
+      <nav aria-label="Preview pages" className="flex justify-start gap-1 overflow-x-auto sm:flex-wrap sm:justify-center">
+        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/plan", "Daily plan"], ["/practise", "Practise"], ["/mistakes", "Mistakes"], ["/learn", "Lessons (draft)"], ["/words", "Words"], ["/dashboard", "Dashboard (sample)"], ["/shop", "Fish shop"]].map(([to, text]) => (
           <button key={to} type="button" aria-current={path === to ? "page" : undefined} onClick={() => open(to)} className={item}>{text}</button>
         ))}
       </nav>
@@ -65,17 +71,31 @@ function PreviewBar() {
 }
 
 function Lessons() {
-  const { locale } = useStore();
+  const { locale, target } = useStore();
   const t = useTranslations("home");
   const label = LABELS[locale];
+  const [saved, setSaved] = useSaved("mawlo-lessons");
+  const [search, setSearch] = useState("");
+  const [only, setOnly] = useState(false);
+  const wanted = search.trim().toLowerCase();
+  const list = lessons.filter((l) => (!only || saved.includes(l.pattern)) && (!wanted || JSON.stringify(l).toLowerCase().includes(wanted)));
   return (
     <>
       <h1 className="font-cute text-3xl font-semibold">{t("learnTitle")}</h1>
       <p className="mt-1 text-soft">{t("learnText")}</p>
-      <div className="mt-5 space-y-3">
-        {lessons.map((lesson) => (
-          <details key={lesson.pattern} className="rounded-3xl bg-white p-5">
-            <summary className="cursor-pointer font-cute text-xl font-semibold">{lesson.order}. {lesson.title[locale]}</summary>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <input type="search" value={search} onChange={(e) => setSearch(e.target.value)} aria-label={label.search} placeholder={label.search} className={`${field} min-w-0 flex-1 basis-60`} />
+        <label className="flex min-h-11 cursor-pointer items-center gap-2 font-semibold"><input type="checkbox" checked={only} onChange={() => setOnly(!only)} className="size-5 accent-teal" />{label.only}</label>
+      </div>
+      <p role="status" className="mt-2 text-sm text-soft">{list.length ? label.found(list.length) : label.none}</p>
+      <div className="mt-3 space-y-3">
+        {list.map((lesson) => (
+          <div key={lesson.pattern} className="relative">
+          <button type="button" aria-pressed={saved.includes(lesson.pattern)} aria-label={`${label.save}: ${lesson.title[locale]}`} onClick={() => setSaved(saved.includes(lesson.pattern) ? saved.filter((p) => p !== lesson.pattern) : [...saved, lesson.pattern])} className="group absolute top-3 right-3 grid size-11 place-items-center rounded-full hover:bg-mint">
+            <svg aria-hidden viewBox="0 0 24 24" className="size-7 fill-white stroke-teal stroke-2 group-aria-pressed:fill-heart"><path strokeLinejoin="round" d="M12 20C5 15 3 11.5 3 8.5A4.5 4.5 0 0 1 12 7A4.5 4.5 0 0 1 21 8.5C21 11.5 19 15 12 20Z" /></svg>
+          </button>
+          <details open={lesson.pattern === target} ref={lesson.pattern === target ? (el) => el?.scrollIntoView() : undefined} className="rounded-3xl bg-white p-5">
+            <summary className="cursor-pointer pr-10 font-cute text-xl font-semibold">{lesson.order}. {lesson.title[locale]}</summary>
             <p className="mt-3 text-lg">{lesson.idea[locale]}</p>
             <LessonSections detail={lesson.detail as Detail} locale={locale} />
             <h3 className="mt-6 font-cute text-lg font-semibold">{LESSON_LABELS[locale].mistakes}</h3>
@@ -91,6 +111,7 @@ function Lessons() {
             <p className="mt-4"><strong>{label.tip}:</strong> {lesson.tip[locale]}</p>
             <LessonExercises detail={lesson.detail as Detail} locale={locale} />
           </details>
+          </div>
         ))}
       </div>
     </>
@@ -121,13 +142,17 @@ function Settings() {
 }
 
 function Page() {
-  const { path, profile } = useStore();
+  const { path, profile, target } = useStore();
   switch (path) {
     case "/login": return <PageShell width="form"><AuthForm key="login" mode="login" /></PageShell>;
     case "/signup": return <PageShell width="form"><AuthForm key="signup" mode="signup" /></PageShell>;
     case "/forgot-password": return <PageShell width="form"><AuthForm key="forgot" mode="forgot" /></PageShell>;
     case "/reset-password": return <PageShell width="form" loggedIn><AuthForm key="reset" mode="reset" /></PageShell>;
-    case "/practise": return <PageShell loggedIn={!!profile}><Practice /></PageShell>;
+    case "/practise": return <PageShell loggedIn={!!profile}><Practice key={target} first={target} /></PageShell>;
+    case "/mistakes": return <PageShell loggedIn={!!profile}><Mistakes /></PageShell>;
+    case "/words": return <PageShell loggedIn={!!profile}><Words /></PageShell>;
+    case "/shop": return <PageShell loggedIn={!!profile}><Shop /></PageShell>;
+    case "/plan": return <PageShell loggedIn={!!profile}><Plan /></PageShell>;
     case "/learn": return <PageShell loggedIn={!!profile}><Lessons /></PageShell>;
     case "/dashboard": return <PageShell width="wide" loggedIn={!!profile}><Dashboard practise={() => go("/practise")} /></PageShell>;
     case "/choose-buddy": return profile ? <PageShell loggedIn><BuddyChooser /></PageShell> : <Visitor />;

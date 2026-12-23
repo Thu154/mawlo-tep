@@ -39,6 +39,14 @@
 | 2026-12-23 | Lesson exercises show their answer in the page. They are teaching examples, never scored and never the same as a practice question | The rule about hidden answers protects practice and test questions |
 | 2026-12-23 | The dashboard has four charts: weak points (bars with a 70% goal line), weekly progress (line), lessons each day (stacked blocks) and all lessons (ring) | The owner asked for charts. Every chart also has its numbers in words, so colour is never the only sign. 70% is our own goal, not an official pass mark |
 | 2026-12-23 | A pattern needs 10 answers before it appears in the weak-points chart | A percentage from 2 or 3 answers would mislead students |
+| 2026-12-23 | Three mock Writing tests of 30 questions and 30 minutes. No question is in two of them. The clock runs from a saved end time | A refresh cannot stop the clock or lose the answers |
+| 2026-12-23 | The daily plan uses fixed rules in `src/lib/plan.ts`: lessons first, Saturday tests, review in the last days. A missed lesson moves to the next days | No AI, easy to test, and it works for any exam date |
+| 2026-12-23 | Mistakes come back after 1, 3 and 7 days (`src/lib/progress.ts`). A wrong answer starts again at 1 day | Simple spaced review that a student can understand |
+| 2026-12-23 | Fish can be spent in the shop, but buying never lowers the total earned | Keeps the rule that fish are never lost |
+| 2026-12-23 | Listening can be read aloud with the voice of the device, local voices first. The words start hidden | Free, no AI service. It is not the same as the real recordings, and the page says so |
+| 2026-12-23 | The 100 academic words are our own choice with our own examples. Thai and Burmese meanings are not checked by a person yet | We have no official list |
+| 2026-12-23 | No leaderboard, chat or predicted CU-TEP score | Much work, little learning, and we have no official data for a prediction |
+| 2026-12-23 | The preview keeps progress in the browser only. The real website will keep it in the database | The preview has no server |
 
 ## To do before the site goes live (milestone 9)
 

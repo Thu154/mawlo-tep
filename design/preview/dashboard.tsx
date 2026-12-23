@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { useTranslations } from "use-intl";
 import lessons from "../../content/lessons.json";
-import { button, card } from "../../src/components/ui";
+import { button, buttonLight, card } from "../../src/components/ui";
+import { BuddyPic, Celebration } from "./buddy";
 import { useStore, type Locale } from "./fake/store";
 
 // Sample numbers. The real page will count them from the student's saved answers.
@@ -18,6 +19,8 @@ const LEARNT: [day: string, patterns: string[]][] = [
   ["2026-12-17", ["SV_AGREE"]], ["2026-12-18", []], ["2026-12-19", ["TENSE", "PASSIVE"]], ["2026-12-20", ["PRONOUN"]],
   ["2026-12-21", []], ["2026-12-22", ["WORD_FORM", "VERB_TYPE"]], ["2026-12-23", ["PREPOSITION"]],
 ];
+/** The last 30 days, oldest first. 1 means at least one answer on that day. */
+const DAYS = "001111011111011101111011111111";
 const LESSONS = { learnt: 9, started: 3, left: 6 };
 const TODAY = 8;
 
@@ -28,6 +31,7 @@ const CORRECT = WEEKS.reduce((sum, week) => sum + week[1], 0);
 
 type Words = {
   title: string; fish: string; bowl: string; say: Record<"max" | "milo", string>; note: string;
+  days: string; daysText: string; party: string;
   weak: string; weakText: (name: string, n: number) => string; goal: string; below: string; above: string; practise: string; more: string; moreText: (n: number) => string;
   week: string; weekText: (points: number) => string; weekOf: (date: string, c: number, t: number) => string; hint: string;
   daily: string; dailyText: (n: number) => string; none: string; dayHint: string;
@@ -38,6 +42,7 @@ const WORDS: Record<Locale, Words> = {
   en: {
     title: "Your progress", fish: "fish", bowl: `Today: ${TODAY} of 10 answers`, note: "Fish show your effort. They are not a CU-TEP score.",
     say: { max: "Eight answers today. Two more and the bowl is full. No rush.", milo: "FISH! Eight answers today! Two more and my bowl is full!" },
+    days: "8 days in a row", daysText: "One paw for each day you studied. You studied on 24 of the last 30 days.", party: "See what happens when a cat gets its crown",
     weak: "Your weak points", weakText: (name, n) => `Your weakest point is ${name}: ${n}% correct.`, goal: `Goal ${GOAL}%`, below: "Below the goal", above: "Goal reached", practise: "Practise", more: "Not enough answers yet", moreText: (n) => `${n} of 10 answers`,
     week: "Weekly progress", weekText: (n) => `You are ${n} points higher than 5 weeks ago.`, weekOf: (d, c, t) => `Week of ${d}: ${percent(c, t)}% correct (${c} of ${t})`, hint: "Tap a week to see its numbers.",
     daily: "Lessons each day", dailyText: (n) => `You learnt ${n} lessons in the last 7 days.`, none: "No lesson on this day", dayHint: "Tap a day to see its lessons.",
@@ -47,6 +52,7 @@ const WORDS: Record<Locale, Words> = {
   th: {
     title: "ความก้าวหน้าของคุณ", fish: "ตัว", bowl: `วันนี้: ${TODAY} จาก 10 ข้อ`, note: "ปลาแสดงความพยายามของคุณ ไม่ใช่คะแนน CU-TEP",
     say: { max: "วันนี้แปดข้อแล้ว อีกสองข้อชามก็เต็ม ไม่ต้องรีบนะ", milo: "ปลา! วันนี้แปดข้อแล้ว! อีกสองข้อชามก็เต็ม!" },
+    days: "8 วันติดต่อกัน", daysText: "รอยเท้าหนึ่งรอยคือหนึ่งวันที่เรียน คุณเรียน 24 จาก 30 วันที่ผ่านมา", party: "ดูว่าเกิดอะไรขึ้นเมื่อแมวได้มงกุฎ",
     weak: "จุดอ่อนของคุณ", weakText: (name, n) => `จุดที่อ่อนที่สุดคือ ${name}: ถูก ${n}%`, goal: `เป้าหมาย ${GOAL}%`, below: "ต่ำกว่าเป้าหมาย", above: "ถึงเป้าหมายแล้ว", practise: "ฝึก", more: "ยังตอบไม่พอ", moreText: (n) => `${n} จาก 10 ข้อ`,
     week: "ความก้าวหน้ารายสัปดาห์", weekText: (n) => `สูงขึ้น ${n} จุดเมื่อเทียบกับ 5 สัปดาห์ก่อน`, weekOf: (d, c, t) => `สัปดาห์ ${d}: ถูก ${percent(c, t)}% (${c} จาก ${t})`, hint: "แตะสัปดาห์เพื่อดูตัวเลข",
     daily: "บทเรียนในแต่ละวัน", dailyText: (n) => `7 วันที่ผ่านมา เรียนไป ${n} บท`, none: "วันนี้ไม่มีบทเรียน", dayHint: "แตะวันเพื่อดูบทเรียน",
@@ -56,6 +62,7 @@ const WORDS: Record<Locale, Words> = {
   my: {
     title: "သင့်ရဲ့ တိုးတက်မှု", fish: "ကောင်", bowl: `ဒီနေ့: 10 ခုမှာ ${TODAY} ခု ဖြေပြီး`, note: "ငါးတွေက သင့်ကြိုးစားမှုကို ပြတာပါ။ CU-TEP အမှတ် မဟုတ်ပါ။",
     say: { max: "ဒီနေ့ ရှစ်ခု ဖြေပြီးပြီ။ နောက်နှစ်ခုဆို ပန်းကန်ပြည့်ပြီ။ မလောပါနဲ့။", milo: "ငါး! ဒီနေ့ ရှစ်ခုတောင်! နောက်နှစ်ခုဆို ပန်းကန်ပြည့်ပြီ!" },
+    days: "8 ရက် ဆက်တိုက်", daysText: "စာလေ့လာတဲ့ရက်တိုင်း ခြေရာလေးတစ်ခု ရပါတယ်။ ပြီးခဲ့တဲ့ 30 ရက်မှာ 24 ရက် လေ့လာခဲ့ပါတယ်။", party: "ကြောင်လေး သရဖူရရင် ဘာဖြစ်မလဲ ကြည့်မယ်",
     weak: "သင့်ရဲ့ အားနည်းချက်များ", weakText: (name, n) => `အားအနည်းဆုံးက ${name}: ${n}% မှန်`, goal: `ပန်းတိုင် ${GOAL}%`, below: "ပန်းတိုင် မရောက်သေး", above: "ပန်းတိုင် ရောက်ပြီ", practise: "လေ့ကျင့်မယ်", more: "အဖြေ မလုံလောက်သေးပါ", moreText: (n) => `10 ခုမှာ ${n} ခု ဖြေပြီး`,
     week: "အပတ်စဉ် တိုးတက်မှု", weekText: (n) => `လွန်ခဲ့တဲ့ 5 ပတ်ကထက် ${n} မှတ် ပိုမြင့်လာပါပြီ။`, weekOf: (d, c, t) => `${d} အပတ်: ${percent(c, t)}% မှန် (${t} ခုမှာ ${c} ခု)`, hint: "အပတ်တစ်ခုကို နှိပ်ပြီး ဂဏန်းတွေ ကြည့်ပါ။",
     daily: "နေ့စဉ် သင်ခန်းစာများ", dailyText: (n) => `ပြီးခဲ့တဲ့ 7 ရက်မှာ သင်ခန်းစာ ${n} ခု လေ့လာပြီးပါပြီ။`, none: "ဒီနေ့မှာ သင်ခန်းစာ မရှိပါ", dayHint: "နေ့တစ်နေ့ကို နှိပ်ပြီး သင်ခန်းစာတွေ ကြည့်ပါ။",
@@ -249,15 +256,16 @@ function AllLessons({ words }: { words: Words }) {
 export function Dashboard({ practise }: { practise: () => void }) {
   const { locale, profile } = useStore();
   const say = useTranslations("buddy");
+  const [party, setParty] = useState(false);
   const words = WORDS[locale], name = useName(locale), buddy = profile?.study_buddy ?? "milo";
   return (
     <>
+      {party && <Celebration buddy={buddy} pattern={name("COMPARISON")} locale={locale} close={() => setParty(false)} />}
       <p lang="en" className="mx-auto mb-3 w-max max-w-full rounded-full bg-ink px-4 py-1 text-center text-sm text-white">Sample numbers, not yours</p>
       <h1 className="font-cute text-3xl font-semibold">{words.title}</h1>
       <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
         <section className={`${card} grid grid-cols-[6rem_minmax(0,1fr)] items-center gap-x-5 gap-y-3 p-6 md:grid-cols-[9rem_minmax(0,1fr)_13rem] lg:col-span-2`}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`./brand/${buddy}.svg`} alt="" className="w-full" />
+          <BuddyPic buddy={buddy} className="w-full" />
           <div>
             <p className="flex flex-wrap items-center gap-x-3 font-cute text-4xl font-semibold">
               <svg aria-hidden viewBox="-36 -24 82 48" className="w-14" dangerouslySetInnerHTML={{ __html: fish("#7cc4d8") }} />{TOTAL + CORRECT} <span className="text-lg">{words.fish}</span>
@@ -269,11 +277,22 @@ export function Dashboard({ practise }: { practise: () => void }) {
             <p className="text-sm text-soft">{words.bowl}</p>
           </div>
         </section>
+        <section className={`${card} p-6 lg:col-span-2`}>
+          <Heading title={words.days} text={words.daysText} />
+          <div aria-hidden className="mt-3 grid grid-cols-10 gap-1.5 sm:grid-cols-[repeat(15,minmax(0,1fr))] lg:grid-cols-[repeat(30,minmax(0,1fr))]">
+            {[...DAYS].map((on, i) => (
+              <svg key={i} viewBox="0 0 40 40" className="w-full max-w-8" fill={on === "1" ? "#ee9846" : REST}>
+                <ellipse cx="20" cy="27" rx="10" ry="8.5" /><circle cx="7.5" cy="18" r="4" /><circle cx="15" cy="10.5" r="4.4" /><circle cx="25" cy="10.5" r="4.4" /><circle cx="32.5" cy="18" r="4" />
+              </svg>
+            ))}
+          </div>
+        </section>
         <WeakPoints words={words} name={name} practise={practise} />
         <WeeklyTrend words={words} locale={locale} />
         <DailyLessons words={words} locale={locale} name={name} />
         <AllLessons words={words} />
         <CatLevels words={words} name={name} buddy={buddy} />
+        <button type="button" className={`${buttonLight} lg:col-span-2`} onClick={() => setParty(true)}>{words.party}</button>
         <dl className={`${card} flex flex-wrap gap-x-10 gap-y-3 p-6 lg:col-span-2`}>
           {[String(TOTAL), `${percent(CORRECT, TOTAL)}%`, "48 s"].map((value, i) => (
             <div key={value} className="flex flex-col-reverse"><dt className="text-soft">{words.numbers[i]}</dt><dd className="font-cute text-2xl font-semibold">{value}</dd></div>

@@ -45,6 +45,9 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Reading practice: cloze and passages (moved from Version 2 on 23 December 2026)
 - Listening practice with written scripts and no audio (moved from Version 3 on 23 December 2026)
 - Every attempt saved
+- Added on 23 December 2026: mistake notebook (1, 3 and 7 days), timed mock tests, daily plan until the exam
+- Added on 23 December 2026: 100 academic word cards, read aloud, problem reports, lesson search and saved lessons, reasons in Thai and Burmese
+- Added on 23 December 2026: fish shop, paw prints, crown celebration
 - Student dashboard
 - Rule-based suggestions, grammar only
 - Simple admin page for questions
@@ -241,9 +244,9 @@ Every path starts with the language: `/en`, `/th` or `/my`. Example: `/my/dashbo
 | 1 | Project setup, login, three languages | A user can sign up, log in, log out and switch language on every page |
 | 2 | Schema, security rules, seed data | Student A cannot read student B's data or any answer key |
 | 3 | Exam page and lessons | All 18 patterns have a page in three languages, and missing translations fall back to English |
-| 4 | Practice flow | A 10-question session saves every attempt with result and time |
+| 4 | Practice flow | A 10-question session saves every attempt with result and time. Mistakes come back after 1, 3 and 7 days. A mock test ends by itself after 30 minutes |
 | 5 | SQL views | Results match hand-calculated sample data |
-| 6 | Dashboard | Works with no data, little data and 30 days of data, on phone and desktop |
+| 6 | Dashboard | Works with no data, little data and 30 days of data, on phone and desktop. The daily plan, fish shop and crown use the real answers |
 | 7 | Suggestions | Tests cover every rule in section 11 |
 | 8 | Admin page | An admin can add, review and publish a question, and see which translations are missing |
 | 9 | Deploy | A new user can complete the core loop on the live site |

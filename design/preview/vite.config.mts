@@ -1,5 +1,6 @@
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
+import { getSets, withoutAnswers } from "../../content/sets.mjs";
 
 const at = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -7,6 +8,12 @@ const at = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 export default defineConfig({
   root: at("."),
   base: "./",
+  // Gives the preview the practice questions with every answer removed.
+  plugins: [{
+    name: "practice",
+    resolveId: (id) => (id === "virtual:practice" ? "\0practice" : undefined),
+    load: (id) => (id === "\0practice" ? `export default ${JSON.stringify(withoutAnswers(getSets()))}` : undefined),
+  }],
   build: { outDir: at("./dist"), emptyOutDir: true, assetsInlineLimit: 0 },
   resolve: {
     alias: [

@@ -15,6 +15,7 @@ import { StudentHome } from "../../src/components/student-home";
 import { card, link } from "../../src/components/ui";
 import Image from "./fake/image";
 import { Link } from "./fake/navigation";
+import { Practice } from "./practice";
 import { get, go, newProfile, set, useStore } from "./fake/store";
 
 const messages = { en, th, my };
@@ -40,7 +41,7 @@ function PreviewBar() {
     <aside lang="en" className="bg-ink px-4 py-2 text-white">
       <p className="text-center text-sm">Preview: accounts are pretend and nothing is saved or sent. Please don&apos;t type a real password.</p>
       <nav aria-label="Preview pages" className="flex justify-start gap-1 overflow-x-auto sm:justify-center">
-        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/learn", "Lessons (draft)"], ["/dashboard", "Dashboard (picture)"]].map(([to, text]) => (
+        {[["/", "Home"], ["/choose-buddy", "Choose buddy"], ["/settings", "Settings"], ["/practise", "Practise"], ["/learn", "Lessons (draft)"], ["/dashboard", "Dashboard (picture)"]].map(([to, text]) => (
           <button key={to} type="button" aria-current={path === to ? "page" : undefined} onClick={() => open(to)} className={item}>{text}</button>
         ))}
       </nav>
@@ -121,6 +122,7 @@ function Page() {
     case "/signup": return <PageShell width="form"><AuthForm key="signup" mode="signup" /></PageShell>;
     case "/forgot-password": return <PageShell width="form"><AuthForm key="forgot" mode="forgot" /></PageShell>;
     case "/reset-password": return <PageShell width="form" loggedIn><AuthForm key="reset" mode="reset" /></PageShell>;
+    case "/practise": return <PageShell loggedIn={!!profile}><Practice /></PageShell>;
     case "/learn": return <PageShell loggedIn={!!profile}><Lessons /></PageShell>;
     case "/dashboard": return (
       <PageShell width="wide" loggedIn={!!profile}>

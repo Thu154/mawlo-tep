@@ -33,6 +33,7 @@
 | 2026-12-23 | The Reading set is now 15 cloze, 5 short-text and 40 long-text questions. Two spare short texts are extra practice | This replaces our own 15, 15 and 30 estimate. It matches the cuprep mock exam, which is not official |
 | 2026-12-23 | Listening practice joins Version 1 as written scripts, with no audio: 15 short dialogues, 9 questions on long dialogues and 6 on talks | The owner asked for it. Reading a script trains the question types but not the ear, so pages must say that it is not the same as the real test |
 | 2026-12-23 | The private preview shows draft questions with every answer removed. The student copies a code and `content/mark.mjs` marks it | The preview has no server, and answers must never reach the browser before submitting |
+| 2026-12-23 | Two practice modes: list and flashcards. The flashcard turns over only after the server has saved an answer | The owner asked for it. Showing the answer first would break the rule about answers in the browser |
 
 ## To do before the site goes live (milestone 9)
 

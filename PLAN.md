@@ -41,6 +41,7 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Exam structure page
 - Lessons for each grammar pattern
 - Error identification practice with explanations
+- Two practice modes: list (all questions on one page) and flashcards (one at a time, the card turns over after an answer)
 - Reading practice: cloze and passages (moved from Version 2 on 23 December 2026)
 - Listening practice with written scripts and no audio (moved from Version 3 on 23 December 2026)
 - Every attempt saved

@@ -26,4 +26,6 @@ Test emails do not leave your computer. Read them at http://localhost:54324
 | `node content/check-questions.mjs` | The question file |
 | `node content/check-lessons.mjs` | The lesson file |
 
+To build the clickable preview, run `npx vite build --config design/preview/vite.config.mts`.
+
 `npm test` and `npm run test:e2e` need the local database.

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fdf4e8;
+  --color-mint: #dcefe6;
+  --color-ink: #3b2a2a;
+  --color-soft: #6d5a56;
+  --color-line: #d9c9bd;
+  --color-teal: #237566;
+  --color-teal-dark: #1a5c50;
+  --color-max: #ee9846;
+  --color-heart: #ff7f8e;
+  --color-alert: #b3263a;
+  --font-body: var(--font-noto), var(--font-thai), var(--font-myanmar), sans-serif;
+  --font-cute: var(--font-fredoka), var(--font-thai), var(--font-myanmar), sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: linear-gradient(var(--color-mint), var(--color-cream) 75%);
+  min-height: 100dvh;
+}
+
+/* Thai and Burmese stack marks above and below letters, so lines need more room. */
+:lang(th) body, :lang(th) :is(h1, p, label, button, a) { line-height: 1.7; }
+:lang(my) body, :lang(my) :is(h1, p, label, button, a) { line-height: 1.95; }
+
+:lang(my) h1 { font-size: 1.5rem; }
+
+:focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; }
+
+.paw { transition: transform 320ms cubic-bezier(0.3, 1.4, 0.5, 1); }
+.cat { transition: transform 400ms cubic-bezier(0.3, 1.4, 0.5, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .paw, .cat { transition: none; }
+}
+
+/* Text boxes show focus with their own coloured border and a soft glow. */
+input:focus-visible { outline: none; box-shadow: 0 0 0 4px rgb(35 117 102 / 0.22); }

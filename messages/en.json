@@ -1,0 +1,34 @@
+{
+  "site": {
+    "name": "Mawlo TEP",
+    "description": "Practise CU-TEP grammar with Max and Milo.",
+    "disclaimer": "Mawlo TEP is an independent study tool. It is not affiliated with Chulalongkorn University.",
+    "language": "Language"
+  },
+  "login": {
+    "title": "Welcome back!",
+    "subtitle": "Log in to study with your friends.",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "forgot": "Forgot password?",
+    "submit": "Log in",
+    "noAccount": "New here?",
+    "signUp": "Create an account",
+    "emailInvalid": "Enter a full email address, like name@example.com.",
+    "passwordMissing": "Enter your password.",
+    "notConnected": "This page is a design preview. Login is not connected yet."
+  },
+  "buddy": {
+    "max": "Max",
+    "milo": "Milo",
+    "login": {
+      "idle": "Hi hi hi! You came! Let's study together!",
+      "email": "Take your time. We're right here.",
+      "password": "We're not looking! Promise!",
+      "peek": "Oops... I saw a tiny bit. I'll forget it!",
+      "error": "That's okay. Let's check it once more."
+    }
+  }
+}

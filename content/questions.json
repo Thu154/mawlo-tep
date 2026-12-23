@@ -1,0 +1,4422 @@
+[
+  {
+    "id": "WORD_FORM-001",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "The [rapid] [grow] of online shopping has [changed] the way people [buy] everyday goods.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "rapid"
+      },
+      {
+        "position": 2,
+        "text": "grow"
+      },
+      {
+        "position": 3,
+        "text": "changed"
+      },
+      {
+        "position": 4,
+        "text": "buy"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "growth",
+    "corrected_sentence": "The rapid growth of online shopping has changed the way people buy everyday goods.",
+    "explanation": {
+      "en": "After the adjective \"rapid\", a noun is needed. \"Grow\" is a verb; the noun is \"growth\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-002",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "The new medicine proved [high] [effective] in [reducing] pain among [older] patients.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "high"
+      },
+      {
+        "position": 2,
+        "text": "effective"
+      },
+      {
+        "position": 3,
+        "text": "reducing"
+      },
+      {
+        "position": 4,
+        "text": "older"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "highly",
+    "corrected_sentence": "The new medicine proved highly effective in reducing pain among older patients.",
+    "explanation": {
+      "en": "An adverb is needed before the adjective \"effective\", so use \"highly\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-003",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "[Engineers] must [consider] the [strong] of each material before [designing] a bridge.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Engineers"
+      },
+      {
+        "position": 2,
+        "text": "consider"
+      },
+      {
+        "position": 3,
+        "text": "strong"
+      },
+      {
+        "position": 4,
+        "text": "designing"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "strength",
+    "corrected_sentence": "Engineers must consider the strength of each material before designing a bridge.",
+    "explanation": {
+      "en": "After \"the\" and before \"of\", a noun is needed. The noun form of \"strong\" is \"strength\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-004",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "The museum offers [free] admission, which makes it [particularly] [attraction] to [young] visitors.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "free"
+      },
+      {
+        "position": 2,
+        "text": "particularly"
+      },
+      {
+        "position": 3,
+        "text": "attraction"
+      },
+      {
+        "position": 4,
+        "text": "young"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "attractive",
+    "corrected_sentence": "The museum offers free admission, which makes it particularly attractive to young visitors.",
+    "explanation": {
+      "en": "\"Make it\" is followed by an adjective here. The adjective is \"attractive\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-005",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 2,
+    "prompt": "Despite its [small] size, the company has become [remarkably] [successful] in an extremely [competition] market.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "small"
+      },
+      {
+        "position": 2,
+        "text": "remarkably"
+      },
+      {
+        "position": 3,
+        "text": "successful"
+      },
+      {
+        "position": 4,
+        "text": "competition"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "competitive",
+    "corrected_sentence": "Despite its small size, the company has become remarkably successful in an extremely competitive market.",
+    "explanation": {
+      "en": "An adjective is needed before the noun \"market\". The adjective is \"competitive\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-006",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "The [committee] made its [final] [decide] after [carefully] reviewing all the applications.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "committee"
+      },
+      {
+        "position": 2,
+        "text": "final"
+      },
+      {
+        "position": 3,
+        "text": "decide"
+      },
+      {
+        "position": 4,
+        "text": "carefully"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "decision",
+    "corrected_sentence": "The committee made its final decision after carefully reviewing all the applications.",
+    "explanation": {
+      "en": "After \"its final\", a noun is needed. \"Decide\" is a verb; the noun is \"decision\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-007",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 2,
+    "prompt": "Scientists [warn] that the [loss] of forests will [serious] affect the [global] climate.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "warn"
+      },
+      {
+        "position": 2,
+        "text": "loss"
+      },
+      {
+        "position": 3,
+        "text": "serious"
+      },
+      {
+        "position": 4,
+        "text": "global"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "seriously",
+    "corrected_sentence": "Scientists warn that the loss of forests will seriously affect the global climate.",
+    "explanation": {
+      "en": "An adverb is needed to describe the verb \"affect\", so use \"seriously\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-008",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "The [lecturer] spoke so [quiet] that students in the [back] row could [barely] hear her.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "lecturer"
+      },
+      {
+        "position": 2,
+        "text": "quiet"
+      },
+      {
+        "position": 3,
+        "text": "back"
+      },
+      {
+        "position": 4,
+        "text": "barely"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "quietly",
+    "corrected_sentence": "The lecturer spoke so quietly that students in the back row could barely hear her.",
+    "explanation": {
+      "en": "An adverb is needed to describe how she spoke, so use \"quietly\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-009",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 1,
+    "prompt": "[Regular] exercise can [improve] both mental [well-being] and physical [healthy].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Regular"
+      },
+      {
+        "position": 2,
+        "text": "improve"
+      },
+      {
+        "position": 3,
+        "text": "well-being"
+      },
+      {
+        "position": 4,
+        "text": "healthy"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "health",
+    "corrected_sentence": "Regular exercise can improve both mental well-being and physical health.",
+    "explanation": {
+      "en": "After the adjective \"physical\", a noun is needed. The noun is \"health\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "WORD_FORM-010",
+    "section": "WRITING",
+    "pattern": "WORD_FORM",
+    "difficulty": 2,
+    "prompt": "The report [provides] a [detailed] [analysis] of the [economy] effects of tourism.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "provides"
+      },
+      {
+        "position": 2,
+        "text": "detailed"
+      },
+      {
+        "position": 3,
+        "text": "analysis"
+      },
+      {
+        "position": 4,
+        "text": "economy"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "economic",
+    "corrected_sentence": "The report provides a detailed analysis of the economic effects of tourism.",
+    "explanation": {
+      "en": "An adjective is needed before \"effects\". The adjective meaning \"related to the economy\" is \"economic\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-001",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 2,
+    "prompt": "The [quality] of the products [sold] in these shops [have] improved [considerably].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "quality"
+      },
+      {
+        "position": 2,
+        "text": "sold"
+      },
+      {
+        "position": 3,
+        "text": "have"
+      },
+      {
+        "position": 4,
+        "text": "considerably"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "has",
+    "corrected_sentence": "The quality of the products sold in these shops has improved considerably.",
+    "explanation": {
+      "en": "The subject is \"quality\", which is singular, not \"products\". Use \"has\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-002",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 1,
+    "prompt": "Each of the [students] [are] required to [submit] a report [by] Friday.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "students"
+      },
+      {
+        "position": 2,
+        "text": "are"
+      },
+      {
+        "position": 3,
+        "text": "submit"
+      },
+      {
+        "position": 4,
+        "text": "by"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "is",
+    "corrected_sentence": "Each of the students is required to submit a report by Friday.",
+    "explanation": {
+      "en": "\"Each\" is singular, so it takes \"is\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-003",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 2,
+    "prompt": "The number of [foreign] [tourists] [visiting] the island [increase] every year.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "foreign"
+      },
+      {
+        "position": 2,
+        "text": "tourists"
+      },
+      {
+        "position": 3,
+        "text": "visiting"
+      },
+      {
+        "position": 4,
+        "text": "increase"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "increases",
+    "corrected_sentence": "The number of foreign tourists visiting the island increases every year.",
+    "explanation": {
+      "en": "\"The number of\" takes a singular verb, so use \"increases\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-004",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 3,
+    "prompt": "Neither the teacher nor the [students] [was] [aware] of the [change] in the schedule.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "students"
+      },
+      {
+        "position": 2,
+        "text": "was"
+      },
+      {
+        "position": 3,
+        "text": "aware"
+      },
+      {
+        "position": 4,
+        "text": "change"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "were",
+    "corrected_sentence": "Neither the teacher nor the students were aware of the change in the schedule.",
+    "explanation": {
+      "en": "With \"neither ... nor\", the verb agrees with the nearer subject. \"Students\" is plural, so use \"were\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-005",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 1,
+    "prompt": "There [is] [several] [reasons] why the project was [delayed].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is"
+      },
+      {
+        "position": 2,
+        "text": "several"
+      },
+      {
+        "position": 3,
+        "text": "reasons"
+      },
+      {
+        "position": 4,
+        "text": "delayed"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "are",
+    "corrected_sentence": "There are several reasons why the project was delayed.",
+    "explanation": {
+      "en": "After \"there\", the verb agrees with the noun that follows. \"Reasons\" is plural, so use \"are\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-006",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 2,
+    "prompt": "Physics [are] [considered] one of the [most] [difficult] subjects in secondary school.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "are"
+      },
+      {
+        "position": 2,
+        "text": "considered"
+      },
+      {
+        "position": 3,
+        "text": "most"
+      },
+      {
+        "position": 4,
+        "text": "difficult"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "is",
+    "corrected_sentence": "Physics is considered one of the most difficult subjects in secondary school.",
+    "explanation": {
+      "en": "\"Physics\" ends in -s but is a singular subject name, so use \"is\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-007",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 3,
+    "prompt": "The [scientist], together with her [assistants], [are] studying the [effects] of noise on birds.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "scientist"
+      },
+      {
+        "position": 2,
+        "text": "assistants"
+      },
+      {
+        "position": 3,
+        "text": "are"
+      },
+      {
+        "position": 4,
+        "text": "effects"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "is",
+    "corrected_sentence": "The scientist, together with her assistants, is studying the effects of noise on birds.",
+    "explanation": {
+      "en": "\"Together with ...\" does not change the subject. \"Scientist\" is singular, so use \"is\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-008",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 2,
+    "prompt": "One of the [main] [causes] of air [pollution] [are] the burning of fossil fuels.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "main"
+      },
+      {
+        "position": 2,
+        "text": "causes"
+      },
+      {
+        "position": 3,
+        "text": "pollution"
+      },
+      {
+        "position": 4,
+        "text": "are"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "is",
+    "corrected_sentence": "One of the main causes of air pollution is the burning of fossil fuels.",
+    "explanation": {
+      "en": "The subject is \"one\", which is singular, so use \"is\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-009",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 1,
+    "prompt": "Nobody in the two [departments] [know] [who] [approved] the payment.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "departments"
+      },
+      {
+        "position": 2,
+        "text": "know"
+      },
+      {
+        "position": 3,
+        "text": "who"
+      },
+      {
+        "position": 4,
+        "text": "approved"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "knows",
+    "corrected_sentence": "Nobody in the two departments knows who approved the payment.",
+    "explanation": {
+      "en": "\"Nobody\" is singular, so use \"knows\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "SV_AGREE-010",
+    "section": "WRITING",
+    "pattern": "SV_AGREE",
+    "difficulty": 3,
+    "prompt": "What surprises most [visitors] is that the [cost] of museum tickets [in] the city [remain] low.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "visitors"
+      },
+      {
+        "position": 2,
+        "text": "cost"
+      },
+      {
+        "position": 3,
+        "text": "in"
+      },
+      {
+        "position": 4,
+        "text": "remain"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "remains",
+    "corrected_sentence": "What surprises most visitors is that the cost of museum tickets in the city remains low.",
+    "explanation": {
+      "en": "The subject of the final verb is \"cost\", which is singular, so use \"remains\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-001",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "The company [has opened] its [first] overseas branch in 2015 and [has expanded] [steadily] since then.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "has opened"
+      },
+      {
+        "position": 2,
+        "text": "first"
+      },
+      {
+        "position": 3,
+        "text": "has expanded"
+      },
+      {
+        "position": 4,
+        "text": "steadily"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "opened",
+    "corrected_sentence": "The company opened its first overseas branch in 2015 and has expanded steadily since then.",
+    "explanation": {
+      "en": "\"In 2015\" is a finished past time, so use the past simple \"opened\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-002",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "When the fire [started], most of the [workers] [have] already [left] the building.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "started"
+      },
+      {
+        "position": 2,
+        "text": "workers"
+      },
+      {
+        "position": 3,
+        "text": "have"
+      },
+      {
+        "position": 4,
+        "text": "left"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "had",
+    "corrected_sentence": "When the fire started, most of the workers had already left the building.",
+    "explanation": {
+      "en": "They left before another past event, so use the past perfect: \"had left\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-003",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 3,
+    "prompt": "By the time the guests [arrive] [tomorrow], we [finished] [preparing] the food.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "arrive"
+      },
+      {
+        "position": 2,
+        "text": "tomorrow"
+      },
+      {
+        "position": 3,
+        "text": "finished"
+      },
+      {
+        "position": 4,
+        "text": "preparing"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "will have finished",
+    "corrected_sentence": "By the time the guests arrive tomorrow, we will have finished preparing the food.",
+    "explanation": {
+      "en": "\"By the time\" with a future point needs the future perfect: \"will have finished\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-004",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "Water [boiled] at a [lower] temperature [when] air pressure [decreases].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "boiled"
+      },
+      {
+        "position": 2,
+        "text": "lower"
+      },
+      {
+        "position": 3,
+        "text": "when"
+      },
+      {
+        "position": 4,
+        "text": "decreases"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "boils",
+    "corrected_sentence": "Water boils at a lower temperature when air pressure decreases.",
+    "explanation": {
+      "en": "This is a general scientific fact, so use the present simple \"boils\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-005",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "She [is working] at this hospital [since] 2018 and [knows] most of the [staff].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is working"
+      },
+      {
+        "position": 2,
+        "text": "since"
+      },
+      {
+        "position": 3,
+        "text": "knows"
+      },
+      {
+        "position": 4,
+        "text": "staff"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "has worked",
+    "corrected_sentence": "She has worked at this hospital since 2018 and knows most of the staff.",
+    "explanation": {
+      "en": "\"Since 2018\" describes a period from the past until now, so use the present perfect: \"has worked\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-006",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 1,
+    "prompt": "The [researchers] [were analysing] the samples when the power suddenly [goes] out [last] night.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "researchers"
+      },
+      {
+        "position": 2,
+        "text": "were analysing"
+      },
+      {
+        "position": 3,
+        "text": "goes"
+      },
+      {
+        "position": 4,
+        "text": "last"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "went",
+    "corrected_sentence": "The researchers were analysing the samples when the power suddenly went out last night.",
+    "explanation": {
+      "en": "\"Last night\" is past, so use the past simple \"went\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-007",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "[Students] who [miss] the exam [next] week [had] to take it again in March.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Students"
+      },
+      {
+        "position": 2,
+        "text": "miss"
+      },
+      {
+        "position": 3,
+        "text": "next"
+      },
+      {
+        "position": 4,
+        "text": "had"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "will have",
+    "corrected_sentence": "Students who miss the exam next week will have to take it again in March.",
+    "explanation": {
+      "en": "\"Next week\" is in the future, so use \"will have to\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-008",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "[Over] the past [decade], the city's [population] [grows] by nearly twenty percent.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Over"
+      },
+      {
+        "position": 2,
+        "text": "decade"
+      },
+      {
+        "position": 3,
+        "text": "population"
+      },
+      {
+        "position": 4,
+        "text": "grows"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "has grown",
+    "corrected_sentence": "Over the past decade, the city's population has grown by nearly twenty percent.",
+    "explanation": {
+      "en": "\"Over the past decade\" connects the past to now, so use the present perfect \"has grown\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-009",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 1,
+    "prompt": "Mr. Lee [usually] [takes] the train to work, but [yesterday] he [drives].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "usually"
+      },
+      {
+        "position": 2,
+        "text": "takes"
+      },
+      {
+        "position": 3,
+        "text": "yesterday"
+      },
+      {
+        "position": 4,
+        "text": "drives"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "drove",
+    "corrected_sentence": "Mr. Lee usually takes the train to work, but yesterday he drove.",
+    "explanation": {
+      "en": "\"Yesterday\" is past, so use the past simple \"drove\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "TENSE-010",
+    "section": "WRITING",
+    "pattern": "TENSE",
+    "difficulty": 2,
+    "prompt": "As soon as the rain [will stop], the players [will return] to the field and [continue] [the match].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "will stop"
+      },
+      {
+        "position": 2,
+        "text": "will return"
+      },
+      {
+        "position": 3,
+        "text": "continue"
+      },
+      {
+        "position": 4,
+        "text": "the match"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "stops",
+    "corrected_sentence": "As soon as the rain stops, the players will return to the field and continue the match.",
+    "explanation": {
+      "en": "After \"as soon as\", use the present simple for a future event: \"stops\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-001",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 1,
+    "prompt": "The [novel] was [wrote] by a [young] author who [lives] in Chiang Mai.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "novel"
+      },
+      {
+        "position": 2,
+        "text": "wrote"
+      },
+      {
+        "position": 3,
+        "text": "young"
+      },
+      {
+        "position": 4,
+        "text": "lives"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "written",
+    "corrected_sentence": "The novel was written by a young author who lives in Chiang Mai.",
+    "explanation": {
+      "en": "The passive uses \"be\" plus the past participle. The past participle of \"write\" is \"written\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-002",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 1,
+    "prompt": "The [results] of the [local] election [will] [announce] tomorrow morning.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "results"
+      },
+      {
+        "position": 2,
+        "text": "local"
+      },
+      {
+        "position": 3,
+        "text": "will"
+      },
+      {
+        "position": 4,
+        "text": "announce"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "be announced",
+    "corrected_sentence": "The results of the local election will be announced tomorrow morning.",
+    "explanation": {
+      "en": "Results do not announce anything; someone announces them. Use the passive \"will be announced\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-003",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 1,
+    "prompt": "The [ancient] temple [visits] every year [by] [thousands] of tourists.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "ancient"
+      },
+      {
+        "position": 2,
+        "text": "visits"
+      },
+      {
+        "position": 3,
+        "text": "by"
+      },
+      {
+        "position": 4,
+        "text": "thousands"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "is visited",
+    "corrected_sentence": "The ancient temple is visited every year by thousands of tourists.",
+    "explanation": {
+      "en": "The temple receives the action, so use the passive \"is visited\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-004",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 3,
+    "prompt": "Several [trees] [were fallen] [during] the [heavy] storm last night.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "trees"
+      },
+      {
+        "position": 2,
+        "text": "were fallen"
+      },
+      {
+        "position": 3,
+        "text": "during"
+      },
+      {
+        "position": 4,
+        "text": "heavy"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "fell",
+    "corrected_sentence": "Several trees fell during the heavy storm last night.",
+    "explanation": {
+      "en": "\"Fall\" has no object, so it is not used in the passive. Use the past simple \"fell\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-005",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 2,
+    "prompt": "The [accident] [was happened] [because] the driver was [using] his phone.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "accident"
+      },
+      {
+        "position": 2,
+        "text": "was happened"
+      },
+      {
+        "position": 3,
+        "text": "because"
+      },
+      {
+        "position": 4,
+        "text": "using"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "happened",
+    "corrected_sentence": "The accident happened because the driver was using his phone.",
+    "explanation": {
+      "en": "\"Happen\" has no object, so it cannot be passive. Use \"happened\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-006",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 1,
+    "prompt": "All [laboratory] equipment must [be] [store] in a [locked] cabinet.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "laboratory"
+      },
+      {
+        "position": 2,
+        "text": "be"
+      },
+      {
+        "position": 3,
+        "text": "store"
+      },
+      {
+        "position": 4,
+        "text": "locked"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "stored",
+    "corrected_sentence": "All laboratory equipment must be stored in a locked cabinet.",
+    "explanation": {
+      "en": "After \"must be\" in the passive, use the past participle \"stored\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-007",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 2,
+    "prompt": "The bridge, [which] [built] in 1920, is [still] [used] by local people.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "which"
+      },
+      {
+        "position": 2,
+        "text": "built"
+      },
+      {
+        "position": 3,
+        "text": "still"
+      },
+      {
+        "position": 4,
+        "text": "used"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "was built",
+    "corrected_sentence": "The bridge, which was built in 1920, is still used by local people.",
+    "explanation": {
+      "en": "The bridge received the action, so the relative clause needs the passive \"was built\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-008",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 1,
+    "prompt": "English [is speaking] [as] a second language in [many] [countries].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is speaking"
+      },
+      {
+        "position": 2,
+        "text": "as"
+      },
+      {
+        "position": 3,
+        "text": "many"
+      },
+      {
+        "position": 4,
+        "text": "countries"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "is spoken",
+    "corrected_sentence": "English is spoken as a second language in many countries.",
+    "explanation": {
+      "en": "English does not speak; people speak it. Use the passive \"is spoken\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-009",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 2,
+    "prompt": "While the [main] road [was] [repairing], drivers had to use a [longer] route.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "main"
+      },
+      {
+        "position": 2,
+        "text": "was"
+      },
+      {
+        "position": 3,
+        "text": "repairing"
+      },
+      {
+        "position": 4,
+        "text": "longer"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "being repaired",
+    "corrected_sentence": "While the main road was being repaired, drivers had to use a longer route.",
+    "explanation": {
+      "en": "The road received the action, so use the past continuous passive: \"was being repaired\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PASSIVE-010",
+    "section": "WRITING",
+    "pattern": "PASSIVE",
+    "difficulty": 3,
+    "prompt": "The [new] library, which was [designed] by a famous architect, is [expected] to [complete] next year.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "new"
+      },
+      {
+        "position": 2,
+        "text": "designed"
+      },
+      {
+        "position": 3,
+        "text": "expected"
+      },
+      {
+        "position": 4,
+        "text": "complete"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "be completed",
+    "corrected_sentence": "The new library, which was designed by a famous architect, is expected to be completed next year.",
+    "explanation": {
+      "en": "Someone completes the library, so use the passive infinitive \"to be completed\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-001",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 1,
+    "prompt": "[Many] people [avoid] [to drive] in the city centre during [rush hour].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Many"
+      },
+      {
+        "position": 2,
+        "text": "avoid"
+      },
+      {
+        "position": 3,
+        "text": "to drive"
+      },
+      {
+        "position": 4,
+        "text": "rush hour"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "driving",
+    "corrected_sentence": "Many people avoid driving in the city centre during rush hour.",
+    "explanation": {
+      "en": "\"Avoid\" is followed by a gerund (-ing), so use \"driving\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-002",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 1,
+    "prompt": "The [government] has [decided] [increasing] the budget for [public] health.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "government"
+      },
+      {
+        "position": 2,
+        "text": "decided"
+      },
+      {
+        "position": 3,
+        "text": "increasing"
+      },
+      {
+        "position": 4,
+        "text": "public"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "to increase",
+    "corrected_sentence": "The government has decided to increase the budget for public health.",
+    "explanation": {
+      "en": "\"Decide\" is followed by a to-infinitive, so use \"to increase\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-003",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 1,
+    "prompt": "[Learn] a new language [requires] [patience] and [regular] practice.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Learn"
+      },
+      {
+        "position": 2,
+        "text": "requires"
+      },
+      {
+        "position": 3,
+        "text": "patience"
+      },
+      {
+        "position": 4,
+        "text": "regular"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Learning",
+    "corrected_sentence": "Learning a new language requires patience and regular practice.",
+    "explanation": {
+      "en": "A gerund is needed as the subject of the sentence, so use \"Learning\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-004",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 1,
+    "prompt": "She is [interested] in [apply] for a [scholarship] to study [abroad].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "interested"
+      },
+      {
+        "position": 2,
+        "text": "apply"
+      },
+      {
+        "position": 3,
+        "text": "scholarship"
+      },
+      {
+        "position": 4,
+        "text": "abroad"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "applying",
+    "corrected_sentence": "She is interested in applying for a scholarship to study abroad.",
+    "explanation": {
+      "en": "After a preposition such as \"in\", use a gerund: \"applying\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-005",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "The [doctor] [advised] him [stop] smoking [immediately].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "doctor"
+      },
+      {
+        "position": 2,
+        "text": "advised"
+      },
+      {
+        "position": 3,
+        "text": "stop"
+      },
+      {
+        "position": 4,
+        "text": "immediately"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "to stop",
+    "corrected_sentence": "The doctor advised him to stop smoking immediately.",
+    "explanation": {
+      "en": "\"Advise someone\" is followed by a to-infinitive, so use \"to stop\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-006",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "We are looking forward to [meet] the [new] director [at] the conference [next] month.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "meet"
+      },
+      {
+        "position": 2,
+        "text": "new"
+      },
+      {
+        "position": 3,
+        "text": "at"
+      },
+      {
+        "position": 4,
+        "text": "next"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "meeting",
+    "corrected_sentence": "We are looking forward to meeting the new director at the conference next month.",
+    "explanation": {
+      "en": "In \"look forward to\", \"to\" is a preposition, so it is followed by a gerund: \"meeting\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-007",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "The teacher [made] the students [to rewrite] their essays because they [contained] too [many] mistakes.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "made"
+      },
+      {
+        "position": 2,
+        "text": "to rewrite"
+      },
+      {
+        "position": 3,
+        "text": "contained"
+      },
+      {
+        "position": 4,
+        "text": "many"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "rewrite",
+    "corrected_sentence": "The teacher made the students rewrite their essays because they contained too many mistakes.",
+    "explanation": {
+      "en": "\"Make someone\" is followed by the base verb without \"to\", so use \"rewrite\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-008",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "[Although] he finished [writing] the report on time, he [failed] [sending] it to his manager.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Although"
+      },
+      {
+        "position": 2,
+        "text": "writing"
+      },
+      {
+        "position": 3,
+        "text": "failed"
+      },
+      {
+        "position": 4,
+        "text": "sending"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "to send",
+    "corrected_sentence": "Although he finished writing the report on time, he failed to send it to his manager.",
+    "explanation": {
+      "en": "\"Fail\" is followed by a to-infinitive, so use \"to send\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-009",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "It is [worth] [to visit] the [old] market [early] in the morning.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "worth"
+      },
+      {
+        "position": 2,
+        "text": "to visit"
+      },
+      {
+        "position": 3,
+        "text": "old"
+      },
+      {
+        "position": 4,
+        "text": "early"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "visiting",
+    "corrected_sentence": "It is worth visiting the old market early in the morning.",
+    "explanation": {
+      "en": "\"Worth\" is followed by a gerund, so use \"visiting\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "GER_INF-010",
+    "section": "WRITING",
+    "pattern": "GER_INF",
+    "difficulty": 2,
+    "prompt": "The [new] software [enables] [users] [sharing] large files quickly.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "new"
+      },
+      {
+        "position": 2,
+        "text": "enables"
+      },
+      {
+        "position": 3,
+        "text": "users"
+      },
+      {
+        "position": 4,
+        "text": "sharing"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "to share",
+    "corrected_sentence": "The new software enables users to share large files quickly.",
+    "explanation": {
+      "en": "\"Enable someone\" is followed by a to-infinitive, so use \"to share\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-001",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 1,
+    "prompt": "The audience was [boring] because the [speech] was [too] [long].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "boring"
+      },
+      {
+        "position": 2,
+        "text": "speech"
+      },
+      {
+        "position": 3,
+        "text": "too"
+      },
+      {
+        "position": 4,
+        "text": "long"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "bored",
+    "corrected_sentence": "The audience was bored because the speech was too long.",
+    "explanation": {
+      "en": "Use the -ed form for how people feel: the audience was \"bored\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-002",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 1,
+    "prompt": "The [results] of the experiment were so [surprised] that the team [repeated] it [twice].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "results"
+      },
+      {
+        "position": 2,
+        "text": "surprised"
+      },
+      {
+        "position": 3,
+        "text": "repeated"
+      },
+      {
+        "position": 4,
+        "text": "twice"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "surprising",
+    "corrected_sentence": "The results of the experiment were so surprising that the team repeated it twice.",
+    "explanation": {
+      "en": "Use the -ing form for something that causes a feeling: the results were \"surprising\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-003",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 1,
+    "prompt": "The [man] [stand] near the door [is] the [owner] of the restaurant.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "man"
+      },
+      {
+        "position": 2,
+        "text": "stand"
+      },
+      {
+        "position": 3,
+        "text": "is"
+      },
+      {
+        "position": 4,
+        "text": "owner"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "standing",
+    "corrected_sentence": "The man standing near the door is the owner of the restaurant.",
+    "explanation": {
+      "en": "A present participle is needed to describe the man: \"standing near the door\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-004",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 2,
+    "prompt": "Products [making] in this factory [are] [exported] to [over] thirty countries.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "making"
+      },
+      {
+        "position": 2,
+        "text": "are"
+      },
+      {
+        "position": 3,
+        "text": "exported"
+      },
+      {
+        "position": 4,
+        "text": "over"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "made",
+    "corrected_sentence": "Products made in this factory are exported to over thirty countries.",
+    "explanation": {
+      "en": "The products receive the action, so use the past participle \"made\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-005",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 2,
+    "prompt": "[Writing] in [simple] English, the book is [suitable] for [beginners].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Writing"
+      },
+      {
+        "position": 2,
+        "text": "simple"
+      },
+      {
+        "position": 3,
+        "text": "suitable"
+      },
+      {
+        "position": 4,
+        "text": "beginners"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Written",
+    "corrected_sentence": "Written in simple English, the book is suitable for beginners.",
+    "explanation": {
+      "en": "The book was written by someone, so use the past participle \"Written\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-006",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 2,
+    "prompt": "Having [finish] the [test], the students [left] the room [quietly].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "finish"
+      },
+      {
+        "position": 2,
+        "text": "test"
+      },
+      {
+        "position": 3,
+        "text": "left"
+      },
+      {
+        "position": 4,
+        "text": "quietly"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "finished",
+    "corrected_sentence": "Having finished the test, the students left the room quietly.",
+    "explanation": {
+      "en": "\"Having\" is followed by a past participle, so use \"finished\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-007",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 1,
+    "prompt": "The [injuring] passengers were [taken] to the [nearest] hospital [by] helicopter.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "injuring"
+      },
+      {
+        "position": 2,
+        "text": "taken"
+      },
+      {
+        "position": 3,
+        "text": "nearest"
+      },
+      {
+        "position": 4,
+        "text": "by"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "injured",
+    "corrected_sentence": "The injured passengers were taken to the nearest hospital by helicopter.",
+    "explanation": {
+      "en": "The passengers received the injuries, so use the past participle \"injured\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-008",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 2,
+    "prompt": "The [scientist] [published] a paper [described] a new [method] of recycling plastic.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "scientist"
+      },
+      {
+        "position": 2,
+        "text": "published"
+      },
+      {
+        "position": 3,
+        "text": "described"
+      },
+      {
+        "position": 4,
+        "text": "method"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "describing",
+    "corrected_sentence": "The scientist published a paper describing a new method of recycling plastic.",
+    "explanation": {
+      "en": "The paper does the describing, so use the present participle \"describing\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-009",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 2,
+    "prompt": "The police [are] [looking] for a car [stealing] from the hotel car park [on] Monday.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "are"
+      },
+      {
+        "position": 2,
+        "text": "looking"
+      },
+      {
+        "position": 3,
+        "text": "stealing"
+      },
+      {
+        "position": 4,
+        "text": "on"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "stolen",
+    "corrected_sentence": "The police are looking for a car stolen from the hotel car park on Monday.",
+    "explanation": {
+      "en": "The car received the action, so use the past participle \"stolen\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PARTICIPLE-010",
+    "section": "WRITING",
+    "pattern": "PARTICIPLE",
+    "difficulty": 1,
+    "prompt": "After a long day, the [children] [felt] [tired] but [exciting] about the next trip.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "children"
+      },
+      {
+        "position": 2,
+        "text": "felt"
+      },
+      {
+        "position": 3,
+        "text": "tired"
+      },
+      {
+        "position": 4,
+        "text": "exciting"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "excited",
+    "corrected_sentence": "After a long day, the children felt tired but excited about the next trip.",
+    "explanation": {
+      "en": "Use the -ed form for how people feel: the children felt \"excited\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-001",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 2,
+    "prompt": "The [manager] asked Anna and [I] to [prepare] the [slides] for the meeting.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "manager"
+      },
+      {
+        "position": 2,
+        "text": "I"
+      },
+      {
+        "position": 3,
+        "text": "prepare"
+      },
+      {
+        "position": 4,
+        "text": "slides"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "me",
+    "corrected_sentence": "The manager asked Anna and me to prepare the slides for the meeting.",
+    "explanation": {
+      "en": "After the verb \"asked\", an object pronoun is needed, so use \"me\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-002",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "The company is [proud] of [it's] [long] history of [helping] local farmers.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "proud"
+      },
+      {
+        "position": 2,
+        "text": "it's"
+      },
+      {
+        "position": 3,
+        "text": "long"
+      },
+      {
+        "position": 4,
+        "text": "helping"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "its",
+    "corrected_sentence": "The company is proud of its long history of helping local farmers.",
+    "explanation": {
+      "en": "\"It's\" means \"it is\". The possessive form is \"its\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-003",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "The children [dressed] [theirselves] before [breakfast] [without] any help.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "dressed"
+      },
+      {
+        "position": 2,
+        "text": "theirselves"
+      },
+      {
+        "position": 3,
+        "text": "breakfast"
+      },
+      {
+        "position": 4,
+        "text": "without"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "themselves",
+    "corrected_sentence": "The children dressed themselves before breakfast without any help.",
+    "explanation": {
+      "en": "The correct reflexive pronoun for \"they\" is \"themselves\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-004",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "My laptop is [older] than [your], but it [still] works [well].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "older"
+      },
+      {
+        "position": 2,
+        "text": "your"
+      },
+      {
+        "position": 3,
+        "text": "still"
+      },
+      {
+        "position": 4,
+        "text": "well"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "yours",
+    "corrected_sentence": "My laptop is older than yours, but it still works well.",
+    "explanation": {
+      "en": "No noun follows, so use the possessive pronoun \"yours\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-005",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 3,
+    "prompt": "The [climate] of northern Thailand is [cooler] than [those] of the southern [provinces].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "climate"
+      },
+      {
+        "position": 2,
+        "text": "cooler"
+      },
+      {
+        "position": 3,
+        "text": "those"
+      },
+      {
+        "position": 4,
+        "text": "provinces"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "that",
+    "corrected_sentence": "The climate of northern Thailand is cooler than that of the southern provinces.",
+    "explanation": {
+      "en": "The pronoun replaces \"the climate\", which is singular, so use \"that\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-006",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "[Him] and his brother [have] [run] the family business [for] ten years.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Him"
+      },
+      {
+        "position": 2,
+        "text": "have"
+      },
+      {
+        "position": 3,
+        "text": "run"
+      },
+      {
+        "position": 4,
+        "text": "for"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "He",
+    "corrected_sentence": "He and his brother have run the family business for ten years.",
+    "explanation": {
+      "en": "A subject pronoun is needed before the verb, so use \"He\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-007",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "If you [see] Maria and Tom, please give [they] [this] message [before] class.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "see"
+      },
+      {
+        "position": 2,
+        "text": "they"
+      },
+      {
+        "position": 3,
+        "text": "this"
+      },
+      {
+        "position": 4,
+        "text": "before"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "them",
+    "corrected_sentence": "If you see Maria and Tom, please give them this message before class.",
+    "explanation": {
+      "en": "After the verb \"give\", an object pronoun is needed, so use \"them\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-008",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 2,
+    "prompt": "Some people [enjoy] spicy food, [while] [other] [prefer] mild dishes.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "enjoy"
+      },
+      {
+        "position": 2,
+        "text": "while"
+      },
+      {
+        "position": 3,
+        "text": "other"
+      },
+      {
+        "position": 4,
+        "text": "prefer"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "others",
+    "corrected_sentence": "Some people enjoy spicy food, while others prefer mild dishes.",
+    "explanation": {
+      "en": "\"Other\" needs a noun after it. Used alone to mean \"other people\", it must be \"others\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-009",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 2,
+    "prompt": "The two [companies] [agreed] to share [its] research in order to [reduce] costs.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "companies"
+      },
+      {
+        "position": 2,
+        "text": "agreed"
+      },
+      {
+        "position": 3,
+        "text": "its"
+      },
+      {
+        "position": 4,
+        "text": "reduce"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "their",
+    "corrected_sentence": "The two companies agreed to share their research in order to reduce costs.",
+    "explanation": {
+      "en": "The pronoun refers to \"two companies\", which is plural, so use \"their\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PRONOUN-010",
+    "section": "WRITING",
+    "pattern": "PRONOUN",
+    "difficulty": 1,
+    "prompt": "My sister and I [usually] [do] the [shopping] by [ourself].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "usually"
+      },
+      {
+        "position": 2,
+        "text": "do"
+      },
+      {
+        "position": 3,
+        "text": "shopping"
+      },
+      {
+        "position": 4,
+        "text": "ourself"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "ourselves",
+    "corrected_sentence": "My sister and I usually do the shopping by ourselves.",
+    "explanation": {
+      "en": "\"My sister and I\" means \"we\", so the reflexive pronoun is \"ourselves\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-001",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 1,
+    "prompt": "The [woman] [which] [lives] next door is a [retired] nurse.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "woman"
+      },
+      {
+        "position": 2,
+        "text": "which"
+      },
+      {
+        "position": 3,
+        "text": "lives"
+      },
+      {
+        "position": 4,
+        "text": "retired"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "who",
+    "corrected_sentence": "The woman who lives next door is a retired nurse.",
+    "explanation": {
+      "en": "Use \"who\" for people. \"Which\" is for things.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-002",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 1,
+    "prompt": "This is the [small] village [which] my grandfather [spent] his [early] childhood.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "small"
+      },
+      {
+        "position": 2,
+        "text": "which"
+      },
+      {
+        "position": 3,
+        "text": "spent"
+      },
+      {
+        "position": 4,
+        "text": "early"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "where",
+    "corrected_sentence": "This is the small village where my grandfather spent his early childhood.",
+    "explanation": {
+      "en": "The clause describes what happened in a place, so use \"where\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-003",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 2,
+    "prompt": "The author [who] books have [been] [translated] into [many] languages will visit Bangkok.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "who"
+      },
+      {
+        "position": 2,
+        "text": "been"
+      },
+      {
+        "position": 3,
+        "text": "translated"
+      },
+      {
+        "position": 4,
+        "text": "many"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "whose",
+    "corrected_sentence": "The author whose books have been translated into many languages will visit Bangkok.",
+    "explanation": {
+      "en": "The books belong to the author, so use the possessive \"whose\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-004",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 2,
+    "prompt": "The [laptop] [that] I bought [it] last week has [already] stopped working.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "laptop"
+      },
+      {
+        "position": 2,
+        "text": "that"
+      },
+      {
+        "position": 3,
+        "text": "it"
+      },
+      {
+        "position": 4,
+        "text": "already"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "",
+    "corrected_sentence": "The laptop that I bought last week has already stopped working.",
+    "explanation": {
+      "en": "\"That\" already refers to the laptop, so the extra object \"it\" must be removed.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-005",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 2,
+    "prompt": "Dr. Chen, [that] teaches [chemistry], [has] won a national [award].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "that"
+      },
+      {
+        "position": 2,
+        "text": "chemistry"
+      },
+      {
+        "position": 3,
+        "text": "has"
+      },
+      {
+        "position": 4,
+        "text": "award"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "who",
+    "corrected_sentence": "Dr. Chen, who teaches chemistry, has won a national award.",
+    "explanation": {
+      "en": "\"That\" is not used in a relative clause between commas. For a person, use \"who\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-006",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 2,
+    "prompt": "There are [many] [reasons] [which] young people [move] to large cities.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "many"
+      },
+      {
+        "position": 2,
+        "text": "reasons"
+      },
+      {
+        "position": 3,
+        "text": "which"
+      },
+      {
+        "position": 4,
+        "text": "move"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "why",
+    "corrected_sentence": "There are many reasons why young people move to large cities.",
+    "explanation": {
+      "en": "After \"reasons\", use \"why\" to introduce the full clause.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-007",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 3,
+    "prompt": "The hotel in [where] we [stayed] was [close] to the [beach].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "where"
+      },
+      {
+        "position": 2,
+        "text": "stayed"
+      },
+      {
+        "position": 3,
+        "text": "close"
+      },
+      {
+        "position": 4,
+        "text": "beach"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "which",
+    "corrected_sentence": "The hotel in which we stayed was close to the beach.",
+    "explanation": {
+      "en": "After a preposition, use \"which\", not \"where\": \"in which we stayed\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-008",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 1,
+    "prompt": "People who [works] at night [often] have [difficulty] [sleeping].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "works"
+      },
+      {
+        "position": 2,
+        "text": "often"
+      },
+      {
+        "position": 3,
+        "text": "difficulty"
+      },
+      {
+        "position": 4,
+        "text": "sleeping"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "work",
+    "corrected_sentence": "People who work at night often have difficulty sleeping.",
+    "explanation": {
+      "en": "\"Who\" refers to \"people\", which is plural, so use \"work\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-009",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 2,
+    "prompt": "She [failed] the driving test, [that] [surprised] everyone [who] knew her.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "failed"
+      },
+      {
+        "position": 2,
+        "text": "that"
+      },
+      {
+        "position": 3,
+        "text": "surprised"
+      },
+      {
+        "position": 4,
+        "text": "who"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "which",
+    "corrected_sentence": "She failed the driving test, which surprised everyone who knew her.",
+    "explanation": {
+      "en": "To refer to the whole idea before the comma, use \"which\", not \"that\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "REL_CLAUSE-010",
+    "section": "WRITING",
+    "pattern": "REL_CLAUSE",
+    "difficulty": 3,
+    "prompt": "The company [hired] two [new] [engineers], both of [who] have experience abroad.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "hired"
+      },
+      {
+        "position": 2,
+        "text": "new"
+      },
+      {
+        "position": 3,
+        "text": "engineers"
+      },
+      {
+        "position": 4,
+        "text": "who"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "whom",
+    "corrected_sentence": "The company hired two new engineers, both of whom have experience abroad.",
+    "explanation": {
+      "en": "After a preposition such as \"of\", use \"whom\" for people.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-001",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "There are [less] cars on the road [today] [because] of the [holiday].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "less"
+      },
+      {
+        "position": 2,
+        "text": "today"
+      },
+      {
+        "position": 3,
+        "text": "because"
+      },
+      {
+        "position": 4,
+        "text": "holiday"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "fewer",
+    "corrected_sentence": "There are fewer cars on the road today because of the holiday.",
+    "explanation": {
+      "en": "\"Cars\" is a countable noun, so use \"fewer\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-002",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "My uncle is [a] honest man [who] [always] [keeps] his promises.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "a"
+      },
+      {
+        "position": 2,
+        "text": "who"
+      },
+      {
+        "position": 3,
+        "text": "always"
+      },
+      {
+        "position": 4,
+        "text": "keeps"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "an",
+    "corrected_sentence": "My uncle is an honest man who always keeps his promises.",
+    "explanation": {
+      "en": "\"Honest\" begins with a vowel sound because the \"h\" is silent, so use \"an\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-003",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "[Much] students [find] statistics [difficult] at [first].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Much"
+      },
+      {
+        "position": 2,
+        "text": "find"
+      },
+      {
+        "position": 3,
+        "text": "difficult"
+      },
+      {
+        "position": 4,
+        "text": "first"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Many",
+    "corrected_sentence": "Many students find statistics difficult at first.",
+    "explanation": {
+      "en": "\"Students\" is a countable plural noun, so use \"Many\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-004",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 2,
+    "prompt": "The [official] website does not [provide] [many] information about the [entrance] exam.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "official"
+      },
+      {
+        "position": 2,
+        "text": "provide"
+      },
+      {
+        "position": 3,
+        "text": "many"
+      },
+      {
+        "position": 4,
+        "text": "entrance"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "much",
+    "corrected_sentence": "The official website does not provide much information about the entrance exam.",
+    "explanation": {
+      "en": "\"Information\" is uncountable, so use \"much\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-005",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "Every [rooms] in the hotel [has] [a] [private] bathroom.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "rooms"
+      },
+      {
+        "position": 2,
+        "text": "has"
+      },
+      {
+        "position": 3,
+        "text": "a"
+      },
+      {
+        "position": 4,
+        "text": "private"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "room",
+    "corrected_sentence": "Every room in the hotel has a private bathroom.",
+    "explanation": {
+      "en": "\"Every\" is followed by a singular noun, so use \"room\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-006",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "The sun [rises] in [an] east and [sets] in [the] west.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "rises"
+      },
+      {
+        "position": 2,
+        "text": "an"
+      },
+      {
+        "position": 3,
+        "text": "sets"
+      },
+      {
+        "position": 4,
+        "text": "the"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "the",
+    "corrected_sentence": "The sun rises in the east and sets in the west.",
+    "explanation": {
+      "en": "Use \"the\" with directions: \"in the east\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-007",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 1,
+    "prompt": "She gave me [some] useful [advices] about [writing] a [research] proposal.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "some"
+      },
+      {
+        "position": 2,
+        "text": "advices"
+      },
+      {
+        "position": 3,
+        "text": "writing"
+      },
+      {
+        "position": 4,
+        "text": "research"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "advice",
+    "corrected_sentence": "She gave me some useful advice about writing a research proposal.",
+    "explanation": {
+      "en": "\"Advice\" is uncountable and has no plural form.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-008",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 2,
+    "prompt": "The [teacher] [gave] us very [little] time and too [many] homework.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "teacher"
+      },
+      {
+        "position": 2,
+        "text": "gave"
+      },
+      {
+        "position": 3,
+        "text": "little"
+      },
+      {
+        "position": 4,
+        "text": "many"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "much",
+    "corrected_sentence": "The teacher gave us very little time and too much homework.",
+    "explanation": {
+      "en": "\"Homework\" is uncountable, so use \"much\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-009",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 2,
+    "prompt": "Only [a little] people [know] how to [repair] this [type] of clock.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "a little"
+      },
+      {
+        "position": 2,
+        "text": "know"
+      },
+      {
+        "position": 3,
+        "text": "repair"
+      },
+      {
+        "position": 4,
+        "text": "type"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "a few",
+    "corrected_sentence": "Only a few people know how to repair this type of clock.",
+    "explanation": {
+      "en": "\"People\" is a countable plural noun, so use \"a few\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "DETERMINER-010",
+    "section": "WRITING",
+    "pattern": "DETERMINER",
+    "difficulty": 2,
+    "prompt": "The farmers [sold] most of the rice but [kept] a small [amount] for [theirs] families.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "sold"
+      },
+      {
+        "position": 2,
+        "text": "kept"
+      },
+      {
+        "position": 3,
+        "text": "amount"
+      },
+      {
+        "position": 4,
+        "text": "theirs"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "their",
+    "corrected_sentence": "The farmers sold most of the rice but kept a small amount for their families.",
+    "explanation": {
+      "en": "Before a noun, use the possessive determiner \"their\". \"Theirs\" is used alone.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-001",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 1,
+    "prompt": "The meeting will be [held] [in] Monday [at] the [main] office.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "held"
+      },
+      {
+        "position": 2,
+        "text": "in"
+      },
+      {
+        "position": 3,
+        "text": "at"
+      },
+      {
+        "position": 4,
+        "text": "main"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "on",
+    "corrected_sentence": "The meeting will be held on Monday at the main office.",
+    "explanation": {
+      "en": "Use \"on\" with days of the week.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-002",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 1,
+    "prompt": "She has been [responsible] [of] [training] new staff [since] March.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "responsible"
+      },
+      {
+        "position": 2,
+        "text": "of"
+      },
+      {
+        "position": 3,
+        "text": "training"
+      },
+      {
+        "position": 4,
+        "text": "since"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "for",
+    "corrected_sentence": "She has been responsible for training new staff since March.",
+    "explanation": {
+      "en": "The correct combination is \"responsible for\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-003",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 1,
+    "prompt": "The [final] price [depends] [in] the size and [quality] of the product.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "final"
+      },
+      {
+        "position": 2,
+        "text": "depends"
+      },
+      {
+        "position": 3,
+        "text": "in"
+      },
+      {
+        "position": 4,
+        "text": "quality"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "on",
+    "corrected_sentence": "The final price depends on the size and quality of the product.",
+    "explanation": {
+      "en": "The correct combination is \"depend on\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-004",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "[Despite of] the [heavy] traffic, we [arrived] [on] time.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Despite of"
+      },
+      {
+        "position": 2,
+        "text": "heavy"
+      },
+      {
+        "position": 3,
+        "text": "arrived"
+      },
+      {
+        "position": 4,
+        "text": "on"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "Despite",
+    "corrected_sentence": "Despite the heavy traffic, we arrived on time.",
+    "explanation": {
+      "en": "\"Despite\" is never followed by \"of\". The other correct form is \"in spite of\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-005",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "The results are [different] [with] those [reported] in the [earlier] study.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "different"
+      },
+      {
+        "position": 2,
+        "text": "with"
+      },
+      {
+        "position": 3,
+        "text": "reported"
+      },
+      {
+        "position": 4,
+        "text": "earlier"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "from",
+    "corrected_sentence": "The results are different from those reported in the earlier study.",
+    "explanation": {
+      "en": "The standard combination is \"different from\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-006",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "The salary is [higher] here, but workers are not [satisfied] [of] their [working] conditions.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "higher"
+      },
+      {
+        "position": 2,
+        "text": "satisfied"
+      },
+      {
+        "position": 3,
+        "text": "of"
+      },
+      {
+        "position": 4,
+        "text": "working"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "with",
+    "corrected_sentence": "The salary is higher here, but workers are not satisfied with their working conditions.",
+    "explanation": {
+      "en": "The correct combination is \"satisfied with\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-007",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "The factory [provides] [its] workers [with] meals and uniforms [in] no cost.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "provides"
+      },
+      {
+        "position": 2,
+        "text": "its"
+      },
+      {
+        "position": 3,
+        "text": "with"
+      },
+      {
+        "position": 4,
+        "text": "in"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "at",
+    "corrected_sentence": "The factory provides its workers with meals and uniforms at no cost.",
+    "explanation": {
+      "en": "The fixed expression is \"at no cost\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-008",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 1,
+    "prompt": "Students are not [allowed] to [use] their [phones] [while] the exam.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "allowed"
+      },
+      {
+        "position": 2,
+        "text": "use"
+      },
+      {
+        "position": 3,
+        "text": "phones"
+      },
+      {
+        "position": 4,
+        "text": "while"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "during",
+    "corrected_sentence": "Students are not allowed to use their phones during the exam.",
+    "explanation": {
+      "en": "\"While\" is followed by a clause. Before a noun such as \"the exam\", use \"during\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-009",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "The new policy was [introduced] [in] response [for] [complaints] from residents.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "introduced"
+      },
+      {
+        "position": 2,
+        "text": "in"
+      },
+      {
+        "position": 3,
+        "text": "for"
+      },
+      {
+        "position": 4,
+        "text": "complaints"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "to",
+    "corrected_sentence": "The new policy was introduced in response to complaints from residents.",
+    "explanation": {
+      "en": "The fixed expression is \"in response to\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "PREPOSITION-010",
+    "section": "WRITING",
+    "pattern": "PREPOSITION",
+    "difficulty": 2,
+    "prompt": "This [medicine] must be [taken] twice [a] day [since] two weeks.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "medicine"
+      },
+      {
+        "position": 2,
+        "text": "taken"
+      },
+      {
+        "position": 3,
+        "text": "a"
+      },
+      {
+        "position": 4,
+        "text": "since"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "for",
+    "corrected_sentence": "This medicine must be taken twice a day for two weeks.",
+    "explanation": {
+      "en": "Use \"for\" with a length of time. \"Since\" is used with a starting point.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-001",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 2,
+    "prompt": "Although the [hotel] was [expensive], [but] the service was [poor].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "hotel"
+      },
+      {
+        "position": 2,
+        "text": "expensive"
+      },
+      {
+        "position": 3,
+        "text": "but"
+      },
+      {
+        "position": 4,
+        "text": "poor"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "",
+    "corrected_sentence": "Although the hotel was expensive, the service was poor.",
+    "explanation": {
+      "en": "\"Although\" already joins the two clauses, so \"but\" must be removed.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-002",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 1,
+    "prompt": "The [course] teaches students to [read], write, and [speaking] English [confidently].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "course"
+      },
+      {
+        "position": 2,
+        "text": "read"
+      },
+      {
+        "position": 3,
+        "text": "speaking"
+      },
+      {
+        "position": 4,
+        "text": "confidently"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "speak",
+    "corrected_sentence": "The course teaches students to read, write, and speak English confidently.",
+    "explanation": {
+      "en": "Items in a list need the same form: \"read, write, and speak\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-003",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 2,
+    "prompt": "The new phone is not only [lighter] [and] also [cheaper] than the [previous] model.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "lighter"
+      },
+      {
+        "position": 2,
+        "text": "and"
+      },
+      {
+        "position": 3,
+        "text": "cheaper"
+      },
+      {
+        "position": 4,
+        "text": "previous"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "but",
+    "corrected_sentence": "The new phone is not only lighter but also cheaper than the previous model.",
+    "explanation": {
+      "en": "The correct pair is \"not only ... but also\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-004",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 1,
+    "prompt": "You can pay [either] [by] card [nor] in [cash].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "either"
+      },
+      {
+        "position": 2,
+        "text": "by"
+      },
+      {
+        "position": 3,
+        "text": "nor"
+      },
+      {
+        "position": 4,
+        "text": "cash"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "or",
+    "corrected_sentence": "You can pay either by card or in cash.",
+    "explanation": {
+      "en": "The correct pair is \"either ... or\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-005",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 2,
+    "prompt": "The flight was [cancelled] [because of] the weather [was] too [dangerous].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "cancelled"
+      },
+      {
+        "position": 2,
+        "text": "because of"
+      },
+      {
+        "position": 3,
+        "text": "was"
+      },
+      {
+        "position": 4,
+        "text": "dangerous"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "because",
+    "corrected_sentence": "The flight was cancelled because the weather was too dangerous.",
+    "explanation": {
+      "en": "\"Because of\" is followed by a noun phrase. Before a clause with a subject and verb, use \"because\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-006",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 1,
+    "prompt": "He [enjoys] [swimming], hiking, and [to cook] for his [friends].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "enjoys"
+      },
+      {
+        "position": 2,
+        "text": "swimming"
+      },
+      {
+        "position": 3,
+        "text": "to cook"
+      },
+      {
+        "position": 4,
+        "text": "friends"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "cooking",
+    "corrected_sentence": "He enjoys swimming, hiking, and cooking for his friends.",
+    "explanation": {
+      "en": "Items in a list need the same form: \"swimming, hiking, and cooking\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-007",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 1,
+    "prompt": "[Neither] the museum [or] the gallery [is] open [on] public holidays.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Neither"
+      },
+      {
+        "position": 2,
+        "text": "or"
+      },
+      {
+        "position": 3,
+        "text": "is"
+      },
+      {
+        "position": 4,
+        "text": "on"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "nor",
+    "corrected_sentence": "Neither the museum nor the gallery is open on public holidays.",
+    "explanation": {
+      "en": "The correct pair is \"neither ... nor\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-008",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 2,
+    "prompt": "The roads were [so] icy [as] many schools [decided] to [close].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "so"
+      },
+      {
+        "position": 2,
+        "text": "as"
+      },
+      {
+        "position": 3,
+        "text": "decided"
+      },
+      {
+        "position": 4,
+        "text": "close"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "that",
+    "corrected_sentence": "The roads were so icy that many schools decided to close.",
+    "explanation": {
+      "en": "To show a result, use \"so + adjective + that\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-009",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 3,
+    "prompt": "Unless you [do not] [hurry], you [will] [miss] the last bus.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "do not"
+      },
+      {
+        "position": 2,
+        "text": "hurry"
+      },
+      {
+        "position": 3,
+        "text": "will"
+      },
+      {
+        "position": 4,
+        "text": "miss"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "",
+    "corrected_sentence": "Unless you hurry, you will miss the last bus.",
+    "explanation": {
+      "en": "\"Unless\" already means \"if not\", so \"do not\" must be removed.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONJUNCTION-010",
+    "section": "WRITING",
+    "pattern": "CONJUNCTION",
+    "difficulty": 2,
+    "prompt": "The successful applicant will be [organized], creative, and [able] to work [quickly] and [accurate].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "organized"
+      },
+      {
+        "position": 2,
+        "text": "able"
+      },
+      {
+        "position": 3,
+        "text": "quickly"
+      },
+      {
+        "position": 4,
+        "text": "accurate"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "accurately",
+    "corrected_sentence": "The successful applicant will be organized, creative, and able to work quickly and accurately.",
+    "explanation": {
+      "en": "\"Quickly and ...\" describes how the person works, so the second word must also be an adverb: \"accurately\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-001",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 1,
+    "prompt": "This road is [more] narrower [than] the [one] we [used] yesterday.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "more"
+      },
+      {
+        "position": 2,
+        "text": "than"
+      },
+      {
+        "position": 3,
+        "text": "one"
+      },
+      {
+        "position": 4,
+        "text": "used"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "",
+    "corrected_sentence": "This road is narrower than the one we used yesterday.",
+    "explanation": {
+      "en": "\"Narrower\" is already comparative, so \"more\" must be removed.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-002",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 2,
+    "prompt": "Of the three [proposals], the second is the [more] [practical] and the [least] expensive.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "proposals"
+      },
+      {
+        "position": 2,
+        "text": "more"
+      },
+      {
+        "position": 3,
+        "text": "practical"
+      },
+      {
+        "position": 4,
+        "text": "least"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "most",
+    "corrected_sentence": "Of the three proposals, the second is the most practical and the least expensive.",
+    "explanation": {
+      "en": "When comparing three or more things, use the superlative \"most\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-003",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 2,
+    "prompt": "The [new] engine is as [efficiently] as the [old] one [but] much quieter.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "new"
+      },
+      {
+        "position": 2,
+        "text": "efficiently"
+      },
+      {
+        "position": 3,
+        "text": "old"
+      },
+      {
+        "position": 4,
+        "text": "but"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "efficient",
+    "corrected_sentence": "The new engine is as efficient as the old one but much quieter.",
+    "explanation": {
+      "en": "After \"is\", use an adjective in \"as ... as\": \"as efficient as\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-004",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 1,
+    "prompt": "Mount Everest is the [higher] [mountain] [in] the [world].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "higher"
+      },
+      {
+        "position": 2,
+        "text": "mountain"
+      },
+      {
+        "position": 3,
+        "text": "in"
+      },
+      {
+        "position": 4,
+        "text": "world"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "highest",
+    "corrected_sentence": "Mount Everest is the highest mountain in the world.",
+    "explanation": {
+      "en": "One mountain is compared with all others, so use the superlative \"highest\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-005",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 1,
+    "prompt": "Travelling [by] train is [usually] cheaper [then] travelling by [plane].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "by"
+      },
+      {
+        "position": 2,
+        "text": "usually"
+      },
+      {
+        "position": 3,
+        "text": "then"
+      },
+      {
+        "position": 4,
+        "text": "plane"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "than",
+    "corrected_sentence": "Travelling by train is usually cheaper than travelling by plane.",
+    "explanation": {
+      "en": "Use \"than\" in comparisons. \"Then\" is about time or order.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-006",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 2,
+    "prompt": "The harder you [work], the [good] your results [will] [be].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "work"
+      },
+      {
+        "position": 2,
+        "text": "good"
+      },
+      {
+        "position": 3,
+        "text": "will"
+      },
+      {
+        "position": 4,
+        "text": "be"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "better",
+    "corrected_sentence": "The harder you work, the better your results will be.",
+    "explanation": {
+      "en": "The pattern is \"the + comparative, the + comparative\", so use \"better\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-007",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 1,
+    "prompt": "Her latest film is [much] [more] [interesting] [that] the first one.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "much"
+      },
+      {
+        "position": 2,
+        "text": "more"
+      },
+      {
+        "position": 3,
+        "text": "interesting"
+      },
+      {
+        "position": 4,
+        "text": "that"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "than",
+    "corrected_sentence": "Her latest film is much more interesting than the first one.",
+    "explanation": {
+      "en": "A comparative is followed by \"than\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-008",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 3,
+    "prompt": "The [population] of Bangkok is [far] [larger] than [Chiang Mai].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "population"
+      },
+      {
+        "position": 2,
+        "text": "far"
+      },
+      {
+        "position": 3,
+        "text": "larger"
+      },
+      {
+        "position": 4,
+        "text": "Chiang Mai"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "that of Chiang Mai",
+    "corrected_sentence": "The population of Bangkok is far larger than that of Chiang Mai.",
+    "explanation": {
+      "en": "Compare population with population, not with a city: \"that of Chiang Mai\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-009",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 1,
+    "prompt": "The patient [feels] much [good] today [than] she [did] yesterday.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "feels"
+      },
+      {
+        "position": 2,
+        "text": "good"
+      },
+      {
+        "position": 3,
+        "text": "than"
+      },
+      {
+        "position": 4,
+        "text": "did"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "better",
+    "corrected_sentence": "The patient feels much better today than she did yesterday.",
+    "explanation": {
+      "en": "\"Than\" shows a comparison, so use the comparative \"better\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "COMPARISON-010",
+    "section": "WRITING",
+    "pattern": "COMPARISON",
+    "difficulty": 2,
+    "prompt": "The [second] experiment [took] twice as [longer] [as] the first.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "second"
+      },
+      {
+        "position": 2,
+        "text": "took"
+      },
+      {
+        "position": 3,
+        "text": "longer"
+      },
+      {
+        "position": 4,
+        "text": "as"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "long",
+    "corrected_sentence": "The second experiment took twice as long as the first.",
+    "explanation": {
+      "en": "Between \"as\" and \"as\", use the basic form \"long\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-001",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 1,
+    "prompt": "If it [will rain] tomorrow, the event [will be] [held] [indoors].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "will rain"
+      },
+      {
+        "position": 2,
+        "text": "will be"
+      },
+      {
+        "position": 3,
+        "text": "held"
+      },
+      {
+        "position": 4,
+        "text": "indoors"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "rains",
+    "corrected_sentence": "If it rains tomorrow, the event will be held indoors.",
+    "explanation": {
+      "en": "In the if-clause of a first conditional, use the present simple \"rains\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-002",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 1,
+    "prompt": "If she had [more] time, she [will] [learn] to play the [piano].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "more"
+      },
+      {
+        "position": 2,
+        "text": "will"
+      },
+      {
+        "position": 3,
+        "text": "learn"
+      },
+      {
+        "position": 4,
+        "text": "piano"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "would",
+    "corrected_sentence": "If she had more time, she would learn to play the piano.",
+    "explanation": {
+      "en": "This is an unreal present situation (second conditional), so use \"would\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-003",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 2,
+    "prompt": "If we had left [earlier], we would not [had] [missed] the [beginning] of the film.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "earlier"
+      },
+      {
+        "position": 2,
+        "text": "had"
+      },
+      {
+        "position": 3,
+        "text": "missed"
+      },
+      {
+        "position": 4,
+        "text": "beginning"
+      }
+    ],
+    "correct_position": 2,
+    "correction": "have",
+    "corrected_sentence": "If we had left earlier, we would not have missed the beginning of the film.",
+    "explanation": {
+      "en": "The third conditional uses \"would have\" plus the past participle.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-004",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 2,
+    "prompt": "If the company had [advertise] the product [properly], sales [would] have been [higher].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "advertise"
+      },
+      {
+        "position": 2,
+        "text": "properly"
+      },
+      {
+        "position": 3,
+        "text": "would"
+      },
+      {
+        "position": 4,
+        "text": "higher"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "advertised",
+    "corrected_sentence": "If the company had advertised the product properly, sales would have been higher.",
+    "explanation": {
+      "en": "After \"had\", use the past participle \"advertised\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-005",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 1,
+    "prompt": "If water [is] [heated] to 100 degrees Celsius at sea level, it [boiled] and [turns] into steam.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "is"
+      },
+      {
+        "position": 2,
+        "text": "heated"
+      },
+      {
+        "position": 3,
+        "text": "boiled"
+      },
+      {
+        "position": 4,
+        "text": "turns"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "boils",
+    "corrected_sentence": "If water is heated to 100 degrees Celsius at sea level, it boils and turns into steam.",
+    "explanation": {
+      "en": "For a general fact (zero conditional), use the present simple in both clauses.",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-006",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 1,
+    "prompt": "If I [am] you, I would [accept] the [offer] without [hesitation].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "am"
+      },
+      {
+        "position": 2,
+        "text": "accept"
+      },
+      {
+        "position": 3,
+        "text": "offer"
+      },
+      {
+        "position": 4,
+        "text": "hesitation"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "were",
+    "corrected_sentence": "If I were you, I would accept the offer without hesitation.",
+    "explanation": {
+      "en": "For an unreal present situation, use \"were\": \"If I were you\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-007",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 1,
+    "prompt": "The plants [will] die if you [do not] [watered] them [regularly].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "will"
+      },
+      {
+        "position": 2,
+        "text": "do not"
+      },
+      {
+        "position": 3,
+        "text": "watered"
+      },
+      {
+        "position": 4,
+        "text": "regularly"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "water",
+    "corrected_sentence": "The plants will die if you do not water them regularly.",
+    "explanation": {
+      "en": "After \"do not\", use the base verb \"water\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-008",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 3,
+    "prompt": "[Had] the driver [seen] the sign, he would have [stop] [in time].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "Had"
+      },
+      {
+        "position": 2,
+        "text": "seen"
+      },
+      {
+        "position": 3,
+        "text": "stop"
+      },
+      {
+        "position": 4,
+        "text": "in time"
+      }
+    ],
+    "correct_position": 3,
+    "correction": "stopped",
+    "corrected_sentence": "Had the driver seen the sign, he would have stopped in time.",
+    "explanation": {
+      "en": "After \"would have\", use the past participle \"stopped\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-009",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 2,
+    "prompt": "I wish I [have] [enough] money to [travel] [around] the world.",
+    "choices": [
+      {
+        "position": 1,
+        "text": "have"
+      },
+      {
+        "position": 2,
+        "text": "enough"
+      },
+      {
+        "position": 3,
+        "text": "travel"
+      },
+      {
+        "position": 4,
+        "text": "around"
+      }
+    ],
+    "correct_position": 1,
+    "correction": "had",
+    "corrected_sentence": "I wish I had enough money to travel around the world.",
+    "explanation": {
+      "en": "After \"wish\" about the present, use the past simple \"had\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  },
+  {
+    "id": "CONDITIONAL-010",
+    "section": "WRITING",
+    "pattern": "CONDITIONAL",
+    "difficulty": 2,
+    "prompt": "If they had [listened] to the warning, the accident [could] have [been] [avoid].",
+    "choices": [
+      {
+        "position": 1,
+        "text": "listened"
+      },
+      {
+        "position": 2,
+        "text": "could"
+      },
+      {
+        "position": 3,
+        "text": "been"
+      },
+      {
+        "position": 4,
+        "text": "avoid"
+      }
+    ],
+    "correct_position": 4,
+    "correction": "avoided",
+    "corrected_sentence": "If they had listened to the warning, the accident could have been avoided.",
+    "explanation": {
+      "en": "The passive needs a past participle, so use \"avoided\".",
+      "th": null,
+      "my": null
+    },
+    "status": "draft"
+  }
+]

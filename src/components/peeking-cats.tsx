@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { SpeechBubble } from "./speech-bubble";
 
 export type CatMood = "idle" | "email" | "password" | "peek" | "error";
 
@@ -33,15 +34,8 @@ export function PeekingCats({ mood }: { mood: CatMood }) {
   const cats = ["max", "milo"] as const;
   return (
     <div>
-      <div className="flex min-h-20 items-end">
-        <p
-          aria-live="polite"
-          className={`relative mb-3 max-w-[85%] rounded-3xl bg-white px-5 py-3 text-[15px] shadow-sm ${speaker === "milo" ? "ml-auto" : "mr-auto"}`}
-        >
-          <strong className="mr-1.5 font-cute font-semibold">{t(speaker)}</strong>
-          {t(`login.${mood}`)}
-          <span aria-hidden className={`absolute -bottom-1.5 size-4 rotate-45 rounded-sm bg-white ${speaker === "milo" ? "right-20" : "left-20"}`} />
-        </p>
+      <div aria-live="polite" className="flex min-h-20 items-end">
+        <SpeechBubble speaker={speaker}>{t(`login.${mood}`)}</SpeechBubble>
       </div>
       <div className="relative z-10 flex justify-center gap-1">
         {cats.map((cat) => (

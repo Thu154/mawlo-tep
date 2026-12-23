@@ -29,6 +29,35 @@
       "password": "We're not looking! Promise!",
       "peek": "Oops... I saw a tiny bit. I'll forget it!",
       "error": "That's okay. Let's check it once more."
+    },
+    "intro": {
+      "max": "Oh... hi. I'm Max. I'm a little shy with new people, but once I know you, I'll stay right beside you. No rush. We'll learn slowly, together.",
+      "milo": "Hi hi hi! I'm Milo! I love playing, talking, and... more talking! I'm scared of car rides, but not of grammar! Study with me? Please please please?"
+    },
+    "chosen": {
+      "max": "You chose me? ...Thank you. Come, sit down. Let's start.",
+      "milo": "Yay! You picked me! Best day ever! Let's go!"
+    },
+    "other": {
+      "max": "Milo is fun. I'll be nearby if you need me.",
+      "milo": "Okay! I'll come and visit you! A lot!"
     }
+  },
+  "choose": {
+    "title": "Who do you want to study with?",
+    "hint": "Tap a cat to say hello.",
+    "group": "Study buddies",
+    "maxAge": "3 years old",
+    "miloAge": "9 months old",
+    "maxTraits": "Calm · Friendly · Clingy",
+    "miloTraits": "Playful · Talkative · Clingy",
+    "maxPick": "Study with Max",
+    "miloPick": "Study with Milo",
+    "pickFirst": "Choose a buddy",
+    "changeLater": "You can change your buddy at any time.",
+    "maxDone": "Max is your study buddy!",
+    "miloDone": "Milo is your study buddy!",
+    "change": "Choose again",
+    "preview": "This page is a design preview. Your choice is not saved yet."
   }
 }

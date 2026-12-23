@@ -25,6 +25,9 @@
 | 2026-12-23 | 16 patterns, not 13. Added verb types, word order and word choice | The owner's Writing book has 16 chapters, and Thai prep sites list these topics too. No official list of topics was found |
 | 2026-12-23 | No questions are copied from the Writing book, and the study pack's practice test is not used | The book is copyrighted. The owner plans to take that test on 26 December, so it should stay unseen |
 | 2026-12-23 | Lesson examples never repeat a practice question | A lesson must not give away an answer. `check-lessons.mjs` checks this |
+| 2026-12-23 | Reading practice moves from Version 2 to Version 1 | The owner asked for it. Reading is 60 of the 120 exam questions |
+| 2026-12-23 | A Reading set has 60 questions: 15 cloze, 15 on short texts and 30 on long texts | The total is from PLAN.md. The split inside it is our estimate, because no official numbers were found |
+| 2026-12-23 | Each reading answer stores the words in the text that prove it | Code can check that the proof is really there, and students can see it after answering |
 
 ## To do before the site goes live (milestone 9)
 

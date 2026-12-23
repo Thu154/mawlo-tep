@@ -41,13 +41,14 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Exam structure page
 - Lessons for each grammar pattern
 - Error identification practice with explanations
+- Reading practice: cloze and passages (moved from Version 2 on 23 December 2026)
 - Every attempt saved
 - Student dashboard
 - Rule-based suggestions, grammar only
 - Simple admin page for questions
 
 ### Version 2: full test practice
-- Reading practice: cloze and passages
+- More reading sets
 - Timed mocks by section, then a full mock without listening
 - Mock results and score trend
 - Suggestions across all available sections

@@ -25,3 +25,4 @@
 - Copy the email templates and login settings from `supabase/` to the live project.
 - Supabase limits logins per IP address, and all our requests come from one server. Send the student's address with each request, or many students logging in together could be blocked.
 - Add a privacy page and account deletion.
+| 2026-12-23 | "Study buddy" in Burmese is "စာကြည့်ဖော်" | Correction from the owner. Use this word everywhere |

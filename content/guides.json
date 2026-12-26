@@ -1,0 +1,375 @@
+[
+  {
+    "id": "often",
+    "status": "draft",
+    "title": {
+      "en": "Often tested points",
+      "th": "จุดที่ออกสอบบ่อย",
+      "my": "မေးလေ့ရှိတဲ့ အချက်များ"
+    },
+    "idea": {
+      "en": "Thirteen small rules that come up again and again. Learn them well and they become quick marks.",
+      "th": "กฎเล็ก ๆ 13 ข้อที่พบซ้ำบ่อย จำให้แม่นแล้วจะได้คะแนนเร็ว",
+      "my": "ထပ်ခါထပ်ခါ တွေ့ရတဲ့ စည်းမျဉ်းလေး 13 ခုပါ။ ကောင်းကောင်းမှတ်ထားရင် အမှတ်မြန်မြန် ရနိုင်ပါတယ်။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "The 13 points",
+          "th": "13 จุด",
+          "my": "အချက် 13 ချက်"
+        },
+        "text": {
+          "en": "Say the rule aloud, then read the example.",
+          "th": "พูดกฎออกเสียง แล้วอ่านตัวอย่าง",
+          "my": "စည်းမျဉ်းကို အသံထွက်ပြောပြီး ဥပမာကို ဖတ်ပါ။"
+        },
+        "rows": [
+          {
+            "form": "1. one of the + plural noun",
+            "use": {
+              "en": "The verb is singular",
+              "th": "กริยาเป็นเอกพจน์",
+              "my": "ကြိယာက ဧကဝုစ်ပါ"
+            },
+            "example": "**One of the shops is** closed."
+          },
+          {
+            "form": "2. each / every + singular noun",
+            "use": {
+              "en": "With a number after every, the noun is plural",
+              "th": "ถ้ามีจำนวนหลัง every คำนามเป็นพหูพจน์",
+              "my": "every နောက်မှာ ဂဏန်းပါရင် နာမ်က ဗဟုဝုစ်ပါ"
+            },
+            "example": "**every room**, but **every three weeks**"
+          },
+          {
+            "form": "3. much / many",
+            "use": {
+              "en": "Much + uncountable. Many + plural",
+              "th": "much + นับไม่ได้ many + พหูพจน์",
+              "my": "much + ရေတွက်မရတဲ့နာမ်။ many + ဗဟုဝုစ်"
+            },
+            "example": "**much traffic**, **many cars**"
+          },
+          {
+            "form": "4. amount of / number of",
+            "use": {
+              "en": "Amount + uncountable. Number + plural",
+              "th": "amount + นับไม่ได้ number + พหูพจน์",
+              "my": "amount + ရေတွက်မရတဲ့နာမ်။ number + ဗဟုဝုစ်"
+            },
+            "example": "the **amount of sugar**, the **number of eggs**"
+          },
+          {
+            "form": "5. another / other / others",
+            "use": {
+              "en": "Skip the adjectives to find the noun",
+              "th": "ข้าม adjective เพื่อหาคำนาม",
+              "my": "adjective တွေကို ကျော်ပြီး နာမ်ကို ရှာပါ"
+            },
+            "example": "**another** idea, **other** useful **ideas**, some agree and **others** do not"
+          },
+          {
+            "form": "6. affect / effect",
+            "use": {
+              "en": "Affect is usually a verb. Effect is usually a noun",
+              "th": "affect มักเป็นกริยา effect มักเป็นคำนาม",
+              "my": "affect က များသောအားဖြင့် ကြိယာ၊ effect က နာမ်ပါ"
+            },
+            "example": "Heat **affects** the engine. Heat has an **effect on** the engine."
+          },
+          {
+            "form": "7. because / because of",
+            "use": {
+              "en": "Because + sentence. Because of + noun",
+              "th": "because + ประโยค because of + คำนาม",
+              "my": "because + ဝါကျ။ because of + နာမ်"
+            },
+            "example": "**because** it was late, **because of** the fog"
+          },
+          {
+            "form": "8. like / unlike / alike",
+            "use": {
+              "en": "Alike has no noun after it",
+              "th": "หลัง alike ไม่มีคำนาม",
+              "my": "alike နောက်မှာ နာမ်မပါပါ"
+            },
+            "example": "**Unlike** his brother, he is shy. These two keys look **alike**."
+          },
+          {
+            "form": "9. despite / although",
+            "use": {
+              "en": "Despite + noun. Although + sentence",
+              "th": "despite + คำนาม although + ประโยค",
+              "my": "despite + နာမ်။ although + ဝါကျ"
+            },
+            "example": "**despite** the heat, **although** it was hot"
+          },
+          {
+            "form": "10. rise / raise",
+            "use": {
+              "en": "Rise has no object. Raise needs one",
+              "th": "rise ไม่มีกรรม raise ต้องมีกรรม",
+              "my": "rise မှာ ကံမပါပါ။ raise မှာ ကံလိုပါတယ်"
+            },
+            "example": "The moon **rises**. They **raised** the flag."
+          },
+          {
+            "form": "11. enough",
+            "use": {
+              "en": "Enough + noun. Adjective + enough",
+              "th": "enough + คำนาม adjective + enough",
+              "my": "enough + နာမ်။ adjective + enough"
+            },
+            "example": "**enough chairs**, **strong enough**"
+          },
+          {
+            "form": "12. and / or / than: same form",
+            "use": {
+              "en": "Look at the word before it and match the form",
+              "th": "ดูคำข้างหน้าแล้วใช้รูปเดียวกัน",
+              "my": "ရှေ့ကစကားလုံးကို ကြည့်ပြီး ပုံစံတူအောင် လုပ်ပါ"
+            },
+            "example": "She likes **cooking**, **reading** and **swimming**."
+          },
+          {
+            "form": "13. number + noun + noun",
+            "use": {
+              "en": "No -s before the second noun: use a hyphen",
+              "th": "ไม่เติม -s หน้าคำนามตัวที่สอง และใช้ขีดคั่น",
+              "my": "ဒုတိယနာမ်ရှေ့မှာ -s မထည့်ဘဲ တုံးတို သုံးပါ"
+            },
+            "example": "a **ten-minute** walk, but the walk takes **ten minutes**"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Two more things to check",
+          "th": "อีกสองอย่างที่ต้องตรวจ",
+          "my": "စစ်ရမယ့် နောက်ထပ်နှစ်ချက်"
+        },
+        "text": {
+          "en": "These are also easy to miss.",
+          "th": "สองข้อนี้ก็มองข้ามง่าย",
+          "my": "ဒါတွေကိုလည်း လွတ်သွားတတ်ပါတယ်။"
+        },
+        "rows": [
+          {
+            "form": "aware + of",
+            "use": {
+              "en": "Aware is an adjective and takes of",
+              "th": "aware เป็น adjective และใช้กับ of",
+              "my": "aware က adjective ဖြစ်ပြီး of နဲ့ တွဲပါတယ်"
+            },
+            "example": "Few visitors are **aware of** the danger."
+          },
+          {
+            "form": "one main verb",
+            "use": {
+              "en": "Use who, or the short -ing form, for the other verb",
+              "th": "กริยาอีกตัวให้ใช้ who หรือรูป -ing",
+              "my": "ကျန်တဲ့ကြိယာအတွက် who ဒါမှမဟုတ် -ing ပုံစံတို သုံးပါ"
+            },
+            "example": "Students **who live** far away **leave** early. Students **living** far away **leave** early."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "strategy",
+    "status": "draft",
+    "title": {
+      "en": "How to answer Writing questions",
+      "th": "วิธีทำข้อสอบ Writing",
+      "my": "Writing မေးခွန်းတွေ ဘယ်လိုဖြေမလဲ"
+    },
+    "idea": {
+      "en": "You have 30 sentences and 30 minutes, so about 1 minute for each. Each sentence has four marked parts, and exactly one is wrong.",
+      "th": "มี 30 ประโยคใน 30 นาที ประมาณข้อละ 1 นาที แต่ละประโยคมีส่วนที่ขีดไว้ 4 ส่วน และผิดเพียงส่วนเดียว",
+      "my": "ဝါကျ 30 ကို မိနစ် 30 အတွင်း ဖြေရမှာမို့ တစ်ခုကို 1 မိနစ်လောက် ရပါတယ်။ ဝါကျတိုင်းမှာ အမှတ်သားထားတဲ့ အပိုင်း 4 ခု ပါပြီး တစ်ခုတည်းသာ မှားပါတယ်။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Spend time on the right things",
+          "th": "1. ใช้เวลากับสิ่งที่สำคัญ",
+          "my": "1. အရေးကြီးတဲ့အရာမှာ အချိန်ပေးပါ"
+        },
+        "text": {
+          "en": "Check grammar forms first. Books on this test say a / an / the is often underlined but is rarely the mistake, and that make or do is rarely tested.",
+          "th": "ตรวจรูปไวยากรณ์ก่อน หนังสือเตรียมสอบบอกว่า a / an / the มักถูกขีดแต่ไม่ค่อยผิด และ make หรือ do ไม่ค่อยออกสอบ",
+          "my": "သဒ္ဒါပုံစံကို အရင်စစ်ပါ။ စာမေးပွဲလေ့ကျင့်ရေးစာအုပ်တွေအရ a / an / the ကို မျဉ်းသားလေ့ရှိပေမဲ့ အမှားဖြစ်ခဲပြီး make / do ကိုလည်း မေးခဲပါတယ်။"
+        },
+        "words": [
+          {
+            "label": {
+              "en": "Tenses to know best",
+              "th": "tense ที่ควรรู้ดีที่สุด",
+              "my": "အသိသင့်ဆုံး tense များ"
+            },
+            "words": "present simple, present continuous, present perfect, past simple, past continuous, past perfect, future simple, future continuous"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "2. Find the key word",
+          "th": "2. หาคำสำคัญ",
+          "my": "2. သော့ချက်စကားလုံးကို ရှာပါ"
+        },
+        "text": {
+          "en": "Many sentences have one marked word with a clear rule. Check that word first.",
+          "th": "หลายประโยคมีคำที่ขีดไว้ซึ่งมีกฎชัดเจน ให้ตรวจคำนั้นก่อน",
+          "my": "ဝါကျအများအပြားမှာ စည်းမျဉ်းရှင်းရှင်းရှိတဲ့ စကားလုံးတစ်ခု ပါတတ်ပါတယ်။ အဲဒါကို အရင်စစ်ပါ။"
+        },
+        "words": [
+          {
+            "label": {
+              "en": "Amount words",
+              "th": "คำบอกปริมาณ",
+              "my": "အရေအတွက်ပြ စကားလုံးများ"
+            },
+            "words": "much / many, few / little, amount / number, every, one of the, another / other"
+          },
+          {
+            "label": {
+              "en": "Joining words",
+              "th": "คำเชื่อม",
+              "my": "ဆက်စကားလုံးများ"
+            },
+            "words": "because / due to, although / despite, who / which / where / when"
+          },
+          {
+            "label": {
+              "en": "Time words",
+              "th": "คำบอกเวลา",
+              "my": "အချိန်ပြ စကားလုံးများ"
+            },
+            "words": "since / for, ago, by the time"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "3. Look before and after",
+          "th": "3. ดูคำข้างหน้าและข้างหลัง",
+          "my": "3. ရှေ့နဲ့နောက်ကို ကြည့်ပါ"
+        },
+        "text": {
+          "en": "The words around the marked part show the pattern.",
+          "th": "คำรอบ ๆ ส่วนที่ขีดไว้บอกรูปแบบ",
+          "my": "အမှတ်သားထားတဲ့အပိုင်း ဘေးက စကားလုံးတွေက ပုံစံကို ပြပါတယ်။"
+        },
+        "rows": [
+          {
+            "form": "are ... by",
+            "use": {
+              "en": "A be verb before and by after: passive, so V3",
+              "th": "มี be ข้างหน้าและ by ข้างหลัง คือ passive จึงใช้ V3",
+              "my": "ရှေ့မှာ be၊ နောက်မှာ by ဆို passive မို့ V3 ပါ"
+            },
+            "example": "The fires **are caused by** dry weather."
+          },
+          {
+            "form": "Many + uncountable noun",
+            "use": {
+              "en": "The noun after it shows that many is wrong",
+              "th": "คำนามข้างหลังบอกว่า many ผิด",
+              "my": "နောက်က နာမ်က many မှားကြောင်း ပြပါတယ်"
+            },
+            "example": "**Much equipment** was lost in the flood."
+          },
+          {
+            "form": "verb + ?",
+            "use": {
+              "en": "A word that describes the verb needs -ly",
+              "th": "คำที่ขยายกริยาต้องมี -ly",
+              "my": "ကြိယာကို ဖော်ပြတဲ့ စကားလုံးမှာ -ly လိုပါတယ်"
+            },
+            "example": "The birds fly **silently** at night."
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Your 1-minute routine",
+          "th": "ขั้นตอน 1 นาทีต่อข้อ",
+          "my": "1 မိနစ် လုပ်ငန်းစဉ်"
+        },
+        "text": {
+          "en": "Do these steps in the same order every time.",
+          "th": "ทำตามลำดับเดิมทุกครั้ง",
+          "my": "အကြိမ်တိုင်း ဒီအစဉ်အတိုင်း လုပ်ပါ။"
+        },
+        "rows": [
+          {
+            "form": "1. Subject and main verb",
+            "use": {
+              "en": "Read the whole sentence and find both",
+              "th": "อ่านทั้งประโยคแล้วหาทั้งสองอย่าง",
+              "my": "ဝါကျတစ်ခုလုံးဖတ်ပြီး နှစ်ခုလုံးကို ရှာပါ"
+            },
+            "example": "**The farmers** near the river **grow** rice."
+          },
+          {
+            "form": "2. Key word",
+            "use": {
+              "en": "Check its rule",
+              "th": "ตรวจกฎของคำนั้น",
+              "my": "သူ့စည်းမျဉ်းကို စစ်ပါ"
+            },
+            "example": "**Every** village has a well."
+          },
+          {
+            "form": "3. who, which, where, when",
+            "use": {
+              "en": "Match it with the noun before it. After a comma, not that",
+              "th": "จับคู่กับคำนามข้างหน้า หลังคอมมาไม่ใช้ that",
+              "my": "ရှေ့က နာမ်နဲ့ တိုက်ပါ။ ကော်မာနောက်မှာ that မသုံးပါနဲ့"
+            },
+            "example": "the lake, **which** is deep, ..."
+          },
+          {
+            "form": "4. Verb",
+            "use": {
+              "en": "Look before it for a modal, to, have or be. Look after it for by",
+              "th": "ดูข้างหน้าว่ามี modal, to, have, be ไหม และดูข้างหลังว่ามี by ไหม",
+              "my": "ရှေ့မှာ modal, to, have, be ရှိလား၊ နောက်မှာ by ရှိလား ကြည့်ပါ"
+            },
+            "example": "The bill **must be paid** today."
+          },
+          {
+            "form": "5. Noun",
+            "use": {
+              "en": "Check -s with the quantity word and the verb",
+              "th": "ตรวจ -s กับคำบอกปริมาณและกริยา",
+              "my": "-s ကို အရေအတွက်ပြစကားလုံး၊ ကြိယာတို့နဲ့ တိုက်စစ်ပါ"
+            },
+            "example": "**Several trees were** cut down."
+          },
+          {
+            "form": "6. All four parts",
+            "use": {
+              "en": "Look at every part before you choose",
+              "th": "ดูให้ครบทุกส่วนก่อนเลือก",
+              "my": "မရွေးခင် အပိုင်းအားလုံးကို ကြည့်ပါ"
+            },
+            "example": "Do not choose the **first** strange word."
+          },
+          {
+            "form": "7. After 1 minute",
+            "use": {
+              "en": "Choose your best guess and go on",
+              "th": "เลือกคำตอบที่น่าจะถูกที่สุดแล้วไปต่อ",
+              "my": "အဖြစ်နိုင်ဆုံးကို ရွေးပြီး ရှေ့ဆက်ပါ"
+            },
+            "example": "**Move on.** Come back if you have time."
+          }
+        ]
+      }
+    ]
+  }
+]

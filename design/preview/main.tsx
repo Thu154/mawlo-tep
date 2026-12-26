@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { IntlProvider, useTranslations } from "use-intl";
+import guides from "../../content/guides.json";
 import lessons from "../../content/lessons.json";
 import en from "../../messages/en.json";
 import my from "../../messages/my.json";
@@ -29,9 +30,9 @@ import { get, go, newProfile, set, useStore } from "./fake/store";
 
 const messages = { en, th, my };
 const LABELS = {
-  en: { rule: "Wrong", right: "Right", tip: "Tip", search: "Search lessons", only: "Saved lessons only", save: "Save this lesson", none: "No lesson found.", found: (n: number) => `Lessons found: ${n}` },
-  th: { rule: "ผิด", right: "ถูก", tip: "เคล็ดลับ", search: "ค้นหาบทเรียน", only: "เฉพาะบทที่บันทึกไว้", save: "บันทึกบทนี้", none: "ไม่พบบทเรียน", found: (n: number) => `${n} บท` },
-  my: { rule: "အမှား", right: "အမှန်", tip: "အကြံပြုချက်", search: "သင်ခန်းစာ ရှာမယ်", only: "သိမ်းထားတဲ့ သင်ခန်းစာတွေပဲ", save: "ဒီသင်ခန်းစာကို သိမ်းမယ်", none: "သင်ခန်းစာ မတွေ့ပါ။", found: (n: number) => `သင်ခန်းစာ ${n} ခု` },
+  en: { rule: "Wrong", right: "Right", tip: "Tip", search: "Search lessons", only: "Saved lessons only", save: "Save this lesson", none: "No lesson found.", found: (n: number) => `Lessons found: ${n}`, guides: "For the test", grammar: "Grammar lessons" },
+  th: { rule: "ผิด", right: "ถูก", tip: "เคล็ดลับ", search: "ค้นหาบทเรียน", only: "เฉพาะบทที่บันทึกไว้", save: "บันทึกบทนี้", none: "ไม่พบบทเรียน", found: (n: number) => `${n} บท`, guides: "สำหรับสอบ", grammar: "บทเรียนไวยากรณ์" },
+  my: { rule: "အမှား", right: "အမှန်", tip: "အကြံပြုချက်", search: "သင်ခန်းစာ ရှာမယ်", only: "သိမ်းထားတဲ့ သင်ခန်းစာတွေပဲ", save: "ဒီသင်ခန်းစာကို သိမ်းမယ်", none: "သင်ခန်းစာ မတွေ့ပါ။", found: (n: number) => `သင်ခန်းစာ ${n} ခု`, guides: "စာမေးပွဲအတွက်", grammar: "သဒ္ဒါသင်ခန်းစာများ" },
 };
 
 /** Pages that need an account open with a pretend one. */
@@ -85,7 +86,18 @@ function Lessons() {
     <>
       <h1 className="font-cute text-3xl font-semibold">{t("learnTitle")}</h1>
       <p className="mt-1 text-soft">{t("learnText")}</p>
-      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+      <h2 className="mt-5 font-cute text-2xl font-semibold">{label.guides}</h2>
+      <div className="mt-2 space-y-3">
+        {guides.map((guide) => (
+          <details key={guide.id} open={guide.id === target} ref={guide.id === target ? (el) => el?.scrollIntoView() : undefined} className="rounded-3xl bg-white p-5">
+            <summary className="cursor-pointer font-cute text-xl font-semibold">{guide.title[locale]}</summary>
+            <p className="mt-3 text-lg">{guide.idea[locale]}</p>
+            <LessonSections detail={guide} locale={locale} />
+          </details>
+        ))}
+      </div>
+      <h2 className="mt-7 font-cute text-2xl font-semibold">{label.grammar}</h2>
+      <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-2">
         <input type="search" value={search} onChange={(e) => setSearch(e.target.value)} aria-label={label.search} placeholder={label.search} className={`${field} min-w-0 flex-1 basis-60`} />
         <label className="flex min-h-11 cursor-pointer items-center gap-2 font-semibold"><input type="checkbox" checked={only} onChange={() => setOnly(!only)} className="size-5 accent-teal" />{label.only}</label>
       </div>

@@ -15,7 +15,7 @@ export const LABELS = {
 
 const bold = (text: string): ReactNode[] => text.split("**").map((bit, i) => (i % 2 ? <strong key={i} className="text-teal-dark">{bit}</strong> : bit));
 
-export function LessonSections({ detail, locale }: { detail: Detail; locale: Locale }) {
+export function LessonSections({ detail, locale }: { detail: Pick<Detail, "sections">; locale: Locale }) {
   return detail.sections.map((section) => (
     <section key={section.title.en} className="mt-6">
       <h3 className="font-cute text-lg font-semibold">{section.title[locale]}</h3>

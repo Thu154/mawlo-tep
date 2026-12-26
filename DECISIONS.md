@@ -49,6 +49,8 @@
 | 2026-12-23 | The preview keeps progress in the browser only. The real website will keep it in the database | The preview has no server |
 | 2026-12-23 | 40 idiom cards, and "Today's three": one word, one idiom and one grammar tip, chosen from the date in Bangkok | Everyone sees the same three on one day, with no AI and nothing to store. The idioms are our own choice, and the translations are not checked by a person yet |
 | 2026-12-23 | The weekly recap runs Monday to Sunday, Bangkok time. A pattern needs 3 answers in the week to be called strongest or weakest | It matches the weekly chart, and one lucky answer should not decide it |
+| 2026-12-26 | The rules from the owner's 16-chapter grammar notes were added to the 18 lessons as "More rules and traps" and "Quick check", with new example sentences | The notes follow a published book. Grammar rules are free to teach, but its sentences are not ours to copy |
+| 2026-12-26 | "Often tested points" and "How to answer Writing questions" are guides in `content/guides.json`, not lessons | They have no question pattern of their own, so the 18 lessons and their progress stay the same |
 
 ## To do before the site goes live (milestone 9)
 

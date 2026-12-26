@@ -49,6 +49,7 @@ Store these numbers as data, not in code, so they can be corrected. **To verify:
 - Added on 23 December 2026: 100 academic word cards, read aloud, problem reports, lesson search and saved lessons, reasons in Thai and Burmese
 - Added on 23 December 2026: 40 idiom cards, and a daily word, idiom and grammar tip
 - Added on 23 December 2026: weekly recap, Monday to Sunday
+- Added on 26 December 2026: two guides for the test, "Often tested points" and "How to answer Writing questions"
 - Added on 23 December 2026: fish shop, paw prints, crown celebration
 - Student dashboard
 - Rule-based suggestions, grammar only

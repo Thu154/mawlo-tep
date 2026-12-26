@@ -191,6 +191,118 @@
               "words": "fast, hard, late, early"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "noun + noun",
+              "use": {
+                "en": "The first noun says what kind",
+                "th": "คำนามตัวแรกบอกชนิด",
+                "my": "ပထမနာမ်က ဘယ်လိုအမျိုးအစားလဲ ပြပါတယ်"
+              },
+              "example": "The **city bus** stops near the **train station**."
+            },
+            {
+              "form": "can, will, must, to + V1",
+              "use": {
+                "en": "Use the base verb, not a noun",
+                "th": "ใช้กริยารูปเดิม ไม่ใช่คำนาม",
+                "my": "ကြိယာမူရင်းပုံစံ သုံးပါ၊ နာမ် မဟုတ်ပါ"
+              },
+              "example": "This plan will **reduce** noise."
+            },
+            {
+              "form": "adjective + adjective + noun",
+              "use": {
+                "en": "A group of adjectives needs a noun at the end",
+                "th": "กลุ่ม adjective ต้องจบด้วยคำนาม",
+                "my": "adjective အတွဲရဲ့ အဆုံးမှာ နာမ် လိုပါတယ်"
+              },
+              "example": "a small modern **kitchen**"
+            },
+            {
+              "form": "adverb + verb / adjective",
+              "use": {
+                "en": "An adverb never describes a noun",
+                "th": "adverb ไม่ขยายคำนาม",
+                "my": "adverb က နာမ်ကို ဘယ်တော့မှ မဖော်ပြပါ"
+              },
+              "example": "She **neatly** folded a **very** old letter."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "Nouns that end in -al",
+                "th": "คำนามที่ลงท้ายด้วย -al",
+                "my": "-al နဲ့ ဆုံးတဲ့ နာမ်များ"
+              },
+              "words": "approval, arrival, proposal, withdrawal, refusal"
+            },
+            {
+              "label": {
+                "en": "Nouns that end in -ive",
+                "th": "คำนามที่ลงท้ายด้วย -ive",
+                "my": "-ive နဲ့ ဆုံးတဲ့ နာမ်များ"
+              },
+              "words": "alternative, incentive, representative, executive"
+            },
+            {
+              "label": {
+                "en": "Adjectives that end in -ly",
+                "th": "adjective ที่ลงท้ายด้วย -ly",
+                "my": "-ly နဲ့ ဆုံးတဲ့ adjective များ"
+              },
+              "words": "costly, friendly, likely, lively"
+            },
+            {
+              "label": {
+                "en": "Endings for people",
+                "th": "คำลงท้ายที่หมายถึงคน",
+                "my": "လူကို ပြတဲ့ နောက်ဆက်များ"
+              },
+              "words": "-er, -or, -ist, -ian, -ant, -ee: teacher, actor, scientist, musician, assistant, employee"
+            },
+            {
+              "label": {
+                "en": "Verb endings",
+                "th": "คำลงท้ายของกริยา",
+                "my": "ကြိယာ နောက်ဆက်များ"
+              },
+              "words": "-ate, -en, -ify, -ise: activate, widen, simplify, modernise"
+            },
+            {
+              "label": {
+                "en": "More noun endings",
+                "th": "คำลงท้ายของคำนามเพิ่มเติม",
+                "my": "နောက်ထပ် နာမ် နောက်ဆက်များ"
+              },
+              "words": "-ence, -ism, -hood, -th, -ery: difference, tourism, childhood, growth, discovery"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Cover the underlined word. Ask what type of word belongs there, then check its ending. If every form looks right, check the meaning.",
+            "th": "ปิดคำที่ขีดเส้นใต้ ถามว่าตรงนั้นต้องใช้คำชนิดใด แล้วดูคำลงท้าย ถ้าทุกรูปดูถูก ให้ดูความหมาย",
+            "my": "မျဉ်းသားထားတဲ့ စကားလုံးကို ဖုံးပြီး အဲဒီနေရာမှာ ဘယ်စကားလုံးအမျိုးအစား လိုလဲ မေးပါ။ ပြီးရင် နောက်ဆက်ကို စစ်ပါ။ အားလုံးမှန်နေပုံရရင် အဓိပ္ပာယ်ကို စစ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -470,6 +582,111 @@
               "words": "an hour, an MRI scan, a university, a European city"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "quantity word + adjective + noun",
+              "use": {
+                "en": "Skip the adjectives and match the noun",
+                "th": "ข้าม adjective แล้วดูที่คำนาม",
+                "my": "adjective တွေကို ကျော်ပြီး နာမ်နဲ့ တိုက်ကြည့်ပါ"
+              },
+              "example": "**these** small wooden **boats**"
+            },
+            {
+              "form": "both, several, a few + noun + -s",
+              "use": {
+                "en": "The noun needs -s even when a number word is there",
+                "th": "คำนามต้องเติม -s แม้มีคำบอกจำนวนแล้ว",
+                "my": "အရေအတွက်ပြစကားလုံး ရှိပေမဲ့ နာမ်မှာ -s လိုပါတယ်"
+              },
+              "example": "**Both rivers** flood in August."
+            },
+            {
+              "form": "a / an + the next noun",
+              "use": {
+                "en": "Match the noun after it, not the subject",
+                "th": "ดูคำนามที่ตามมา ไม่ใช่ประธาน",
+                "my": "ကတ္တားနဲ့ မဟုတ်ဘဲ နောက်ကနာမ်နဲ့ တိုက်ပါ"
+              },
+              "example": "Dolphins are **a favourite** of young visitors."
+            },
+            {
+              "form": "uncountable noun + singular verb",
+              "use": {
+                "en": "These nouns always take a singular verb",
+                "th": "คำนามนับไม่ได้ใช้กริยาเอกพจน์เสมอ",
+                "my": "ရေတွက်မရတဲ့နာမ်က ဧကဝုစ်ကြိယာပဲ ယူပါတယ်"
+              },
+              "example": "The **luggage is** still on the bus."
+            },
+            {
+              "form": "every + number + plural noun",
+              "use": {
+                "en": "Every is singular, but not with a number",
+                "th": "every ใช้กับเอกพจน์ ยกเว้นเมื่อมีจำนวน",
+                "my": "every က ဧကဝုစ်ပါ၊ ဂဏန်းပါရင်တော့ ဗဟုဝုစ်ပါ"
+              },
+              "example": "The bus leaves **every ten minutes**."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "More uncountable nouns",
+                "th": "คำนามนับไม่ได้เพิ่มเติม",
+                "my": "နောက်ထပ် ရေတွက်မရတဲ့ နာမ်များ"
+              },
+              "words": "knowledge, progress, machinery, money, pollution, homework, soil, water"
+            },
+            {
+              "label": {
+                "en": "Plural with no -s",
+                "th": "พหูพจน์ที่ไม่มี -s",
+                "my": "-s မပါတဲ့ ဗဟုဝုစ်များ"
+              },
+              "words": "people, children, men, women, criteria, phenomena, bacteria, analyses"
+            },
+            {
+              "label": {
+                "en": "Same form for one and many",
+                "th": "รูปเดียวกันทั้งเอกพจน์และพหูพจน์",
+                "my": "တစ်ခုနဲ့ အများ ပုံစံတူ"
+              },
+              "words": "species, series, sheep, aircraft"
+            },
+            {
+              "label": {
+                "en": "End in -s but singular",
+                "th": "ลงท้าย -s แต่เป็นเอกพจน์",
+                "my": "-s နဲ့ဆုံးပေမဲ့ ဧကဝုစ်"
+              },
+              "words": "news, economics, mathematics, physics"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the noun that the quantity word belongs to. Is it singular, plural or uncountable? Do the two match?",
+            "th": "หาคำนามที่คำบอกปริมาณขยาย เป็นเอกพจน์ พหูพจน์ หรือนับไม่ได้ แล้วดูว่าเข้ากันไหม",
+            "my": "အရေအတွက်ပြစကားလုံးနဲ့ဆိုင်တဲ့ နာမ်ကို ရှာပါ။ ဧကဝုစ်လား၊ ဗဟုဝုစ်လား၊ ရေတွက်မရဘူးလား။ နှစ်ခု ကိုက်ညီရဲ့လား။"
+          }
         }
       ],
       "exercises": [
@@ -741,6 +958,95 @@
               "words": "hisself, theirselves, ourself (use ourselves), your's"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "another + singular noun",
+              "use": {
+                "en": "One more",
+                "th": "อีกหนึ่ง",
+                "my": "နောက်ထပ်တစ်ခု"
+              },
+              "example": "Could I have **another spoon**?"
+            },
+            {
+              "form": "other + plural noun",
+              "use": {
+                "en": "Different ones",
+                "th": "อื่น ๆ",
+                "my": "တခြားဟာများ"
+              },
+              "example": "Compare it with **other brands**."
+            },
+            {
+              "form": "others",
+              "use": {
+                "en": "Used alone, with no noun after it",
+                "th": "ใช้เดี่ยว ๆ ไม่มีคำนามตาม",
+                "my": "နောက်မှာ နာမ်မပါဘဲ သုံးပါတယ်"
+              },
+              "example": "Some guests walked; **others** took a taxi."
+            },
+            {
+              "form": "the other",
+              "use": {
+                "en": "The last one of two",
+                "th": "อันที่เหลือจากสองอัน",
+                "my": "နှစ်ခုထဲက ကျန်တဲ့တစ်ခု"
+              },
+              "example": "One door is locked; **the other** is open."
+            },
+            {
+              "form": "the others",
+              "use": {
+                "en": "All the rest of a known group",
+                "th": "ที่เหลือทั้งหมดของกลุ่มที่รู้จัก",
+                "my": "သိထားတဲ့အုပ်စုထဲက ကျန်သမျှ"
+              },
+              "example": "Two keys are here. Where are **the others**?"
+            },
+            {
+              "form": "each of + plural noun + singular verb",
+              "use": {
+                "en": "The verb and the owner word are singular",
+                "th": "กริยาและคำแสดงเจ้าของเป็นเอกพจน์",
+                "my": "ကြိယာနဲ့ ပိုင်ဆိုင်မှုပြစကားလုံးက ဧကဝုစ်ပါ"
+              },
+              "example": "**Each of** the singers **brings his or her** lunch."
+            },
+            {
+              "form": "preposition + me, him, them",
+              "use": {
+                "en": "Use the object form, also after and",
+                "th": "ใช้รูปกรรม แม้อยู่หลัง and",
+                "my": "and နောက်မှာလည်း ကံပုံစံ သုံးပါ"
+              },
+              "example": "The invitation is for my brother and **me**."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Which noun does the pronoun replace? Is that noun singular or plural? Is the form right for its place in the sentence?",
+            "th": "สรรพนามแทนคำนามใด เป็นเอกพจน์หรือพหูพจน์ และรูปถูกกับตำแหน่งไหม",
+            "my": "နာမ်စားက ဘယ်နာမ်ကို အစားထိုးတာလဲ။ အဲဒီနာမ်က ဧကဝုစ်လား ဗဟုဝုစ်လား။ ဝါကျထဲက နေရာနဲ့ ပုံစံ ကိုက်ရဲ့လား။"
+          }
         }
       ],
       "exercises": [
@@ -1020,6 +1326,95 @@
               "words": "both of whom, some of which, most of whom, none of which"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "who + verb",
+              "use": {
+                "en": "Nothing stands between who and the verb",
+                "th": "หลัง who เป็นกริยาทันที",
+                "my": "who နောက်မှာ ကြိယာ တန်းလိုက်ပါတယ်"
+              },
+              "example": "the guard **who opened** the gate"
+            },
+            {
+              "form": "whom + subject + verb",
+              "use": {
+                "en": "A new subject comes after whom",
+                "th": "หลัง whom มีประธานใหม่",
+                "my": "whom နောက်မှာ ကတ္တားအသစ် လာပါတယ်"
+              },
+              "example": "the guide **whom we hired**"
+            },
+            {
+              "form": "time + when + sentence",
+              "use": {
+                "en": "When needs a time noun before it",
+                "th": "หน้า when ต้องเป็นคำบอกเวลา",
+                "my": "when ရှေ့မှာ အချိန်ပြနာမ် လိုပါတယ်"
+              },
+              "example": "the winter **when** the lake froze"
+            },
+            {
+              "form": "noun + who / which + matching verb",
+              "use": {
+                "en": "The verb matches the noun before who or which",
+                "th": "กริยาต้องตรงกับคำนามหน้า who / which",
+                "my": "ကြိယာက who / which ရှေ့က နာမ်နဲ့ ကိုက်ရပါတယ်"
+              },
+              "example": "a machine **which needs** oil; machines **which need** oil"
+            },
+            {
+              "form": "noun + V-ing (short form)",
+              "use": {
+                "en": "Short for who is / are + V-ing. This is correct",
+                "th": "ย่อจาก who is / are + V-ing เป็นรูปที่ถูก",
+                "my": "who is / are + V-ing ရဲ့ အတိုကောက်ပါ။ မှန်ပါတယ်"
+              },
+              "example": "the man **waiting** outside"
+            },
+            {
+              "form": "noun + V3 (short form)",
+              "use": {
+                "en": "Short for which was / were + V3. This is correct",
+                "th": "ย่อจาก which was / were + V3 เป็นรูปที่ถูก",
+                "my": "which was / were + V3 ရဲ့ အတိုကောက်ပါ။ မှန်ပါတယ်"
+              },
+              "example": "the cakes **made** by my aunt"
+            },
+            {
+              "form": "main subject + who ... + main verb",
+              "use": {
+                "en": "The sentence still needs its own main verb",
+                "th": "ประโยคยังต้องมีกริยาหลัก",
+                "my": "ဝါကျမှာ ပင်မကြိယာ ရှိရပါသေးတယ်"
+              },
+              "example": "The boy who found my phone **lives** next door."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the noun just before the relative word. Is it a person, a thing, a place or a time? Is there a comma? Then check that the sentence has a main verb.",
+            "th": "หาคำนามหน้าคำเชื่อม เป็นคน สิ่งของ สถานที่ หรือเวลา มีคอมมาไหม แล้วดูว่าประโยคมีกริยาหลักหรือไม่",
+            "my": "relative စကားလုံးရှေ့က နာမ်ကို ရှာပါ။ လူလား၊ အရာလား၊ နေရာလား၊ အချိန်လား။ ကော်မာ ပါလား။ ပြီးရင် ပင်မကြိယာ ရှိမရှိ စစ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -1389,6 +1784,69 @@
               "words": "begin, began, begun / choose, chose, chosen / take, took, taken / write, wrote, written / break, broke, broken"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "modal + V1, never modal + to",
+              "use": {
+                "en": "No to after must, can, should or will",
+                "th": "หลัง must, can, should, will ไม่มี to",
+                "my": "must, can, should, will နောက်မှာ to မထည့်ပါနဲ့"
+              },
+              "example": "You **must wear** a helmet."
+            },
+            {
+              "form": "have been + V3 / have been + V-ing",
+              "use": {
+                "en": "V3: the subject receives it. V-ing: the subject does it",
+                "th": "V3: ประธานถูกกระทำ V-ing: ประธานทำเอง",
+                "my": "V3: ကတ္တားက ခံရတာ။ V-ing: ကတ္တားက လုပ်နေတာ"
+              },
+              "example": "The tickets **have been sold**. We **have been waiting**."
+            },
+            {
+              "form": "that / which / who + full verb",
+              "use": {
+                "en": "This part needs a real verb, not only V-ing",
+                "th": "ส่วนนี้ต้องมีกริยาจริง ไม่ใช่แค่ V-ing",
+                "my": "ဒီအပိုင်းမှာ V-ing တစ်ခုတည်း မဟုတ်ဘဲ ကြိယာအပြည့် လိုပါတယ်"
+              },
+              "example": "the smell that **comes** from the kitchen"
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "More irregular verbs",
+                "th": "กริยาไม่ปกติเพิ่มเติม",
+                "my": "နောက်ထပ် ပုံမှန်မဟုတ်တဲ့ ကြိယာများ"
+              },
+              "words": "go, went, gone / teach, taught, taught / give, gave, given / grow, grew, grown / know, knew, known"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Look at the word right before the verb: a modal, to, has or have, be or been. That word decides the form.",
+            "th": "ดูคำที่อยู่หน้ากริยาทันที: modal, to, has / have, be / been คำนั้นกำหนดรูปกริยา",
+            "my": "ကြိယာရှေ့ကပ်ရပ်က စကားလုံးကို ကြည့်ပါ: modal, to, has / have, be / been။ အဲဒီစကားလုံးက ကြိယာပုံစံကို ဆုံးဖြတ်ပါတယ်။"
+          }
         }
       ],
       "exercises": [
@@ -1676,6 +2134,137 @@
               "words": "stop to rest / stop resting, remember to call / remember calling"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "noun + to + V1",
+              "use": {
+                "en": "After chance, plan, ability, effort, way and similar nouns",
+                "th": "หลัง chance, plan, ability, effort, way ฯลฯ",
+                "my": "chance, plan, ability, effort, way စတဲ့ နာမ်တွေနောက်မှာ"
+              },
+              "example": "a **chance to win** a bicycle"
+            },
+            {
+              "form": "To + V1 ..., sentence",
+              "use": {
+                "en": "To show a purpose. It means in order to",
+                "th": "บอกจุดประสงค์ เท่ากับ in order to",
+                "my": "ရည်ရွယ်ချက်ကို ပြပါတယ်။ in order to နဲ့ တူပါတယ်"
+              },
+              "example": "**To save** water, we fixed the tap."
+            },
+            {
+              "form": "adjective + to + V1",
+              "use": {
+                "en": "After able, ready, eager, willing, difficult, important",
+                "th": "หลัง able, ready, eager, willing, difficult, important",
+                "my": "able, ready, eager, willing, difficult, important နောက်မှာ"
+              },
+              "example": "The team is **ready to start**."
+            },
+            {
+              "form": "how, what, where + to + V1",
+              "use": {
+                "en": "A question word before to",
+                "th": "คำถามอยู่หน้า to",
+                "my": "to ရှေ့မှာ မေးခွန်းစကားလုံး"
+              },
+              "example": "Nobody knew **where to park**."
+            },
+            {
+              "form": "able to + V1, capable of + V-ing",
+              "use": {
+                "en": "Same meaning, different form",
+                "th": "ความหมายเดียวกัน แต่รูปต่างกัน",
+                "my": "အဓိပ္ပာယ်တူ၊ ပုံစံမတူ"
+              },
+              "example": "She is **able to repair** it. She is **capable of repairing** it."
+            },
+            {
+              "form": "advise + V-ing, advise + person + to + V1",
+              "use": {
+                "en": "The form changes when there is a person",
+                "th": "รูปเปลี่ยนเมื่อมีบุคคล",
+                "my": "လူပါရင် ပုံစံ ပြောင်းပါတယ်"
+              },
+              "example": "He **advised waiting**. He **advised us to wait**."
+            },
+            {
+              "form": "suggest + V-ing, suggest that + person + V1",
+              "use": {
+                "en": "Never suggest + person + to",
+                "th": "ไม่ใช้ suggest + คน + to",
+                "my": "suggest + လူ + to ကို မသုံးပါနဲ့"
+              },
+              "example": "She **suggested that he call** the bank."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "More verbs + to + V1",
+                "th": "กริยา + to + V1 เพิ่มเติม",
+                "my": "နောက်ထပ် ကြိယာ + to + V1"
+              },
+              "words": "arrange, attempt, desire, expect, hesitate, intend, need, prepare, tend, wait, would like"
+            },
+            {
+              "label": {
+                "en": "More verbs + person + to + V1",
+                "th": "กริยา + คน + to + V1 เพิ่มเติม",
+                "my": "နောက်ထပ် ကြိယာ + လူ + to + V1"
+              },
+              "words": "cause, convince, expect, hire, invite, need, order, permit, require, teach, want"
+            },
+            {
+              "label": {
+                "en": "More verbs + V-ing",
+                "th": "กริยา + V-ing เพิ่มเติม",
+                "my": "နောက်ထပ် ကြိယာ + V-ing"
+              },
+              "words": "admit, discuss, postpone, quit, recommend, stop"
+            },
+            {
+              "label": {
+                "en": "More phrases with to + V-ing",
+                "th": "วลีที่ลงท้ายด้วย to + V-ing เพิ่มเติม",
+                "my": "နောက်ထပ် to + V-ing စကားစုများ"
+              },
+              "words": "be accustomed to, be devoted to, be opposed to, contribute to"
+            },
+            {
+              "label": {
+                "en": "Both forms are correct",
+                "th": "ใช้ได้ทั้งสองรูป",
+                "my": "ပုံစံနှစ်မျိုးလုံး မှန်ပါတယ်"
+              },
+              "words": "begin, start, continue, prefer"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Look at the word before the verb. Is it on the to list or the -ing list? If you can put a noun after to, as in look forward to the trip, use -ing.",
+            "th": "ดูคำหน้ากริยา อยู่ในรายการ to หรือ -ing ถ้าใส่คำนามหลัง to ได้ เช่น look forward to the trip ให้ใช้ -ing",
+            "my": "ကြိယာရှေ့က စကားလုံးကို ကြည့်ပါ။ to စာရင်းထဲကလား၊ -ing စာရင်းထဲကလား။ look forward to the trip လို to နောက်မှာ နာမ်ထားလို့ရရင် -ing ကို သုံးပါ။"
+          }
         }
       ],
       "exercises": [
@@ -1981,6 +2570,87 @@
               "words": "know, believe, own, belong, need, understand, contain"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "has / have been + V-ing",
+              "use": {
+                "en": "Started in the past and still going on",
+                "th": "เริ่มในอดีตและยังทำอยู่",
+                "my": "အတိတ်က စပြီး အခုထိ ဆက်ဖြစ်နေတုန်း"
+              },
+              "example": "It **has been raining** since noon."
+            },
+            {
+              "form": "will be + V-ing",
+              "use": {
+                "en": "In progress at a time in the future",
+                "th": "กำลังเกิดขึ้น ณ เวลาหนึ่งในอนาคต",
+                "my": "အနာဂတ်အချိန်တစ်ခုမှာ ဖြစ်နေမှာ"
+              },
+              "example": "This time tomorrow we **will be flying** home."
+            },
+            {
+              "form": "fact inside a past sentence: V1",
+              "use": {
+                "en": "A scientific fact stays in the present simple",
+                "th": "ข้อเท็จจริงทางวิทยาศาสตร์ยังใช้ปัจจุบัน",
+                "my": "သိပ္ပံအချက်အလက်က ပစ္စုပ္ပန်ပုံစံပဲ ဆက်သုံးပါတယ်"
+              },
+              "example": "The teacher explained that metal **expands** when it is hot."
+            },
+            {
+              "form": "By the time + V2, had + V3",
+              "use": {
+                "en": "The had + V3 action finished first",
+                "th": "เหตุการณ์ had + V3 จบก่อน",
+                "my": "had + V3 လုပ်ဆောင်ချက်က အရင်ပြီးပါတယ်"
+              },
+              "example": "By the time I **woke**, the train **had left**."
+            },
+            {
+              "form": "was / were + V-ing when + V2",
+              "use": {
+                "en": "The short action comes in the middle of the long one",
+                "th": "เหตุการณ์สั้นแทรกเหตุการณ์ยาว",
+                "my": "လုပ်ဆောင်ချက်တိုက ရှည်တာရဲ့ အလယ်မှာ ဝင်လာတာ"
+              },
+              "example": "He **was cooking** when the lights **went** out."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "More time words",
+                "th": "คำบอกเวลาเพิ่มเติม",
+                "my": "နောက်ထပ် အချိန်ပြစကားလုံးများ"
+              },
+              "words": "now, at the moment (is / are + V-ing) / ever, never, just (has / have + V3) / at this time tomorrow (will be + V-ing)"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the time word first. If there is none, ask: is it a fact, which takes the present simple, or a finished story, which takes the past?",
+            "th": "หาคำบอกเวลาก่อน ถ้าไม่มี ให้ถามว่าเป็นข้อเท็จจริง (ปัจจุบัน) หรือเรื่องที่จบแล้ว (อดีต)",
+            "my": "အချိန်ပြစကားလုံးကို အရင်ရှာပါ။ မရှိရင် အမြဲမှန်တဲ့ အချက်လား (ပစ္စုပ္ပန်)၊ ပြီးသွားတဲ့ အကြောင်းလား (အတိတ်) မေးပါ။"
+          }
         }
       ],
       "exercises": [
@@ -2244,6 +2914,110 @@
               "words": "is known as, is based on, is used to, is made of, is located in, is expected to"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "doer + active verb + object",
+              "use": {
+                "en": "If the subject does it and there is an object, do not use be",
+                "th": "ถ้าประธานทำเองและมีกรรม ไม่ใช้ be",
+                "my": "ကတ္တားက လုပ်ပြီး ကံ ပါရင် be မထည့်ပါနဲ့"
+              },
+              "example": "The nurse **checked** my temperature."
+            },
+            {
+              "form": "thing + be + V3",
+              "use": {
+                "en": "A thing usually cannot act by itself",
+                "th": "สิ่งของมักทำเองไม่ได้",
+                "my": "အရာဝတ္ထုက များသောအားဖြင့် ကိုယ်တိုင် မလုပ်နိုင်ပါ"
+              },
+              "example": "The window **was broken** last night."
+            },
+            {
+              "form": "person + be + -ed + preposition",
+              "use": {
+                "en": "The person has the feeling",
+                "th": "คนเป็นผู้รู้สึก",
+                "my": "လူက ခံစားရတာပါ"
+              },
+              "example": "My sister **is worried about** her visa."
+            },
+            {
+              "form": "thing + be + -ing",
+              "use": {
+                "en": "The thing causes the feeling",
+                "th": "สิ่งนั้นทำให้เกิดความรู้สึก",
+                "my": "အရာက ခံစားချက်ကို ဖြစ်စေတာပါ"
+              },
+              "example": "The delay **was worrying**."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "Almost always passive",
+                "th": "มักเป็น passive เสมอ",
+                "my": "အမြဲလိုလို passive ဖြစ်တာများ"
+              },
+              "words": "be located in, be known as, be associated with, be born"
+            },
+            {
+              "label": {
+                "en": "Feeling + at / by",
+                "th": "ความรู้สึก + at / by",
+                "my": "ခံစားချက် + at / by"
+              },
+              "words": "amazed at / by, surprised at / by"
+            },
+            {
+              "label": {
+                "en": "Feeling + with",
+                "th": "ความรู้สึก + with",
+                "my": "ခံစားချက် + with"
+              },
+              "words": "bored with, delighted with, disappointed with, pleased with, satisfied with"
+            },
+            {
+              "label": {
+                "en": "Feeling + about",
+                "th": "ความรู้สึก + about",
+                "my": "ခံစားချက် + about"
+              },
+              "words": "concerned about, confused about, excited about, worried about"
+            },
+            {
+              "label": {
+                "en": "Feeling + of / in",
+                "th": "ความรู้สึก + of / in",
+                "my": "ခံစားချက် + of / in"
+              },
+              "words": "frightened of, tired of, interested in"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Does the subject do the action or receive it? Look for by. For a feeling word: person + -ed, thing + -ing.",
+            "th": "ประธานทำหรือถูกกระทำ มองหา by ถ้าเป็นคำบอกความรู้สึก: คน + -ed สิ่งของ + -ing",
+            "my": "ကတ္တားက လုပ်တာလား၊ ခံရတာလား။ by ကို ရှာပါ။ ခံစားချက်စကားလုံးဆို လူ + -ed၊ အရာ + -ing။"
+          }
         }
       ],
       "exercises": [
@@ -2532,6 +3306,137 @@
               "words": "discuss a problem, enter a room, reach a city, marry someone, contact someone"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "in: long time, area",
+              "use": {
+                "en": "in + year, season, part of the day, country",
+                "th": "in + ปี ฤดู ช่วงของวัน ประเทศ",
+                "my": "in + နှစ်၊ ရာသီ၊ နေ့အပိုင်း၊ နိုင်ငံ"
+              },
+              "example": "**in** winter, **in** the evening, **in** Laos"
+            },
+            {
+              "form": "on: day, surface, floor",
+              "use": {
+                "en": "on + day, date, street, floor",
+                "th": "on + วัน วันที่ ถนน ชั้น",
+                "my": "on + နေ့၊ ရက်စွဲ၊ လမ်း၊ အထပ်"
+              },
+              "example": "**on** 5 May, **on** the third floor"
+            },
+            {
+              "form": "at: exact point",
+              "use": {
+                "en": "at + clock time, night, home, school, an event",
+                "th": "at + เวลานาฬิกา กลางคืน บ้าน โรงเรียน งาน",
+                "my": "at + နာရီ၊ ည၊ အိမ်၊ ကျောင်း၊ ပွဲ"
+              },
+              "example": "**at** midnight, **at** home, **at** the concert"
+            },
+            {
+              "form": "despite + noun, although + sentence",
+              "use": {
+                "en": "A full sentence cannot follow a preposition",
+                "th": "หลังบุพบทเป็นประโยคเต็มไม่ได้",
+                "my": "ဝိဘတ်နောက်မှာ ဝါကျအပြည့် မလိုက်နိုင်ပါ"
+              },
+              "example": "**Despite** the noise, he slept. **Although** it was noisy, he slept."
+            },
+            {
+              "form": "despite / in spite of",
+              "use": {
+                "en": "Despite never takes of. In spite always does",
+                "th": "despite ไม่มี of แต่ in spite ต้องมี of",
+                "my": "despite မှာ of မပါပါ။ in spite မှာ of အမြဲပါပါတယ်"
+              },
+              "example": "**in spite of** the cost = **despite** the cost"
+            },
+            {
+              "form": "within + time limit",
+              "use": {
+                "en": "Before the time ends",
+                "th": "ภายในเวลาที่กำหนด",
+                "my": "အချိန်မကုန်ခင်"
+              },
+              "example": "Please reply **within** three days."
+            },
+            {
+              "form": "from ... to ...",
+              "use": {
+                "en": "Start and end",
+                "th": "ตั้งแต่ ... ถึง ...",
+                "my": "အစနဲ့ အဆုံး"
+              },
+              "example": "The shop opens **from** Monday **to** Friday."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "About a topic",
+                "th": "เกี่ยวกับหัวข้อ",
+                "my": "အကြောင်းအရာနဲ့ပတ်သက်ပြီး"
+              },
+              "words": "about, concerning, regarding"
+            },
+            {
+              "label": {
+                "en": "Place and movement",
+                "th": "สถานที่และการเคลื่อนที่",
+                "my": "နေရာနဲ့ ရွေ့လျားမှု"
+              },
+              "words": "across, along, behind, beside, between, into"
+            },
+            {
+              "label": {
+                "en": "Time",
+                "th": "เวลา",
+                "my": "အချိန်"
+              },
+              "words": "prior to (before), throughout (during all of), over (across a period), until / till"
+            },
+            {
+              "label": {
+                "en": "Adding and replacing",
+                "th": "การเพิ่มและการแทนที่",
+                "my": "ထပ်ထည့်ခြင်းနဲ့ အစားထိုးခြင်း"
+              },
+              "words": "in addition to, besides, instead of, regardless of"
+            },
+            {
+              "label": {
+                "en": "More fixed pairs",
+                "th": "คู่คำตายตัวเพิ่มเติม",
+                "my": "နောက်ထပ် ပုံသေအတွဲများ"
+              },
+              "words": "based on, close to, thanks to, lead to, in accordance with"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Look at what comes after the preposition. It must be a noun, a pronoun or V-ing. Then check the time or place size, and the fixed pair.",
+            "th": "ดูคำหลังบุพบท ต้องเป็นคำนาม สรรพนาม หรือ V-ing แล้วตรวจขนาดของเวลา สถานที่ และคู่คำตายตัว",
+            "my": "ဝိဘတ်နောက်က စကားလုံးကို ကြည့်ပါ။ နာမ်၊ နာမ်စား ဒါမှမဟုတ် V-ing ဖြစ်ရပါမယ်။ ပြီးရင် အချိန်၊ နေရာ အရွယ်အစားနဲ့ ပုံသေအတွဲကို စစ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -2812,6 +3717,129 @@
               "words": "both ... and, either ... or, neither ... nor, not only ... but also, whether ... or"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "and / but",
+              "use": {
+                "en": "And adds. But needs a real contrast",
+                "th": "and ใช้เพิ่ม but ต้องขัดแย้งกันจริง",
+                "my": "and က ထပ်ထည့်တာ။ but က တကယ်ဆန့်ကျင်ဘက် ဖြစ်ရပါမယ်"
+              },
+              "example": "The room is small **but** comfortable."
+            },
+            {
+              "form": ", so / , yet",
+              "use": {
+                "en": "So shows a result. Yet shows a surprise",
+                "th": "so บอกผล yet บอกสิ่งที่ไม่คาดคิด",
+                "my": "so က ရလဒ်၊ yet က မမျှော်လင့်တာကို ပြပါတယ်"
+              },
+              "example": "He was ill, **yet** he came to work."
+            },
+            {
+              "form": "both A and B + plural verb",
+              "use": {
+                "en": "Always plural",
+                "th": "เป็นพหูพจน์เสมอ",
+                "my": "အမြဲ ဗဟုဝုစ်"
+              },
+              "example": "**Both** the sofa **and** the lamp **are** new."
+            },
+            {
+              "form": "either A or B, neither A nor B, not only A but also B",
+              "use": {
+                "en": "The verb matches B, the nearer one",
+                "th": "กริยาตาม B ซึ่งอยู่ใกล้กว่า",
+                "my": "ကြိယာက ပိုနီးတဲ့ B နဲ့ ကိုက်ရပါတယ်"
+              },
+              "example": "Neither the coach nor **the players were** late."
+            },
+            {
+              "form": "A as well as B",
+              "use": {
+                "en": "The verb matches A, the first one",
+                "th": "กริยาตาม A ตัวแรก",
+                "my": "ကြိယာက ပထမဆုံး A နဲ့ ကိုက်ရပါတယ်"
+              },
+              "example": "**The manager**, as well as the clerks, **works** on Sunday."
+            },
+            {
+              "form": "; however, + sentence",
+              "use": {
+                "en": "Use a semicolon or full stop before it",
+                "th": "ใช้ ; หรือ . ข้างหน้า",
+                "my": "ရှေ့မှာ ; ဒါမှမဟုတ် . သုံးပါ"
+              },
+              "example": "The hotel is old**; however,** it is clean."
+            },
+            {
+              "form": "in an effort to + V1",
+              "use": {
+                "en": "It means trying to",
+                "th": "หมายถึง พยายามที่จะ",
+                "my": "ကြိုးစားတဲ့အနေနဲ့ လို့ အဓိပ္ပာယ်ရပါတယ်"
+              },
+              "example": "He whispered **in an effort to keep** the secret."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "Because + noun",
+                "th": "เพราะ + คำนาม",
+                "my": "ကြောင့် + နာမ်"
+              },
+              "words": "because of, due to, owing to, on account of, as a result of"
+            },
+            {
+              "label": {
+                "en": "Because + sentence",
+                "th": "เพราะ + ประโยค",
+                "my": "ကြောင့် + ဝါကျ"
+              },
+              "words": "because, as, since"
+            },
+            {
+              "label": {
+                "en": "And + new sentence",
+                "th": "และ + ประโยคใหม่",
+                "my": "ပြီးတော့ + ဝါကျအသစ်"
+              },
+              "words": "in addition, furthermore, moreover"
+            },
+            {
+              "label": {
+                "en": "+ noun",
+                "th": "+ คำนาม",
+                "my": "+ နာမ်"
+              },
+              "words": "aside from (except for), on behalf of (for someone), in addition to"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Look at the words after it. Subject + verb needs a conjunction. A noun needs a preposition. If the word belongs to a pair, find its partner.",
+            "th": "ดูคำข้างหลัง ถ้าเป็นประธาน + กริยา ใช้คำสันธาน ถ้าเป็นคำนาม ใช้บุพบท ถ้าเป็นคำคู่ ให้หาคู่ของมัน",
+            "my": "နောက်က စကားလုံးတွေကို ကြည့်ပါ။ ကတ္တား + ကြိယာဆို conjunction လိုပါတယ်။ နာမ်ဆို ဝိဘတ် လိုပါတယ်။ အတွဲစကားလုံးဆို သူ့အဖော်ကို ရှာပါ။"
+          }
         }
       ],
       "exercises": [
@@ -3092,6 +4120,103 @@
               "words": "superior to, similar to, different from, the same as"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "as many / as much + noun + as",
+              "use": {
+                "en": "Many with plural nouns, much with uncountable nouns",
+                "th": "many กับพหูพจน์ much กับนับไม่ได้",
+                "my": "many က ဗဟုဝုစ်နဲ့၊ much က ရေတွက်မရတဲ့နာမ်နဲ့"
+              },
+              "example": "I have **as many books as** you, but not **as much time**."
+            },
+            {
+              "form": "verb + more + adverb",
+              "use": {
+                "en": "To compare how someone does something",
+                "th": "เปรียบเทียบวิธีทำ",
+                "my": "ဘယ်လိုလုပ်လဲ နှိုင်းယှဉ်တာ"
+              },
+              "example": "Please drive **more slowly**."
+            },
+            {
+              "form": "one of the + -est / most + plural noun",
+              "use": {
+                "en": "The noun is plural",
+                "th": "คำนามเป็นพหูพจน์",
+                "my": "နာမ်က ဗဟုဝုစ် ဖြစ်ရပါတယ်"
+              },
+              "example": "It is **one of the oldest temples** here."
+            },
+            {
+              "form": "the + -est, not the + -er",
+              "use": {
+                "en": "For three or more, use the superlative",
+                "th": "สามสิ่งขึ้นไปใช้ขั้นสูงสุด",
+                "my": "သုံးခုနဲ့အထက်ဆို အမြင့်ဆုံးအဆင့် သုံးပါ"
+              },
+              "example": "She is **the fastest** runner in the school."
+            },
+            {
+              "form": "-er + than, -er + to + V1",
+              "use": {
+                "en": "To + verb is not a comparison with than",
+                "th": "to + กริยา ไม่ใช่การเทียบด้วย than",
+                "my": "to + ကြိယာက than နဲ့ နှိုင်းတာ မဟုတ်ပါ"
+              },
+              "example": "A bus is **cheaper than** a taxi. It is **cheaper to walk**."
+            }
+          ],
+          "words": [
+            {
+              "label": {
+                "en": "Spelling",
+                "th": "การสะกด",
+                "my": "စာလုံးပေါင်း"
+              },
+              "words": "hot, hotter, hottest / large, larger, largest / pretty, prettier, prettiest"
+            },
+            {
+              "label": {
+                "en": "Adverbs with the same form",
+                "th": "adverb ที่ใช้รูปเดิม",
+                "my": "ပုံစံတူတဲ့ adverb များ"
+              },
+              "words": "hard, harder, hardest / fast, faster, fastest / late, later, latest"
+            },
+            {
+              "label": {
+                "en": "well and badly",
+                "th": "well และ badly",
+                "my": "well နဲ့ badly"
+              },
+              "words": "well, better, best / badly, worse, worst"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Count the things: two take -er or more + than; three or more take the -est or the most. Then look for a double form and a missing as or than.",
+            "th": "นับจำนวนสิ่งที่เทียบ: สองสิ่งใช้ -er หรือ more + than สามสิ่งขึ้นไปใช้ the -est หรือ the most แล้วดูว่ามีรูปซ้อนหรือขาด as / than ไหม",
+            "my": "နှိုင်းတဲ့အရာကို ရေတွက်ပါ: နှစ်ခုဆို -er / more + than၊ သုံးခုနဲ့အထက်ဆို the -est / the most။ ပြီးရင် ပုံစံနှစ်ထပ်၊ as / than ကျန်နေတာ ရှိမရှိ စစ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -3363,6 +4488,86 @@
               "words": "if I were you, if only, as if, it is time"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "result part + if part",
+              "use": {
+                "en": "The two parts can change places. The verbs stay the same",
+                "th": "สลับที่กันได้ กริยาคงเดิม",
+                "my": "နှစ်ပိုင်းကို နေရာလဲနိုင်ပါတယ်။ ကြိယာတွေ မပြောင်းပါ"
+              },
+              "example": "We will cancel the trip **if it snows**."
+            },
+            {
+              "form": "If + I, he, she, it + were",
+              "use": {
+                "en": "Were for every subject when it is not real",
+                "th": "เรื่องไม่จริงใช้ were กับทุกประธาน",
+                "my": "မဟုတ်တဲ့အကြောင်းဆို ကတ္တားတိုင်းနဲ့ were သုံးပါ"
+              },
+              "example": "If she **were** here, she would laugh."
+            },
+            {
+              "form": "might / could have + V3",
+              "use": {
+                "en": "This is still type 3, so use had + V3 with if",
+                "th": "ยังเป็นแบบที่ 3 จึงใช้ had + V3 กับ if",
+                "my": "ဒါက Type 3 ပါပဲ။ if နဲ့ had + V3 ကို သုံးပါ"
+              },
+              "example": "If we **had left** earlier, we **might have caught** the ferry."
+            },
+            {
+              "form": "Should + subject + V1",
+              "use": {
+                "en": "Type 1 without if",
+                "th": "แบบที่ 1 ที่ไม่มี if",
+                "my": "if မပါတဲ့ Type 1"
+              },
+              "example": "**Should** you **need** help, press this button."
+            },
+            {
+              "form": "Were + subject ...",
+              "use": {
+                "en": "Type 2 without if",
+                "th": "แบบที่ 2 ที่ไม่มี if",
+                "my": "if မပါတဲ့ Type 2"
+              },
+              "example": "**Were** I rich, I would buy the island."
+            },
+            {
+              "form": "unless + present verb",
+              "use": {
+                "en": "The same verb pattern as if",
+                "th": "ใช้รูปกริยาเหมือน if",
+                "my": "if နဲ့ ကြိယာပုံစံ အတူတူပါ"
+              },
+              "example": "You will be cold **unless** you **take** a coat."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the result verb first. Will: V1 with if. Would: V2 or were with if. Would have or might have: had + V3 with if.",
+            "th": "หากริยาส่วนผลก่อน will: if + V1 would: if + V2 / were would have หรือ might have: if + had + V3",
+            "my": "ရလဒ်ပိုင်းက ကြိယာကို အရင်ရှာပါ။ will ဆို if + V1။ would ဆို if + V2 / were။ would have / might have ဆို if + had + V3။"
+          }
         }
       ],
       "exercises": [
@@ -3635,6 +4840,68 @@
               "words": "running water, the following page, a growing city, rising prices"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "sentence, V-ing ...",
+              "use": {
+                "en": "At the end: what the main subject does or causes",
+                "th": "ท้ายประโยค: สิ่งที่ประธานหลักทำหรือก่อให้เกิด",
+                "my": "ဝါကျအဆုံးမှာ: ပင်မကတ္တားက လုပ်တာ၊ ဖြစ်စေတာ"
+              },
+              "example": "A tree fell on the road, **blocking** the traffic."
+            },
+            {
+              "form": "V-ing and V3 do not show the tense",
+              "use": {
+                "en": "Choose by meaning: does it, or receives it",
+                "th": "เลือกตามความหมาย: ทำเอง หรือถูกกระทำ",
+                "my": "အဓိပ္ပာယ်နဲ့ ရွေးပါ: လုပ်တာလား၊ ခံရတာလား"
+              },
+              "example": "The girl **singing** now won. The song **sung** yesterday was new."
+            },
+            {
+              "form": "noun + V-ing ... + main verb",
+              "use": {
+                "en": "The phrase is not the main verb",
+                "th": "วลีนี้ไม่ใช่กริยาหลัก",
+                "my": "ဒီစကားစုက ပင်မကြိယာ မဟုတ်ပါ"
+              },
+              "example": "The dog **sleeping** by the door **is** mine."
+            },
+            {
+              "form": "V-ing ..., + the person who does it",
+              "use": {
+                "en": "The noun after the comma must do the action",
+                "th": "คำนามหลังคอมมาต้องเป็นผู้ทำ",
+                "my": "ကော်မာနောက်က နာမ်က လုပ်သူ ဖြစ်ရပါမယ်"
+              },
+              "example": "**Opening** the letter, **Nina** began to smile."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the noun that the participle describes. If it does the action, use V-ing. If it receives the action, use V3. Do not look at the tense.",
+            "th": "หาคำนามที่ participle ขยาย ถ้าทำเองใช้ V-ing ถ้าถูกกระทำใช้ V3 ไม่ต้องดู tense",
+            "my": "participle က ဖော်ပြတဲ့ နာမ်ကို ရှာပါ။ လုပ်တာဆို V-ing၊ ခံရတာဆို V3။ tense ကို မကြည့်ပါနဲ့။"
+          }
         }
       ],
       "exercises": [
@@ -3915,6 +5182,59 @@
               "words": "ten years is..., fifty dollars is..., two kilometres is..."
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "subject + who / which ... + main verb",
+              "use": {
+                "en": "Skip the part in the middle, then match the verb",
+                "th": "ข้ามส่วนกลาง แล้วจับคู่กริยากับประธาน",
+                "my": "အလယ်အပိုင်းကို ကျော်ပြီး ကြိယာကို တိုက်ပါ"
+              },
+              "example": "**The shops** that sell fruit **open** at six."
+            },
+            {
+              "form": "uncountable noun + singular verb",
+              "use": {
+                "en": "Information, equipment and advice take is or has",
+                "th": "information, equipment, advice ใช้ is หรือ has",
+                "my": "information, equipment, advice တို့နဲ့ is / has သုံးပါ"
+              },
+              "example": "The **equipment has** arrived."
+            },
+            {
+              "form": "one main verb for each sentence",
+              "use": {
+                "en": "Two main verbs without a joining word are wrong",
+                "th": "กริยาหลักสองตัวโดยไม่มีคำเชื่อมถือว่าผิด",
+                "my": "ဆက်စကားလုံးမပါဘဲ ပင်မကြိယာနှစ်ခု ပါရင် မှားပါတယ်"
+              },
+              "example": "People **who live** here **walk** to work."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Find the real subject and cross out the words between it and the verb. Is the subject one or many?",
+            "th": "หาประธานจริง แล้วตัดคำที่อยู่ระหว่างประธานกับกริยา ประธานเป็นหนึ่งหรือหลาย",
+            "my": "ကတ္တားအစစ်ကို ရှာပြီး ကြိယာနဲ့ကြားက စကားလုံးတွေကို ဖယ်ကြည့်ပါ။ ကတ္တားက တစ်ခုလား၊ အများလား။"
+          }
         }
       ],
       "exercises": [
@@ -4187,6 +5507,50 @@
               "words": "opinion, size, age, shape, color, origin, material: a beautiful small old round brown French wooden table"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "Should / Were / Had + subject",
+              "use": {
+                "en": "If can be dropped, and the helping verb moves to the front",
+                "th": "ตัด if ได้ แล้วย้ายกริยาช่วยมาข้างหน้า",
+                "my": "if ကို ဖြုတ်ပြီး အကူကြိယာကို ရှေ့ဆုံး ပို့နိုင်ပါတယ်"
+              },
+              "example": "**Had we known**, we would have waited."
+            },
+            {
+              "form": "number + noun + noun",
+              "use": {
+                "en": "No -s before the second noun: use a hyphen",
+                "th": "ไม่เติม -s หน้าคำนามตัวที่สอง และใช้ขีดคั่น",
+                "my": "ဒုတိယနာမ်ရှေ့မှာ -s မထည့်ဘဲ တုံးတို သုံးပါ"
+              },
+              "example": "a **five-day** trip, but the trip takes five days"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Is there a negative word at the start, a question inside the sentence, or the word enough? Check the order there first.",
+            "th": "มีคำปฏิเสธขึ้นต้น คำถามในประโยค หรือคำว่า enough ไหม ให้ตรวจลำดับคำตรงนั้นก่อน",
+            "my": "ဝါကျအစမှာ အငြင်းစကားလုံး၊ ဝါကျထဲမှာ မေးခွန်း ဒါမှမဟုတ် enough ပါလား။ အဲဒီနေရာက အစီအစဉ်ကို အရင်စစ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -4466,6 +5830,68 @@
               "words": "repeat (again), return (back), combine (together), continue (on), enter (into), advance (forward)"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "like / unlike + noun, ... alike",
+              "use": {
+                "en": "Alike comes at the end, with no noun after it",
+                "th": "alike อยู่ท้าย ไม่มีคำนามตาม",
+                "my": "alike က အဆုံးမှာ လာပြီး နောက်မှာ နာမ်မပါပါ"
+              },
+              "example": "**Like** her mother, she sings. The two hats look **alike**."
+            },
+            {
+              "form": "the amount of / the number of",
+              "use": {
+                "en": "Amount + uncountable noun. Number + plural noun",
+                "th": "amount + นับไม่ได้ number + พหูพจน์",
+                "my": "amount + ရေတွက်မရတဲ့နာမ်။ number + ဗဟုဝုစ်"
+              },
+              "example": "the **amount of rain**, the **number of cars**"
+            },
+            {
+              "form": "a / an / the / adjective + effect",
+              "use": {
+                "en": "After these words you need the noun, so effect",
+                "th": "หลังคำเหล่านี้ต้องใช้คำนาม คือ effect",
+                "my": "ဒီစကားလုံးတွေနောက်မှာ နာမ်လိုလို့ effect ပါ"
+              },
+              "example": "The new road had a **strong effect on** the town."
+            },
+            {
+              "form": "rise / raise + object",
+              "use": {
+                "en": "A noun right after the verb? Then use raise",
+                "th": "มีคำนามตามกริยาทันทีไหม ถ้ามีใช้ raise",
+                "my": "ကြိယာနောက်မှာ နာမ် တန်းလိုက်လား။ ဒါဆို raise ပါ"
+              },
+              "example": "The river **rose**. The owner **raised the rent**."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Check grammar before meaning. Two similar words, such as make and do, are less often the mistake than a wrong form.",
+            "th": "ตรวจไวยากรณ์ก่อนความหมาย คำคล้ายกันอย่าง make กับ do ผิดน้อยกว่ารูปคำที่ผิด",
+            "my": "အဓိပ္ပာယ်ထက် သဒ္ဒါကို အရင်စစ်ပါ။ make / do လို ဆင်တူစကားလုံးတွေထက် ပုံစံမှားတာက ပိုများပါတယ်။"
+          }
         }
       ],
       "exercises": [
@@ -4728,6 +6154,50 @@
               "words": "say that, think that, know that, believe that, hope that"
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "suggest that + person + V1",
+              "use": {
+                "en": "Never suggest + person + to + V1",
+                "th": "ไม่ใช้ suggest + คน + to + V1",
+                "my": "suggest + လူ + to + V1 ကို မသုံးပါနဲ့"
+              },
+              "example": "I **suggest that he take** a taxi."
+            },
+            {
+              "form": "ask / require + person + to + V1",
+              "use": {
+                "en": "Without that, these two verbs use to",
+                "th": "ถ้าไม่มี that สองกริยานี้ใช้ to",
+                "my": "that မပါရင် ဒီကြိယာနှစ်ခုက to ကို သုံးပါတယ်"
+              },
+              "example": "The school **requires students to wear** a badge."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Do you see a request verb + that? Go to the next verb and remove -s, -ed and to.",
+            "th": "มีกริยาขอร้องหรือสั่ง + that ไหม ไปที่กริยาถัดไป แล้วตัด -s, -ed และ to",
+            "my": "တောင်းဆိုတဲ့ ကြိယာ + that ကို တွေ့လား။ နောက်ကြိယာကို သွားပြီး -s, -ed, to ကို ဖြုတ်ပါ။"
+          }
         }
       ],
       "exercises": [
@@ -5008,6 +6478,50 @@
               "words": "generally speaking, considering ..., judging from ..."
             }
           ]
+        },
+        {
+          "title": {
+            "en": "More rules and traps",
+            "th": "กฎและจุดหลอกเพิ่มเติม",
+            "my": "နောက်ထပ် စည်းမျဉ်းနဲ့ ထောင်ချောက်များ"
+          },
+          "text": {
+            "en": "The test also checks these points.",
+            "th": "ข้อสอบตรวจจุดเหล่านี้ด้วย",
+            "my": "စာမေးပွဲမှာ ဒီအချက်တွေကိုလည်း စစ်ပါတယ်။"
+          },
+          "rows": [
+            {
+              "form": "V3 ..., + the thing that received it",
+              "use": {
+                "en": "The noun after the comma received the action",
+                "th": "คำนามหลังคอมมาเป็นผู้ถูกกระทำ",
+                "my": "ကော်မာနောက်က နာမ်က ခံရတဲ့အရာ ဖြစ်ရပါတယ်"
+              },
+              "example": "**Painted** last year, **the house** still looks new."
+            },
+            {
+              "form": "sentence, V-ing ...",
+              "use": {
+                "en": "At the end, it is usually about the main subject",
+                "th": "ท้ายประโยค มักหมายถึงประธานหลัก",
+                "my": "ဝါကျအဆုံးမှာဆို များသောအားဖြင့် ပင်မကတ္တားကို ပြောတာပါ"
+              },
+              "example": "The volcano erupted, **covering** the village in ash."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Quick check",
+            "th": "ตรวจเร็ว",
+            "my": "အမြန်စစ်နည်း"
+          },
+          "text": {
+            "en": "Stop at the comma. Ask who did the action in the opening phrase. That person or thing must come right after the comma.",
+            "th": "หยุดที่คอมมา ถามว่าใครทำกริยาในวลีข้างหน้า คนหรือสิ่งนั้นต้องอยู่หลังคอมมาทันที",
+            "my": "ကော်မာမှာ ရပ်ပါ။ အစစကားစုထဲက အလုပ်ကို ဘယ်သူလုပ်လဲ မေးပါ။ အဲဒီလူ ဒါမှမဟုတ် အရာက ကော်မာနောက်မှာ တန်းလာရပါမယ်။"
+          }
         }
       ],
       "exercises": [

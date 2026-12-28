@@ -51,6 +51,7 @@
 | 2026-12-23 | The weekly recap runs Monday to Sunday, Bangkok time. A pattern needs 3 answers in the week to be called strongest or weakest | It matches the weekly chart, and one lucky answer should not decide it |
 | 2026-12-26 | The rules from the owner's 16-chapter grammar notes were added to the 18 lessons as "More rules and traps" and "Quick check", with new example sentences | The notes follow a published book. Grammar rules are free to teach, but its sentences are not ours to copy |
 | 2026-12-26 | "Often tested points" and "How to answer Writing questions" are guides in `content/guides.json`, not lessons | They have no question pattern of their own, so the 18 lessons and their progress stay the same |
+| 2026-12-28 | Vercel shows the preview until the question database and Supabase are ready. The settings are in `vercel.json` | The real website cannot run without Supabase. The preview has no answer key, but its draft questions can be seen by anyone with the link |
 
 ## To do before the site goes live (milestone 9)
 

@@ -16,13 +16,10 @@ You need Node.js 22 and Docker Desktop.
 
 Test emails do not leave your computer. Read them at http://localhost:54324
 
-## Put the preview on Vercel
+## The preview on Vercel
 
-The preview has a pretend login and no database. In the Vercel project use:
-
-- Framework Preset: Other
-- Build Command: `npm run build:preview`
-- Output Directory: `design/preview/dist`
+`vercel.json` makes Vercel build the preview, which has a pretend login and no database.
+To put the real website online later, delete `vercel.json`, choose the Next.js preset in Vercel and add the variables from `.env.example`.
 
 ## Checks
 

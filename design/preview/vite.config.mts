@@ -8,6 +8,7 @@ const at = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 export default defineConfig({
   root: at("."),
   base: "./",
+  publicDir: at("../../public"),
   // Gives the preview the practice questions with every answer removed.
   plugins: [{
     name: "practice",
